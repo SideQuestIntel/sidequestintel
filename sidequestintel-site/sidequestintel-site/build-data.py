@@ -8,6 +8,17 @@ Outputs (in data/ next to this script):
     data/gameshare.json      (96 games)
     data/upgrade-path.json   (274 games)
     data/physical.json       (208 games)
+    data/amazon-links.json   (verified official Amazon links, by game title)
+
+Amazon links: physical.json carries an "amazon_url" field per game.
+That field is NOT generated from the workbook — it is merged in from
+data/amazon-links.json (created by hand-verified Amazon research,
+tag sidequestinte-20, only official Amazon.com / publisher-sold
+listings for the exact Switch 2 physical edition). Re-running this
+script preserves those links: if amazon-links.json exists it is
+loaded and merged by exact game title; games with no entry get
+amazon_url = None. Do NOT delete amazon-links.json, or the links
+will be lost on the next regeneration.
 
 Usage:
     python3 build-data.py
@@ -148,6 +159,20 @@ def main():
                 "source_url": link(row[5]),
             }
         )
+
+    # --- Amazon links (merge, do not wipe) --------------------------------
+    # amazon-links.json is the durable source of truth for amazon_url.
+    # It is keyed by exact game title; merge it into the physical rows
+    # so a regeneration never silently deletes the verified links.
+    amazon_path = os.path.join(HERE, "data", "amazon-links.json")
+    amazon_links = {}
+    if os.path.exists(amazon_path):
+        with open(amazon_path, encoding="utf-8") as f:
+            amazon_links = json.load(f)
+        print(f"amazon-links.json: {len(amazon_links)} verified links to merge")
+    for row in physical:
+        entry = amazon_links.get(row["game"])
+        row["amazon_url"] = entry["amazon_url"] if entry else None
 
     out = os.path.join(HERE, "data")
     os.makedirs(out, exist_ok=True)
