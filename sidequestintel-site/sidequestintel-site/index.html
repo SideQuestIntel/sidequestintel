@@ -15,6 +15,8 @@
     <a class="brand" href="/">SideQuest <span>Intel</span></a>
     <nav class="main" aria-label="Main">
       <a href="/">Home</a>
+      <a href="/events/">Events</a>
+      <a href="/covers/">Covers</a>
       <a href="/switch-2/gameshare/">GameShare Guide</a>
       <a href="/switch-2/upgrade-path/">Upgrade Path</a>
       <a href="/switch-2/physical-releases/">Physical Releases</a>
@@ -34,9 +36,18 @@
 
   <h2>NYC Gaming Events</h2>
   <p class="muted">One-off pop-ups, game launches, conventions, expos, and prize tournaments across New York City — the side quests worth leaving the main quest for.</p>
-  <div class="callout">
-    <p><strong>Event listings coming soon</strong> — follow <a href="https://www.instagram.com/sidequestsinnyc">@sidequestsinnyc on Instagram</a> and <a href="https://www.threads.net/@sidequestsinnyc">@sidequestsinnyc on Threads</a> for the latest events.</p>
+  <div class="cards">
+    <a class="card" href="/events/">
+      <h3>NYC Events Calendar — December 2026</h3>
+      <p>Calendar and chronological list of upcoming gaming and nerd events, Dec 6–20, 2026. Past events drop off automatically.</p>
+      <span class="count">View the calendar →</span>
+    </a>
   </div>
+  <h3>Next up</h3>
+  <div class="next-up" id="next-up">
+    <p class="muted">Loading upcoming events…</p>
+  </div>
+  <p class="muted">Follow <a href="https://www.instagram.com/sidequestsinnyc">@sidequestsinnyc on Instagram</a> and <a href="https://www.threads.net/@sidequestsinnyc">@sidequestsinnyc on Threads</a> for the latest events.</p>
 
   <h2>Switch 2 Guides</h2>
   <p class="muted">Searchable guides built from our own lists — no guessing which mode works or what's on the cart.</p>
@@ -55,6 +66,11 @@
       <h3>Switch 2 Physical Releases</h3>
       <p>Every USA physical release: full cartridge, Game-Key Card, or code in a box — with sources.</p>
       <span class="count">208 games</span>
+    </a>
+    <a class="card" href="/covers/">
+      <h3>Printable Covers</h3>
+      <p>Text-based cover templates for Game-Key Card games and Switch 2 Editions — a proper front and spine for your shelf, printable at home.</p>
+      <span class="count">274 covers</span>
     </a>
   </div>
 
@@ -75,5 +91,26 @@
     </nav>
 </div>
 </footer>
+<script>
+(function () {
+  "use strict";
+  function esc(s) { return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+  function fmtTime(t) { if (!t) return null; var h = +t.slice(0,2), m = t.slice(3,5); var ap = h >= 12 ? "pm" : "am"; return (h % 12 || 12) + (m === "00" ? "" : ":" + m) + ap; }
+  function fmtDate(iso) { return new Date(iso + "T12:00:00").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" }); }
+  fetch("/data/events.json").then(function (r) { return r.json(); }).then(function (data) {
+    var d = new Date(), today = d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
+    var next = (data.events || []).filter(function (e) { return e.end_date >= today; })
+      .sort(function (a,b) { return (a.start_date + (a.start_time||"99")) < (b.start_date + (b.start_time||"99")) ? -1 : 1; }).slice(0,3);
+    var el = document.getElementById("next-up");
+    if (!next.length) { el.innerHTML = '<p class="muted">No upcoming events in this list — check back for the next round-up.</p>'; return; }
+    el.innerHTML = next.map(function (e) {
+      var t = fmtTime(e.start_time);
+      return '<a class="event-card" href="/events/" style="text-decoration:none;color:inherit;display:block;"><h3>' + esc(e.title) + (e.spotlight ? ' <span class="badge spot">Spotlight</span>' : "") + '</h3>' +
+        '<p class="ev-meta"><strong>' + esc(fmtDate(e.start_date)) + '</strong>' + (t ? ' · ' + esc(t) : "") + ' · ' + esc(e.venue) + ' — ' + esc(e.borough) + '</p>' +
+        '<p class="ev-meta">' + (e.price ? esc(e.price) : "Check organizer for price") + '</p></a>';
+    }).join("");
+  }).catch(function () { document.getElementById("next-up").innerHTML = '<p class="muted">Could not load upcoming events.</p>'; });
+})();
+</script>
 </body>
 </html>

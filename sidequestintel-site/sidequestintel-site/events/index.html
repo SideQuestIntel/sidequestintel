@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NYC Gaming Events Calendar — December 2026 | SideQuest Intel</title>
+<meta name="description" content="NYC gaming and nerd events Dec 6–20, 2026 — calendar and chronological list, with dates, venues, prices and ticket links only where confirmed.">
+<link rel="stylesheet" href="/styles.css">
+<script src="/app.js" defer></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3222614505329579"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">SideQuest <span>Intel</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/events/">Events</a>
+      <a href="/covers/">Covers</a>
+      <a href="/switch-2/gameshare/">GameShare Guide</a>
+      <a href="/switch-2/upgrade-path/">Upgrade Path</a>
+      <a href="/switch-2/physical-releases/">Physical Releases</a>
+      <a href="/about/">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>NYC Gaming Events — December 2026</h1>
+    <p class="lede">One-off pop-ups, tournaments, card shows, anime meet-ups and markets across NYC and the area, Dec 6–20, 2026. Past events drop off automatically — this page always shows what is still upcoming.</p>
+    <p class="muted small">Last updated Dec 6, 2026. Prices, hours and ticket links are shown only where the organizer confirmed them — where a price or time was unconfirmed or in conflict, the field is left blank. Check the organizer before you travel.</p>
+  </section>
+  <!-- TODO: Replace with AdSense ad unit code after approval, publisher ID ca-pub-XXXXXXXXXX -->
+  <div class="ad-slot" role="complementary" aria-label="Advertisement placeholder"><span>Advertisement</span></div>
+
+  <div class="filters" role="search">
+    <label>Search
+      <input type="search" id="ev-search" placeholder="Search event or venue…" aria-label="Search events">
+    </label>
+    <label>Borough
+      <select id="ev-borough" aria-label="Filter by borough">
+        <option value="">All</option>
+      </select>
+    </label>
+    <label>Category
+      <select id="ev-category" aria-label="Filter by category">
+        <option value="">All</option>
+      </select>
+    </label>
+    <label class="check"><input type="checkbox" id="ev-free"> Free only</label>
+    <label class="check"><input type="checkbox" id="ev-spotlight"> Spotlights only</label>
+  </div>
+
+  <div class="view-toggle" role="group" aria-label="View">
+    <button type="button" id="view-cal" aria-pressed="true">Calendar</button>
+    <button type="button" id="view-list" aria-pressed="false">List</button>
+  </div>
+
+  <p class="result-count" id="ev-count">Loading…</p>
+
+  <section id="calendar-view" aria-label="Calendar view">
+    <div class="cal-head" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+    <div class="cal-grid" id="cal-grid" role="list"></div>
+    <h2 id="day-heading">Pick a day</h2>
+    <p class="muted" id="day-sub">Tap a day in the calendar to see its events.</p>
+    <div id="day-events" class="event-list"></div>
+  </section>
+
+  <section id="list-view" aria-label="List view" hidden>
+    <div id="list-events" class="event-list"></div>
+  </section>
+
+  <!-- TODO: Replace with AdSense ad unit code after approval, publisher ID ca-pub-XXXXXXXXXX -->
+  <div class="ad-slot" role="complementary" aria-label="Advertisement placeholder"><span>Advertisement</span></div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p><a href="/">← Back to SideQuest Intel</a></p>
+    <p>As an Amazon Associate I earn from qualifying purchases. Amazon affiliate links appear on the Physical Releases page where Amazon.com sells the exact Switch 2 physical edition.</p>
+    <p class="small">Event details are compiled from organizer sites, ticket pages and organizer social posts, researched Dec 6, 2026. Times, prices and venues can change — check the organizer before you travel.</p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="/about/">About</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="modal-backdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" id="modal">
+    <button type="button" class="modal-close" id="modal-close" aria-label="Close details">×</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var YEAR = 2026, MONTH = 11; // December 2026 (0-based month)
+  var all = [], selectedDay = null, view = "calendar";
+  var els = {};
+  ["ev-search","ev-borough","ev-category","ev-free","ev-spotlight","ev-count","cal-grid","day-heading","day-sub","day-events","list-events","calendar-view","list-view","view-cal","view-list","modal-backdrop","modal-body","modal-close"].forEach(function (id) { els[id] = document.getElementById(id); });
+
+  function esc(s) { return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+  function todayStr() { var d = new Date(); return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0"); }
+  function isUpcoming(ev) { return ev.end_date >= todayStr(); }
+  function isFree(ev) { return ev.price && /^\s*free/i.test(ev.price); }
+  function fmtTime(t) { if (!t) return null; var h = +t.slice(0,2), m = t.slice(3,5); var ap = h >= 12 ? "pm" : "am"; var hh = h % 12 || 12; return hh + (m === "00" ? "" : ":" + m) + ap; }
+  function fmtDate(iso) { var d = new Date(iso + "T12:00:00"); return d.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" }); }
+  function timeRange(ev) {
+    var a = fmtTime(ev.start_time), b = fmtTime(ev.end_time);
+    if (a && b) return a + "–" + b;
+    if (a) return a;
+    return null;
+  }
+  function dateLabel(ev) {
+    if (ev.start_date === ev.end_date) return fmtDate(ev.start_date);
+    return fmtDate(ev.start_date) + " – " + fmtDate(ev.end_date);
+  }
+  function passesFilters(ev) {
+    var q = els["ev-search"].value.trim().toLowerCase();
+    if (q && (ev.title + " " + ev.venue + " " + ev.address + " " + (ev.organizer||"")).toLowerCase().indexOf(q) === -1) return false;
+    if (els["ev-borough"].value && ev.borough !== els["ev-borough"].value) return false;
+    if (els["ev-category"].value && ev.category !== els["ev-category"].value) return false;
+    if (els["ev-free"].checked && !isFree(ev)) return false;
+    if (els["ev-spotlight"].checked && !ev.spotlight) return false;
+    return true;
+  }
+  function filteredUpcoming() { return all.filter(function (ev) { return isUpcoming(ev) && passesFilters(ev); }); }
+
+  function cardHtml(ev) {
+    var t = timeRange(ev);
+    return '<article class="event-card" data-id="' + esc(ev.id) + '" tabindex="0" role="button" aria-label="Details: ' + esc(ev.title) + '">' +
+      '<h3>' + esc(ev.title) + (ev.spotlight ? ' <span class="badge spot">Spotlight</span>' : "") + '</h3>' +
+      '<p class="ev-meta"><strong>' + esc(dateLabel(ev)) + '</strong>' + (t ? ' · ' + esc(t) : "") + '</p>' +
+      '<p class="ev-meta">' + esc(ev.venue) + ' — ' + esc(ev.borough) + '</p>' +
+      '<p class="ev-meta">' + (ev.price ? esc(ev.price) : "Check organizer for price") + '</p>' +
+      '<p class="ev-cat">' + esc(ev.category) + '</p></article>';
+  }
+
+  function renderList() {
+    var list = filteredUpcoming().slice().sort(function (a,b) { return (a.start_date + (a.start_time||"99")) < (b.start_date + (b.start_time||"99")) ? -1 : 1; });
+    els["list-events"].innerHTML = list.length ? list.map(cardHtml).join("") :
+      '<p class="muted">No upcoming events match those filters. Try clearing the search or a filter.</p>';
+    return list.length;
+  }
+
+  function renderCalendar() {
+    var list = filteredUpcoming();
+    var byDay = {};
+    list.forEach(function (ev) {
+      var d = new Date(ev.start_date + "T12:00:00"), end = new Date(ev.end_date + "T12:00:00");
+      for (var cur = new Date(d); cur <= end; cur.setDate(cur.getDate()+1)) {
+        var key = cur.getFullYear() + "-" + String(cur.getMonth()+1).padStart(2,"0") + "-" + String(cur.getDate()).padStart(2,"0");
+        (byDay[key] = byDay[key] || []).push(ev);
+      }
+    });
+    var first = new Date(YEAR, MONTH, 1), days = new Date(YEAR, MONTH+1, 0).getDate(), startDow = first.getDay();
+    var today = todayStr(), html = "";
+    for (var i = 0; i < startDow; i++) html += '<div class="cal-cell blank" aria-hidden="true"></div>';
+    for (var day = 1; day <= days; day++) {
+      var iso = YEAR + "-12-" + String(day).padStart(2,"0");
+      var evs = (byDay[iso] || []).slice().sort(function (a,b) { return (a.start_time||"99") < (b.start_time||"99") ? -1 : 1; });
+      var cls = "cal-cell" + (iso === today ? " today" : "") + (iso < today ? " past" : "") + (selectedDay === iso ? " selected" : "");
+      html += '<button type="button" class="' + cls + '" data-day="' + iso + '" role="listitem" aria-label="' + fmtDate(iso) + ', ' + evs.length + ' event' + (evs.length === 1 ? "" : "s") + '">' +
+        '<span class="cal-num">' + day + '</span>' +
+        evs.slice(0,3).map(function (e) { return '<span class="cal-chip' + (e.spotlight ? " spot" : "") + '">' + esc(e.title) + '</span>'; }).join("") +
+        (evs.length > 3 ? '<span class="cal-more">+' + (evs.length - 3) + ' more</span>' : "") + '</button>';
+    }
+    els["cal-grid"].innerHTML = html;
+    // Day detail
+    if (selectedDay) {
+      var dayEvs = (byDay[selectedDay] || []).slice().sort(function (a,b) { return (a.start_time||"99") < (b.start_time||"99") ? -1 : 1; });
+      els["day-heading"].textContent = fmtDate(selectedDay);
+      els["day-sub"].textContent = dayEvs.length ? dayEvs.length + " event" + (dayEvs.length === 1 ? "" : "s") + " — tap one for details." : "No events that match your filters on this day.";
+      els["day-events"].innerHTML = dayEvs.map(cardHtml).join("");
+    } else {
+      els["day-heading"].textContent = "Pick a day";
+      els["day-sub"].textContent = "Tap a day in the calendar to see its events.";
+      els["day-events"].innerHTML = "";
+    }
+    return list.length;
+  }
+
+  function render() {
+    var n = view === "calendar" ? renderCalendar() : renderList();
+    if (view === "calendar") renderListCountOnly(n); else renderCalendarCountOnly(n);
+    els["ev-count"].textContent = n + " upcoming event" + (n === 1 ? "" : "s");
+    els["view-cal"].setAttribute("aria-pressed", view === "calendar" ? "true" : "false");
+    els["view-list"].setAttribute("aria-pressed", view === "list" ? "true" : "false");
+    els["calendar-view"].hidden = view !== "calendar";
+    els["list-view"].hidden = view !== "list";
+  }
+  function renderListCountOnly(n) { /* list is rendered on demand when switching; keep count from calendar */ }
+  function renderCalendarCountOnly(n) { /* calendar grid is rendered on demand when switching */ }
+
+  function setView(v) { view = v; if (v === "list") renderList(); else renderCalendar(); render(); }
+
+  function openModal(ev) {
+    var t = timeRange(ev);
+    var rows = "";
+    rows += "<p><strong>" + esc(dateLabel(ev)) + "</strong>" + (t ? " · " + esc(t) : "") + "</p>";
+    rows += "<p>" + esc(ev.venue) + "<br>" + esc(ev.address) + "<br>" + esc(ev.borough) + "</p>";
+    rows += "<p><strong>Price:</strong> " + (ev.price ? esc(ev.price) : "Check organizer") + (ev.price_note ? " — " + esc(ev.price_note) : "") + "</p>";
+    if (ev.age) rows += "<p><strong>Age:</strong> " + esc(ev.age) + "</p>";
+    rows += "<p><strong>Category:</strong> " + esc(ev.category) + (ev.spotlight ? ' <span class="badge spot">Spotlight</span>' : "") + "</p>";
+    if (ev.organizer) rows += "<p><strong>Organizer:</strong> " + esc(ev.organizer) + (ev.organizer_handle ? " (" + esc(ev.organizer_handle) + ")" : "") + "</p>";
+    if (ev.notes) rows += "<p>" + esc(ev.notes) + "</p>";
+    if (ev.ticket_url) rows += '<p><a href="' + esc(ev.ticket_url) + '" target="_blank" rel="noopener">' + esc(ev.ticket_label || "Tickets") + ' ↗</a></p>';
+    else rows += '<p class="muted">No ticket link in the verified list — check the organizer.</p>';
+    if (ev.source_url && ev.source_url !== ev.ticket_url) rows += '<p class="small muted">Source: <a href="' + esc(ev.source_url) + '" target="_blank" rel="noopener">organizer</a></p>';
+    else if (ev.source_url) rows += '<p class="small muted">Source: organizer</p>';
+    els["modal-body"].innerHTML = "<h2 id=\"modal-title\" tabindex=\"-1\">" + esc(ev.title) + "</h2>" + rows;
+    els["modal-backdrop"].hidden = false;
+    document.getElementById("modal-title").focus();
+  }
+  function closeModal() { els["modal-backdrop"].hidden = true; }
+
+  document.addEventListener("click", function (e) {
+    var cell = e.target.closest("[data-day]");
+    if (cell) { selectedDay = cell.getAttribute("data-day"); render(); return; }
+    var card = e.target.closest(".event-card");
+    if (card) { var ev = all.find(function (x) { return x.id === card.getAttribute("data-id"); }); if (ev) openModal(ev); return; }
+    if (e.target === els["modal-backdrop"]) closeModal();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closeModal();
+    if ((e.key === "Enter" || e.key === " ") && e.target.classList && e.target.classList.contains("event-card")) { e.preventDefault(); var ev = all.find(function (x) { return x.id === e.target.getAttribute("data-id"); }); if (ev) openModal(ev); }
+  });
+  els["modal-close"].addEventListener("click", closeModal);
+  els["view-cal"].addEventListener("click", function () { setView("calendar"); });
+  els["view-list"].addEventListener("click", function () { setView("list"); });
+  ["ev-search","ev-borough","ev-category","ev-free","ev-spotlight"].forEach(function (id) {
+    els[id].addEventListener("input", render);
+    els[id].addEventListener("change", render);
+  });
+
+  fetch("/data/events.json").then(function (r) { if (!r.ok) throw new Error("Could not load events (" + r.status + ")"); return r.json(); })
+  .then(function (data) {
+    all = data.events || data;
+    // Populate filters
+    var boroughs = [...new Set(all.map(function (e) { return e.borough; }))].sort();
+    var cats = [...new Set(all.map(function (e) { return e.category; }))].sort();
+    boroughs.forEach(function (b) { var o = document.createElement("option"); o.textContent = b; els["ev-borough"].appendChild(o); });
+    cats.forEach(function (c) { var o = document.createElement("option"); o.textContent = c; els["ev-category"].appendChild(o); });
+    // Default view: List on small screens, Calendar on desktop
+    view = window.innerWidth < 640 ? "list" : "calendar";
+    // Default selected day: today if it has events, else the next upcoming day
+    var upcoming = all.filter(isUpcoming).sort(function (a,b) { return a.start_date < b.start_date ? -1 : 1; });
+    selectedDay = upcoming.length ? upcoming[0].start_date : null;
+    if (view === "list") renderList(); else renderCalendar();
+    render();
+  })
+  .catch(function (err) {
+    els["ev-count"].textContent = "Could not load events. " + err.message;
+    els["list-events"].innerHTML = '<p class="muted">Could not load the events list.</p>';
+  });
+})();
+</script>
+</body>
+</html>

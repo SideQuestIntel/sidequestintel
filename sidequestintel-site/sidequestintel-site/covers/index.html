@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Printable Covers for Game-Key Card &amp; Switch 2 Editions | SideQuest Intel</title>
+<meta name="description" content="Printable text-based cover templates for Switch 2 Game-Key Card games and Switch 2 Editions — a nicer front and spine for your shelf. No official art, no downloads of key art: clean templates you can print at home.">
+<link rel="stylesheet" href="/styles.css">
+<script src="/app.js" defer></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3222614505329579"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">SideQuest <span>Intel</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/events/">Events</a>
+      <a href="/covers/">Covers</a>
+      <a href="/switch-2/gameshare/">GameShare Guide</a>
+      <a href="/switch-2/upgrade-path/">Upgrade Path</a>
+      <a href="/switch-2/physical-releases/">Physical Releases</a>
+      <a href="/about/">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Printable Covers</h1>
+    <p class="lede">A Game-Key Card ships in a plain box with a download code inside — so on the shelf it looks like nothing. These clean, text-based covers give it a proper front and spine, so your Game-Key Card games and Switch 2 Editions look like real physical games next to the rest of your collection.</p>
+  </section>
+  <!-- TODO: Replace with AdSense ad unit code after approval, publisher ID ca-pub-XXXXXXXXXX -->
+  <div class="ad-slot" role="complementary" aria-label="Advertisement placeholder"><span>Advertisement</span></div>
+
+  <div class="rule">
+    <p><strong>Template collection — not official art.</strong> These covers are simple text templates made for this site: game title, publisher, and format, rendered in your browser. They use no official box art, key art, or AI-generated images. Full remade artwork is coming later, and community submissions are welcome — get in touch via <a href="https://www.instagram.com/sidequestsinnyc">@sidequestsinnyc on Instagram</a>.</p>
+  </div>
+
+  <h2>How to print</h2>
+  <div class="content">
+    <ul>
+      <li>Tap a cover to open it, then use the <strong>Print this cover</strong> button — only that cover prints, not the whole page.</li>
+      <li>Print at 100% (no “fit to page”) on regular or photo paper.</li>
+      <li>Print size has not been measured against every case, so <strong>check the fit against your case insert before cutting</strong> — trim along the template edge lines and fold the spine where marked.</li>
+      <li>Slip the printed cover into your Switch 2 game case in place of the plain Game-Key Card insert.</li>
+    </ul>
+  </div>
+
+  <div class="filters" role="search">
+    <label>Search
+      <input type="search" id="cv-search" placeholder="Search title or publisher…" aria-label="Search covers">
+    </label>
+    <label>Format
+      <select id="cv-format" aria-label="Filter by format">
+        <option value="">All formats</option>
+        <option>Game-Key Card</option>
+        <option>Switch 2 Edition</option>
+      </select>
+    </label>
+    <label>Sort
+      <select id="cv-sort" aria-label="Sort covers">
+        <option value="az">Title A–Z</option>
+        <option value="date">Release date (newest first)</option>
+        <option value="date-old">Release date (oldest first)</option>
+      </select>
+    </label>
+  </div>
+
+  <p class="result-count" id="cv-count">Loading…</p>
+
+  <div id="cover-grid" class="cover-grid" role="list"></div>
+  <p class="muted" id="cv-empty" hidden>No covers match those filters. Try clearing the search or a filter.</p>
+
+  <!-- TODO: Replace with AdSense ad unit code after approval, publisher ID ca-pub-XXXXXXXXXX -->
+  <div class="ad-slot" role="complementary" aria-label="Advertisement placeholder"><span>Advertisement</span></div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p><a href="/">← Back to SideQuest Intel</a></p>
+    <p>As an Amazon Associate I earn from qualifying purchases. Amazon affiliate links appear on the Physical Releases page where Amazon.com sells the exact Switch 2 physical edition.</p>
+    <p class="small">Covers are text templates made for SideQuest Intel. They are not official Nintendo or publisher artwork, and are not affiliated with or endorsed by Nintendo or any publisher. Game data is compiled from Nintendo store listings and publisher sources.</p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="/about/">About</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="modal-backdrop" hidden>
+  <div class="modal cover-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" id="modal">
+    <button type="button" class="modal-close" id="modal-close" aria-label="Close details">×</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<div id="print-sheet" aria-hidden="true"></div>
+
+<script>
+(function () {
+  "use strict";
+  var all = [];
+  var els = {};
+  ["cv-search","cv-format","cv-sort","cv-count","cover-grid","cv-empty","modal-backdrop","modal-body","modal-close","print-sheet"].forEach(function (id) { els[id] = document.getElementById(id); });
+
+  function esc(s) { return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+  function badge(c) { return c.format === "Game-Key Card" ? '<span class="badge gkc">Game-Key Card</span>' : '<span class="badge ed">Switch 2 Edition</span>'; }
+  function displayTitle(c) { return c.edition_name || c.title; }
+
+  function coverArt(c, large) {
+    var cls = "cover-art" + (large ? " large" : "");
+    return '<div class="' + cls + '" aria-hidden="true">' +
+      '<div class="cover-spine"><span>' + esc(c.title) + '</span></div>' +
+      '<div class="cover-front">' +
+        '<span class="cover-brand">SideQuest Intel</span>' +
+        '<span class="cover-title">' + esc(c.title) + '</span>' +
+        '<span class="cover-pub">' + esc(c.publisher) + '</span>' +
+        '<span class="cover-format">' + esc(c.format) + '</span>' +
+      '</div></div>';
+  }
+
+  function cardHtml(c) {
+    return '<article class="cover-card" data-id="' + esc(c.id) + '" tabindex="0" role="button" aria-label="Cover details: ' + esc(c.title) + '">' +
+      coverArt(c, false) +
+      '<h3>' + esc(c.title) + '</h3>' +
+      '<p class="ev-meta">' + (c.publisher ? esc(c.publisher) + ' · ' : "") + esc(c.release_date || "Date TBA") + '</p>' +
+      '<p>' + badge(c) + '</p></article>';
+  }
+
+  function filtered() {
+    var q = els["cv-search"].value.trim().toLowerCase();
+    var fmt = els["cv-format"].value;
+    var list = all.filter(function (c) {
+      if (fmt && c.format !== fmt) return false;
+      if (q && (c.title + " " + c.publisher).toLowerCase().indexOf(q) === -1) return false;
+      return true;
+    });
+    var sort = els["cv-sort"].value;
+    list.sort(function (a, b) {
+      if (sort === "date") return (b.release_iso || "9999") < (a.release_iso || "9999") ? -1 : 1;
+      if (sort === "date-old") return (a.release_iso || "9999") < (b.release_iso || "9999") ? -1 : 1;
+      return a.title.toLowerCase() < b.title.toLowerCase() ? -1 : 1;
+    });
+    return list;
+  }
+
+  function render() {
+    var list = filtered();
+    var gkc = all.filter(function (c) { return c.format === "Game-Key Card"; }).length;
+    var ed = all.length - gkc;
+    els["cv-count"].textContent = list.length + " of " + all.length + " covers · " + gkc + " Game-Key Card • " + ed + " Switch 2 Edition";
+    els["cover-grid"].innerHTML = list.map(cardHtml).join("");
+    els["cv-empty"].hidden = list.length > 0;
+  }
+
+  function printSheetHtml(c) {
+    return '<div class="print-cover">' +
+      '<div class="print-cut">Cut along this edge — fold the spine where marked</div>' +
+      coverArt(c, true) +
+      '<div class="print-back">' +
+        '<p><strong>' + esc(displayTitle(c)) + '</strong></p>' +
+        '<p>Publisher: ' + esc(c.publisher) + '<br>Format: ' + esc(c.format) + '<br>Release date: ' + esc(c.release_date || "TBA") + '</p>' +
+        (c.notes ? '<p>' + esc(c.notes) + '</p>' : "") +
+        '<p class="small muted">Text template from SideQuest Intel — not official artwork. Print at 100%; check fit against your case insert before cutting.</p>' +
+      '</div></div>';
+  }
+
+  function openModal(c) {
+    var html = coverArt(c, true) +
+      '<h2 id="modal-title" tabindex="-1">' + esc(c.title) + '</h2>' +
+      '<p>' + (c.publisher ? '<strong>' + esc(c.publisher) + '</strong> · ' : "") + esc(c.release_date || "Date TBA") + '</p>' +
+      '<p>' + badge(c) + '</p>' +
+      (c.edition_name && c.edition_name !== c.title ? '<p class="muted">Full edition name: ' + esc(c.edition_name) + '</p>' : "") +
+      (c.notes ? '<p>' + esc(c.notes) + '</p>' : "") +
+      '<p class="small muted">Text template — no official box art. Print at 100%; check fit against your case insert before cutting.</p>' +
+      '<p><button type="button" class="btn" id="print-btn">Print this cover</button></p>' +
+      '<p><a href="' + esc(c.guide_url) + '">' + esc(c.guide_label) + ' ↗</a>' +
+      (c.amazon_url ? ' · <a href="' + esc(c.amazon_url) + '" target="_blank" rel="noopener sponsored">Buy on Amazon</a>' : "") + '</p>';
+    els["modal-body"].innerHTML = html;
+    els["modal-backdrop"].hidden = false;
+    document.getElementById("modal-title").focus();
+    document.getElementById("print-btn").addEventListener("click", function () {
+      els["print-sheet"].innerHTML = printSheetHtml(c);
+      document.body.classList.add("printing");
+      window.print();
+    });
+  }
+  function closeModal() { els["modal-backdrop"].hidden = true; }
+
+  window.addEventListener("afterprint", function () {
+    document.body.classList.remove("printing");
+    els["print-sheet"].innerHTML = "";
+  });
+  document.addEventListener("click", function (e) {
+    var card = e.target.closest(".cover-card");
+    if (card) { var c = all.find(function (x) { return x.id === card.getAttribute("data-id"); }); if (c) openModal(c); return; }
+    if (e.target === els["modal-backdrop"]) closeModal();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closeModal();
+    if ((e.key === "Enter" || e.key === " ") && e.target.classList && e.target.classList.contains("cover-card")) { e.preventDefault(); var c = all.find(function (x) { return x.id === e.target.getAttribute("data-id"); }); if (c) openModal(c); }
+  });
+  els["modal-close"].addEventListener("click", closeModal);
+  ["cv-search","cv-format","cv-sort"].forEach(function (id) {
+    els[id].addEventListener("input", render);
+    els[id].addEventListener("change", render);
+  });
+
+  fetch("/data/covers.json").then(function (r) { if (!r.ok) throw new Error("Could not load covers (" + r.status + ")"); return r.json(); })
+  .then(function (data) { all = data.covers || []; render(); })
+  .catch(function (err) {
+    els["cv-count"].textContent = "Could not load covers. " + err.message;
+    els["cv-empty"].hidden = false;
+  });
+})();
+</script>
+</body>
+</html>
