@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Switch 2 Physical Releases — Full Cartridge vs Game-Key Card | SideQuest Intel</title>
-<meta name="description" content="Every Switch 2 physical release in the USA — 208 games: full cartridge, Game-Key Card, or code in a box, with USA physical release dates and sources.">
+<meta name="description" content="Every Switch 2 physical release in the USA — 208 games: full cartridge, Game-Key Card, or code in a box, with USA physical release dates.">
 <link rel="stylesheet" href="/styles.css">
 <script src="/app.js" defer></script>
 </head>
@@ -47,10 +47,10 @@
   <div class="table-wrap">
     <table>
       <thead>
-        <tr><th>Game</th><th>Publisher</th><th>Release date</th><th>Format</th><th>Notes</th><th>Source</th><th>Amazon</th></tr>
+        <tr><th>Game</th><th>Publisher</th><th>Release date</th><th>Format</th><th>Notes</th><th>Amazon</th></tr>
       </thead>
       <tbody id="rows">
-        <tr><td colspan="7" class="muted">Loading games…</td></tr>
+        <tr><td colspan="6" class="muted">Loading games…</td></tr>
       </tbody>
     </table>
   </div>
@@ -77,7 +77,6 @@ document.addEventListener("DOMContentLoaded", function () {
         "<td class=\"nowrap\">" + SQI.esc(r.release_date) + "</td>" +
         "<td><span class=\"pill\">" + SQI.esc(r.format) + "</span></td>" +
         "<td>" + SQI.esc(r.notes) + "</td>" +
-        "<td>" + SQI.linkOrText(r.source, r.source_url) + "</td>" +
         "<td>" + (r.amazon_url ? "<a href=\"" + SQI.esc(r.amazon_url) + "\" target=\"_blank\" rel=\"noopener sponsored\">Buy on Amazon</a>" : "") + "</td></tr>";
     }
   });
