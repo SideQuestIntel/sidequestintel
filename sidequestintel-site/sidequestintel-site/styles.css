@@ -94,3 +94,29 @@ footer.site p { margin: 6px 0; }
   .filters input[type="search"] { min-width: 0; width: 100%; }
   .filters label { flex: 1 1 140px; }
 }
+
+/* Banner ad placeholders — no ad network code runs here yet. */
+.ad-slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 90px;
+  margin: 24px 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.footer-nav { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 12px 0 4px; }
+.footer-nav a { text-decoration: none; font-weight: 600; }
+.footer-nav a:hover { text-decoration: underline; }
+.content { max-width: 720px; }
+.content ul { padding-left: 20px; }
+.content li { margin-bottom: 6px; }
+@media (max-width: 640px) {
+  .ad-slot { min-height: 50px; }
+}
