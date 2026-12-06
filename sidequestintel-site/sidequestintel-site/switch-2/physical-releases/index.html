@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Switch 2 Physical Releases — Full Cartridge vs Game-Key Card | SideQuest Intel</title>
+<meta name="description" content="Every Switch 2 physical release in the USA — 208 games: full cartridge, Game-Key Card, or code in a box, with USA physical release dates and sources.">
+<link rel="stylesheet" href="/styles.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">SideQuest <span>Intel</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/switch-2/gameshare/">GameShare Guide</a>
+      <a href="/switch-2/upgrade-path/">Upgrade Path</a>
+      <a href="/switch-2/physical-releases/">Physical Releases</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Switch 2 Physical Releases</h1>
+    <p class="lede">208 USA physical releases: full cartridge, Game-Key Card, or code in a box. Dates are USA physical release dates — some physical editions arrived weeks after the digital release. Limited Run Games dates are preorder dates.</p>
+  </section>
+
+  <div class="filters" role="search">
+    <label>Search
+      <input type="search" data-search placeholder="Search game or publisher…" aria-label="Search game or publisher">
+    </label>
+    <label>Format
+      <select data-filter="format" aria-label="Filter by format">
+        <option value="">All</option>
+        <option>Full cartridge</option>
+        <option>Game-Key Card</option>
+        <option>Code in a box</option>
+        <option>To verify</option>
+      </select>
+    </label>
+  </div>
+
+  <p class="result-count" id="count">Loading…</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Game</th><th>Publisher</th><th>Release date</th><th>Format</th><th>Notes</th><th>Source</th></tr>
+      </thead>
+      <tbody id="rows">
+        <tr><td colspan="6" class="muted">Loading games…</td></tr>
+      </tbody>
+    </table>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p><a href="/">← Back to SideQuest Intel</a></p>
+    <p>As an Amazon Associate I earn from qualifying purchases. Affiliate links are not yet added to this site.</p>
+    <p class="small">A Switch 1 cartridge playable on Switch 2 is not a Switch 2 physical release and is not listed. “To verify” rows are games whose physical format could not be confirmed from a reliable source.</p>
+  </div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  SQI.init({
+    json: "/data/physical.json",
+    tbodyId: "rows",
+    countId: "count",
+    searchFields: ["game", "publisher"],
+    rowHtml: function (r) {
+      return "<tr><td><strong>" + SQI.esc(r.game) + "</strong></td>" +
+        "<td>" + SQI.esc(r.publisher) + "</td>" +
+        "<td class=\"nowrap\">" + SQI.esc(r.release_date) + "</td>" +
+        "<td><span class=\"pill\">" + SQI.esc(r.format) + "</span></td>" +
+        "<td>" + SQI.esc(r.notes) + "</td>" +
+        "<td>" + SQI.linkOrText(r.source, r.source_url) + "</td></tr>";
+    }
+  });
+});
+</script>
+</body>
+</html>

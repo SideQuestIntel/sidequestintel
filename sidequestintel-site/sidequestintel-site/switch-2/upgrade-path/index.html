@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Switch 1 to Switch 2 Upgrade Path — Every Game, Price &amp; Improvements | SideQuest Intel</title>
+<meta name="description" content="Switch 1 to Switch 2 upgrade path for 274 games: upgrade pack or Switch 2 Edition, what it costs, and what improves — resolution, frame rate, HDR, VRR, mouse controls, GameShare, and more.">
+<link rel="stylesheet" href="/styles.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">SideQuest <span>Intel</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/switch-2/gameshare/">GameShare Guide</a>
+      <a href="/switch-2/upgrade-path/">Upgrade Path</a>
+      <a href="/switch-2/physical-releases/">Physical Releases</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Switch 1 to Switch 2 Upgrade Path</h1>
+    <p class="lede">274 games with a Switch 2 Edition or upgrade pack: what it costs, and what actually improves over the Switch 1 version. Improvements listed are new for the Switch 2 Edition only.</p>
+  </section>
+
+  <div class="filters" role="search">
+    <label>Search
+      <input type="search" data-search placeholder="Search title, developer, publisher…" aria-label="Search title, developer or publisher">
+    </label>
+    <label>Upgradeable?
+      <select data-filter="upgradeable" aria-label="Filter by upgrade type">
+        <option value="">All</option>
+        <option>Upgrade Pack</option>
+        <option>Discount</option>
+        <option>No Upgrade Path</option>
+        <option>Free Game</option>
+      </select>
+    </label>
+    <label>Cost
+      <select data-filter="cost" aria-label="Filter by cost">
+        <option value="">All</option>
+        <option value="free">Free ($0.00)</option>
+        <option value="under5">Under $5</option>
+        <option value="5to10">$5 – $10</option>
+        <option value="over10">Over $10</option>
+        <option value="fullprice">Full Price</option>
+      </select>
+    </label>
+  </div>
+
+  <p class="result-count" id="count">Loading…</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Title</th><th>Developer</th><th>Publisher</th><th>Release date</th><th>Upgradeable?</th><th>Cost</th><th>Improvements</th><th>Notes</th><th>Switch 1 Version</th><th>Switch 2 Version</th></tr>
+      </thead>
+      <tbody id="rows">
+        <tr><td colspan="10" class="muted">Loading games…</td></tr>
+      </tbody>
+    </table>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p><a href="/">← Back to SideQuest Intel</a></p>
+    <p>As an Amazon Associate I earn from qualifying purchases. Affiliate links are not yet added to this site.</p>
+    <p class="small">“Discount” rows are Arcade Archives 2 titles and similar re-releases sold at a discount rather than as an upgrade pack. “No Upgrade Path” means a full-price Switch 2 Edition is the only option. Title, developer, and publisher links go to Wikipedia (official site where there is no article); version links go to the Nintendo US store.</p>
+  </div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  SQI.init({
+    json: "/data/upgrade-path.json",
+    tbodyId: "rows",
+    countId: "count",
+    searchFields: ["title", "developer", "publisher"],
+    costBucket: function (r) {
+      if (r.cost === "Full Price") return "fullprice";
+      if (r.cost_value == null) return "";
+      if (r.cost_value === 0) return "free";
+      if (r.cost_value < 5) return "under5";
+      if (r.cost_value <= 10) return "5to10";
+      return "over10";
+    },
+    rowHtml: function (r) {
+      var imp = "";
+      if (r.improvements_list && r.improvements_list.length) {
+        imp = '<ul class="imp">' + r.improvements_list.map(function (s) {
+          return "<li>" + SQI.esc(s) + "</li>";
+        }).join("") + "</ul>";
+      }
+      return "<tr><td><strong>" + SQI.linkOrText(r.title, r.title_url) + "</strong></td>" +
+        "<td>" + SQI.linkOrText(r.developer, r.developer_url) + "</td>" +
+        "<td>" + SQI.linkOrText(r.publisher, r.publisher_url) + "</td>" +
+        "<td class=\"nowrap\">" + SQI.esc(r.release_date) + "</td>" +
+        "<td><span class=\"pill\">" + SQI.esc(r.upgradeable) + "</span></td>" +
+        "<td class=\"nowrap\">" + SQI.esc(r.cost) + "</td>" +
+        "<td class=\"imp\">" + imp + "</td>" +
+        "<td>" + SQI.esc(r.notes) + "</td>" +
+        "<td>" + SQI.linkOrText(r.switch1_version, r.switch1_url) + "</td>" +
+        "<td>" + SQI.linkOrText(r.switch2_version, r.switch2_url) + "</td></tr>";
+    }
+  });
+});
+</script>
+</body>
+</html>

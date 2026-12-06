@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Switch 2 GameShare Guide — Every Game, Local vs Online | SideQuest Intel</title>
+<meta name="description" content="Switch 2 GameShare guide: 96 games with local GameShare and online GameShare via GameChat, and exactly what you can share in each game — modes, player counts, and limits.">
+<link rel="stylesheet" href="/styles.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">SideQuest <span>Intel</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/switch-2/gameshare/">GameShare Guide</a>
+      <a href="/switch-2/upgrade-path/">Upgrade Path</a>
+      <a href="/switch-2/physical-releases/">Physical Releases</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Switch 2 GameShare Guide</h1>
+    <p class="lede">Every game that supports GameShare — locally, online via GameChat, or both — and exactly what you can share in each one. 96 games.</p>
+  </section>
+
+  <div class="rule">
+    <p><strong>How GameShare works:</strong> only a Switch 2 can host and share a game. Switch 1 systems can only receive. Up to three other systems can join locally, for four players total. Some games have extra limits — see the “What You Can Share” column.</p>
+  </div>
+
+  <div class="filters" role="search">
+    <label>Search
+      <input type="search" data-search placeholder="Search by game name…" aria-label="Search by game name">
+    </label>
+    <label>Publisher type
+      <select data-filter="publisher_type" aria-label="Filter by publisher type">
+        <option value="">All</option>
+        <option>Nintendo</option>
+        <option>3rd-party</option>
+        <option>Indie</option>
+      </select>
+    </label>
+    <label>Local GameShare
+      <select data-filter="local" aria-label="Filter by local GameShare">
+        <option value="">All</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+    </label>
+    <label>Online via GameChat
+      <select data-filter="online" aria-label="Filter by online GameShare">
+        <option value="">All</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+    </label>
+  </div>
+
+  <p class="result-count" id="count">Loading…</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Game</th><th>Publisher</th><th>Local</th><th>Online</th><th>What You Can Share</th><th>Notes</th></tr>
+      </thead>
+      <tbody id="rows">
+        <tr><td colspan="6" class="muted">Loading games…</td></tr>
+      </tbody>
+    </table>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p><a href="/">← Back to SideQuest Intel</a></p>
+    <p>As an Amazon Associate I earn from qualifying purchases. Affiliate links are not yet added to this site.</p>
+    <p class="small">Compiled from Nintendo US store GameShare tags, verified against Nintendo's own local and online GameShare lists. Some games use a Friend's Pass instead of GameShare for online play — see the Notes column.</p>
+  </div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  SQI.init({
+    json: "/data/gameshare.json",
+    tbodyId: "rows",
+    countId: "count",
+    searchFields: ["game"],
+    rowHtml: function (r) {
+      return "<tr><td><strong>" + SQI.esc(r.game) + "</strong></td>" +
+        "<td>" + SQI.esc(r.publisher_type) + "</td>" +
+        "<td>" + SQI.badge(r.local) + "</td>" +
+        "<td>" + SQI.badge(r.online) + "</td>" +
+        "<td class=\"share\"><strong>" + SQI.esc(r.share) + "</strong></td>" +
+        "<td>" + SQI.esc(r.notes) + "</td></tr>";
+    }
+  });
+});
+</script>
+</body>
+</html>
