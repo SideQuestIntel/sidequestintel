@@ -1,0 +1,5 @@
+name = "sidequestintel"
+compatibility_date = "2026-12-05"
+
+[assets]
+directory = "./sidequestintel-site/sidequestintel-site"
