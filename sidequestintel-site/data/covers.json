@@ -110,7 +110,7 @@
    "edition_name": "Fitness Boxing 3: Your Personal Trainer – Nintendo Switch 2 Edition",
    "release_date": "July 16, 2026",
    "release_iso": "2026-07-16",
-   "notes": "Physical edition is a full cartridge, but US retail availability is thin (Target US lists only the digital edition; physical seen via import retailers). One source (shelf-lives) claims download-only.",
+   "notes": "No US physical release — US is digital-only; physical copies are Japanese/Asian imports. Front shown is a mockup of what a US box would look like.",
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
@@ -126,11 +126,19 @@
     },
     "modified": {
      "label": "Modified Switch 2 Box",
-     "front": null,
+     "front": "/covers/images/modified/fitness-boxing-3-your-personal-trainer-nintendo-switch-2-edition-modified-front.jpg",
      "back": null,
      "spine": null,
      "wrap": null,
-     "source": null
+     "source": "Clean edit mockup supplied by Side (Gemini-made), uniform 1165x1893, banner matched to other covers, no red border. No US physical release exists."
+    },
+    "mockup": {
+     "label": "US Mockup",
+     "front": "/covers/images/original/fitness-boxing-3-your-personal-trainer-nintendo-switch-2-edition-mockup-front.jpg",
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": "Mockup of a hypothetical US physical release (no US physical edition exists; US is digital-only, physical is JP/Asian import). Cropped inside case frame to uniform 1165x1893, no red border."
     }
    }
   },
@@ -600,7 +608,7 @@
    }
   },
   {
-   "title": "The Legend of Zelda: Ocarina of Time (2026 remake)",
+   "title": "The Legend of Zelda: Ocarina of Time",
    "publisher": "Nintendo",
    "format": "Full cartridge",
    "edition_name": "",

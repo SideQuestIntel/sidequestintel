@@ -3679,10 +3679,11 @@
   "cost": "$0.00",
   "cost_value": 0,
   "notes": "Free-to-play co-op looter shooter; separate free Switch 2 listing",
-  "improvements": "Res: 1080p (Switch 1: dynamic 540–720p docked / 432–720p handheld)\nFPS: 60 (Switch 1: 30)\nVisuals: DLSS\nLoad: faster\nMouse support",
+  "improvements": "Res: 1080p (Switch 1: dynamic 540–720p docked / 432–720p handheld)\nFPS: 60, plus 40Hz mode (handheld and docked) with higher average resolution (Switch 1: 30)\nVRR: docked support in 40Hz mode (with LFC, requires 120Hz display) and 60Hz mode\nVisuals: DLSS\nLoad: faster\nMouse support",
   "improvements_list": [
    "Res: 1080p (Switch 1: dynamic 540–720p docked / 432–720p handheld)",
-   "FPS: 60 (Switch 1: 30)",
+   "FPS: 60, plus 40Hz mode (handheld and docked) with higher average resolution (Switch 1: 30)",
+   "VRR: docked support in 40Hz mode (with LFC, requires 120Hz display) and 60Hz mode",
    "Visuals: DLSS",
    "Load: faster",
    "Mouse support"
@@ -7447,13 +7448,13 @@
   "upgradeable": "Upgrade Pack",
   "cost": "$0.00",
   "cost_value": 0,
-  "notes": "Free upgrade for existing Switch owners (digital copy on the same Nintendo account, or physical copy). Definitive Edition is also sold separately on Switch 2.",
-  "improvements": "Res: higher resolutions in docked and handheld modes\nFPS: 120fps mode\nVisuals: enhanced lighting and ambient occlusion effects, higher-fidelity textures and shadows\nContent: Trowzer's Top Tonic Pack DLC included, two orchestrated audio tracks",
+  "notes": "Free upgrade for existing Switch owners, digital and physical. Digital: redeem the separate Definitive Edition version on Switch 2 at no additional cost (same Nintendo account). Physical: insert the Switch 1 cart, download the update, then turn on Performance Mode in Options — cart required to play; Trowzer's Top Tonic Pack DLC is not included via the physical route. Definitive Edition is also sold separately on Switch 2.",
+  "improvements": "Res: higher resolutions in docked and handheld modes\nFPS: 120fps mode\nVisuals: enhanced lighting and ambient occlusion effects, higher-fidelity textures and shadows\nContent: Trowzer's Top Tonic Pack DLC included (digital/standalone; not via physical cart route), two orchestrated audio tracks",
   "improvements_list": [
    "Res: higher resolutions in docked and handheld modes",
    "FPS: 120fps mode",
    "Visuals: enhanced lighting and ambient occlusion effects, higher-fidelity textures and shadows",
-   "Content: Trowzer's Top Tonic Pack DLC included, two orchestrated audio tracks"
+   "Content: Trowzer's Top Tonic Pack DLC included (digital/standalone; not via physical cart route), two orchestrated audio tracks"
   ],
   "switch1_version": "Yooka-Laylee and the Impossible Lair",
   "switch1_url": "https://www.nintendo.com/us/store/products/yooka-laylee-and-the-impossible-lair-switch/",

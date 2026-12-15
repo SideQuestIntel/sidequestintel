@@ -381,7 +381,7 @@
   "local": "Yes",
   "online": "No",
   "share": "Play Now — 2 systems, versus/co-op, via GameShare LOCAL ONLY",
-  "notes": "Check before publishing: some older lists said online = Yes. NintendoEverything Dec 1 list says Local only."
+  "notes": "Local only — online GameShare is not supported."
  },
  {
   "game": "NBA 2K27",
@@ -669,7 +669,7 @@
   "local": "Yes",
   "online": "Yes",
   "share": "GameShare LIMITED — Mario Party mode, Mega Wiggler's Tree Party board only, Party Rules + 30 selected minigames, up to 4 players. Jamboree TV modes (Bowser Live, Carnival Coaster) NOT via GameShare",
-  "notes": "Check before publishing: some older lists said online = No. Nintendo US online tag + NintendoEverything Dec 1 list say Yes."
+  "notes": "Online GameShare supported via GameChat, in addition to local."
  },
  {
   "game": "Survival Kids",

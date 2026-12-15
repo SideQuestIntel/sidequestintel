@@ -243,7 +243,7 @@ th.sortable .sort-arrow { font-size: 0.75em; margin-left: 4px; }
 .version-toggle { justify-content: center; margin-bottom: 8px; }
 .version-toggle button:disabled { opacity: .4; cursor: default; }
 .box3d-back-full { background-size: cover; background-position: center; }
-.box3d-spine-img { background-size: cover; background-position: center; }
+.box3d-spine-img { background-size: 100% 100%; background-position: center; }
 
 .foil-sheen { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: screen; opacity: .55;
   background:
@@ -252,3 +252,11 @@ th.sortable .sort-arrow { font-size: 0.75em; margin-left: 4px; }
   background-size: 250% 250%, 200% 200%;
   background-position: var(--foil-shift, 50%) 50%, var(--foil-shift, 50%) 50%;
   filter: hue-rotate(var(--foil-hue, 0deg)); }
+
+/* Wide desktop layout + top table scrollbar */
+@media (min-width: 1200px) {
+  .wrap { max-width: 1520px; }
+}
+.table-scroll-top { overflow-x: auto; overflow-y: hidden; height: 16px; margin-bottom: 6px; }
+.table-scroll-top > div { height: 1px; }
+td.imp { min-width: 300px; }

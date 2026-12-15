@@ -233,7 +233,7 @@
     if (ev.organizer) rows += "<p><strong>Organizer:</strong> " + esc(ev.organizer) + (ev.organizer_handle ? " (" + esc(ev.organizer_handle) + ")" : "") + "</p>";
     if (ev.notes) rows += "<p>" + esc(ev.notes) + "</p>";
     if (ev.ticket_url) rows += '<p><a href="' + esc(ev.ticket_url) + '" target="_blank" rel="noopener">' + esc(ev.ticket_label || "Tickets") + ' ↗</a></p>';
-    else rows += '<p class="muted">No ticket link in the verified list — check the organizer.</p>';
+    else rows += '<p class="muted">No ticket link listed — check the organizer.</p>';
     if (ev.source_url && ev.source_url !== ev.ticket_url) rows += '<p class="small muted">Source: <a href="' + esc(ev.source_url) + '" target="_blank" rel="noopener">organizer</a></p>';
     else if (ev.source_url) rows += '<p class="small muted">Source: organizer</p>';
     els["modal-body"].innerHTML = "<h2 id=\"modal-title\" tabindex=\"-1\">" + esc(ev.title) + "</h2>" + rows;

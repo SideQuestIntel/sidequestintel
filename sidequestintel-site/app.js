@@ -151,3 +151,23 @@
 
   window.SQI = { init: init, esc: esc, linkOrText: linkOrText, badge: badge };
 })();
+
+/* Top scrollbar synced with each table, so wide tables can scroll from the top too */
+document.querySelectorAll(".table-wrap").forEach(function (wrap) {
+  var top = document.createElement("div");
+  top.className = "table-scroll-top";
+  top.setAttribute("aria-hidden", "true");
+  var inner = document.createElement("div");
+  top.appendChild(inner);
+  wrap.parentNode.insertBefore(top, wrap);
+  function syncWidth() {
+    inner.style.width = wrap.scrollWidth + "px";
+    top.style.display = wrap.scrollWidth > wrap.clientWidth + 1 ? "" : "none";
+  }
+  var lock = false;
+  top.addEventListener("scroll", function () { if (!lock) { lock = true; wrap.scrollLeft = top.scrollLeft; lock = false; } });
+  wrap.addEventListener("scroll", function () { if (!lock) { lock = true; top.scrollLeft = wrap.scrollLeft; lock = false; } });
+  syncWidth();
+  window.addEventListener("resize", syncWidth);
+  new MutationObserver(syncWidth).observe(wrap, { childList: true, subtree: true });
+});
