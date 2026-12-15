@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Switch 1 to Switch 2 Upgrade Path — Every Game, Price &amp; Improvements | SideQuest Intel</title>
-<meta name="description" content="Switch 1 to Switch 2 upgrade path for 315 games: upgrade pack or Switch 2 Edition, what it costs, and what improves — resolution, frame rate, HDR, VRR, mouse controls, GameShare, and more.">
+<meta name="description" content="Switch 1 to Switch 2 upgrade path for 314 games: upgrade pack or Switch 2 Edition, what it costs, and what improves — resolution, frame rate, HDR, VRR, mouse controls, GameShare, and more.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://sidequestintel.com/switch-2/upgrade-path/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SideQuest Intel">
 <meta property="og:title" content="Switch 1 to Switch 2 Upgrade Path — Every Game, Price &amp; Improvements | SideQuest Intel">
-<meta property="og:description" content="Switch 1 to Switch 2 upgrade path for 315 games: upgrade pack or Switch 2 Edition, what it costs, and what improves — resolution, frame rate, HDR, VRR, mouse controls, GameShare, and more.">
+<meta property="og:description" content="Switch 1 to Switch 2 upgrade path for 314 games: upgrade pack or Switch 2 Edition, what it costs, and what improves — resolution, frame rate, HDR, VRR, mouse controls, GameShare, and more.">
 <meta property="og:url" content="https://sidequestintel.com/switch-2/upgrade-path/">
 <meta property="og:image" content="https://sidequestintel.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Switch 1 to Switch 2 Upgrade Path — Every Game, Price &amp; Improvements | SideQuest Intel">
-<meta name="twitter:description" content="Switch 1 to Switch 2 upgrade path for 315 games: upgrade pack or Switch 2 Edition, what it costs, and what improves — resolution, frame rate, HDR, VRR, mouse controls, GameShare, and more.">
+<meta name="twitter:description" content="Switch 1 to Switch 2 upgrade path for 314 games: upgrade pack or Switch 2 Edition, what it costs, and what improves — resolution, frame rate, HDR, VRR, mouse controls, GameShare, and more.">
 <meta name="twitter:image" content="https://sidequestintel.com/og-image.png">
 <link rel="stylesheet" href="/styles.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -47,7 +47,7 @@
 <main class="wrap">
   <section class="hero">
     <h1>Switch 1 to Switch 2 Upgrade Path</h1>
-    <p class="lede">315 games with a Switch 2 Edition, upgrade pack, or free Switch 2 update: what it costs, and what actually improves over the Switch 1 version. Improvements listed are new for the Switch 2 Edition only.</p>
+    <p class="lede">314 games with a Switch 2 Edition, upgrade pack, or free Switch 2 update: what it costs, and what actually improves over the Switch 1 version. Improvements listed are new for the Switch 2 Edition only.</p>
   </section>
   <!-- TODO: Replace with AdSense ad unit code after approval, publisher ID ca-pub-XXXXXXXXXX -->
   <div class="ad-slot" role="complementary" aria-label="Advertisement placeholder"><span>Advertisement</span></div>
@@ -83,10 +83,10 @@
   <div class="table-wrap">
     <table>
       <thead>
-        <tr><th data-sort="title">Title</th><th data-sort="developer">Developer</th><th data-sort="publisher">Publisher</th><th data-sort="release_iso">Release date</th><th>Upgradeable?</th><th data-sort="cost_value">Cost</th><th>Improvements</th><th>Notes</th><th>Switch 1 Version</th><th>Switch 2 Version</th></tr>
+        <tr><th data-sort="switch2_version">Switch 2 Version</th><th data-sort="switch1_version">Switch 1 Version</th><th data-sort="release_iso">Release date</th><th>Upgradeable?</th><th data-sort="cost_value">Cost</th><th>Improvements</th><th>Notes</th><th data-sort="developer">Developer</th><th data-sort="publisher">Publisher</th></tr>
       </thead>
       <tbody id="rows">
-        <tr><td colspan="10" class="muted">Loading games…</td></tr>
+        <tr><td colspan="9" class="muted">Loading games…</td></tr>
       </tbody>
     </table>
   </div>
@@ -99,7 +99,7 @@
   <div class="wrap">
     <p><a href="/">← Back to SideQuest Intel</a></p>
     <p>As an Amazon Associate I earn from qualifying purchases. Amazon affiliate links appear on the Physical Releases page where Amazon.com sells the exact Switch 2 physical edition.</p>
-    <p class="small">“Discount” rows are Arcade Archives 2 titles and similar re-releases sold at a discount rather than as an upgrade pack. “No Upgrade Path” means a full-price Switch 2 Edition is the only option. Title, developer, and publisher links go to Wikipedia (official site where there is no article); version links go to the Nintendo US store.</p>
+    <p class="small">Categories: “Upgrade Pack” is a paid or free pack/update for Switch 1 owners. “Discount” is a separate Switch 2 version discounted for owners (sometimes to $0). “Free Game” costs nothing for anyone. “No Upgrade Path” means buying the Switch 2 version at full price is the only option. Version links go to the Nintendo US store; developer and publisher links go to Wikipedia.</p>
   
     <nav class="footer-nav" aria-label="Footer">
       <a href="/about/">About</a>
@@ -115,7 +115,7 @@ document.addEventListener("DOMContentLoaded", function () {
     json: "/data/upgrade-path.json",
     tbodyId: "rows",
     countId: "count",
-    searchFields: ["title", "developer", "publisher"],
+    searchFields: ["title", "switch2_version", "switch1_version", "developer", "publisher"],
     costBucket: function (r) {
       if (r.cost === "Full Price") return "fullprice";
       if (r.cost_value == null) return "";
@@ -131,16 +131,15 @@ document.addEventListener("DOMContentLoaded", function () {
           return "<li>" + SQI.esc(s) + "</li>";
         }).join("") + "</ul>";
       }
-      return "<tr><td><strong>" + SQI.linkOrText(r.title, r.title_url) + "</strong></td>" +
-        "<td>" + SQI.linkOrText(r.developer, r.developer_url) + "</td>" +
-        "<td>" + SQI.linkOrText(r.publisher, r.publisher_url) + "</td>" +
+      return "<tr><td><strong>" + SQI.linkOrText(r.switch2_version, r.switch2_url) + "</strong></td>" +
+        "<td>" + SQI.linkOrText(r.switch1_version, r.switch1_url) + "</td>" +
         "<td class=\"nowrap\">" + SQI.esc(r.release_date) + "</td>" +
         "<td><span class=\"pill\">" + SQI.esc(r.upgradeable) + "</span></td>" +
         "<td class=\"nowrap\">" + SQI.esc(r.cost) + "</td>" +
         "<td class=\"imp\">" + imp + "</td>" +
-        "<td>" + SQI.esc(r.notes) + "</td>" +
-        "<td>" + SQI.linkOrText(r.switch1_version, r.switch1_url) + "</td>" +
-        "<td>" + SQI.linkOrText(r.switch2_version, r.switch2_url) + "</td></tr>";
+        "<td class=\"notes\">" + SQI.esc(r.notes) + "</td>" +
+        "<td>" + SQI.linkOrText(r.developer, r.developer_url) + "</td>" +
+        "<td>" + SQI.linkOrText(r.publisher, r.publisher_url) + "</td></tr>";
     }
   });
 });

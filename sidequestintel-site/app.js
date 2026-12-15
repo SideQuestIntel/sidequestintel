@@ -74,11 +74,16 @@
       var field = sortField;
       var av = a[field], bv = b[field];
       // Dates sort by ISO value; TBA / missing dates always go last.
-      var aTba = !av || av === "TBA", bTba = !bv || bv === "TBA";
+      // Full Price counts as the highest cost, not as missing.
+      if (field === "cost_value") {
+        if (a.cost === "Full Price") av = Infinity;
+        if (b.cost === "Full Price") bv = Infinity;
+      }
+      var aTba = av == null || av === "" || av === "TBA", bTba = bv == null || bv === "" || bv === "TBA";
       if (aTba && bTba) return 0;
       if (aTba) return 1;
       if (bTba) return -1;
-      var cmp = String(av).localeCompare(String(bv), undefined, { sensitivity: "base", numeric: true });
+      var cmp = (typeof av === "number" && typeof bv === "number") ? (av === bv ? 0 : av < bv ? -1 : 1) : String(av).localeCompare(String(bv), undefined, { sensitivity: "base", numeric: true });
       var aName = a.game || a.title, bName = b.game || b.title;
       if (cmp === 0 && field !== "game" && field !== "title" && aName && bName) {
         cmp = String(aName).localeCompare(String(bName), undefined, { sensitivity: "base" });

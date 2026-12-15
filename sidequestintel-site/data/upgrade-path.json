@@ -85,13 +85,12 @@
   "cost": "$0.00",
   "cost_value": 0,
   "notes": "",
-  "improvements": "Res: 2176×1224 docked / 1600×900 handheld (Switch 1: dynamic 1600×900 max docked / 720p handheld)\nFPS: 60 (Switch 1: 30)\nVisuals: higher-quality textures/shadows/water, longer view distance, clothing physics\nMouse support\nGameChat supported\nContent: Replay system",
+  "improvements": "Res: 2176×1224 docked / 1600×900 handheld (Switch 1: dynamic 1600×900 max docked / 720p handheld)\nFPS: 60 (Switch 1: 30)\nVisuals: higher-quality textures/shadows/water, longer view distance, clothing physics\nMouse support\nContent: Replay system",
   "improvements_list": [
    "Res: 2176×1224 docked / 1600×900 handheld (Switch 1: dynamic 1600×900 max docked / 720p handheld)",
    "FPS: 60 (Switch 1: 30)",
    "Visuals: higher-quality textures/shadows/water, longer view distance, clothing physics",
    "Mouse support",
-   "GameChat supported",
    "Content: Replay system"
   ],
   "switch1_version": "Fortnite",
@@ -111,7 +110,7 @@
   "upgradeable": "Discount",
   "cost": "$9.99",
   "cost_value": 9.99,
-  "notes": "If you have play data for Hogwarts Legacy on Switch 1, you can buy the full Hogwarts Legacy game for Switch 2 for the discount price and then sell/give away the Switch 1 cartridge.",
+  "notes": "Switch 1 save data unlocks the $9.99 Switch 2 version; Switch 1 cart can then be sold/given away.",
   "improvements": "Res: up to 1440p docked via DLSS (DF measured 720p internal, ~1080p output) / up to 1080p handheld (540p internal) (Switch 1: 720p docked / ~576p handheld)\nHDR Support\nVisuals: DLSS, improved lighting/shadows/textures/anti-aliasing\nLoad: faster, seamless entry to Hogsmeade (no loading screens)\nMouse support",
   "improvements_list": [
    "Res: up to 1440p docked via DLSS (DF measured 720p internal, ~1080p output) / up to 1080p handheld (540p internal) (Switch 1: 720p docked / ~576p handheld)",
@@ -241,13 +240,12 @@
   "cost": "Full Price",
   "cost_value": null,
   "notes": "",
-  "improvements": "Res: 4K docked\nLoad: faster\nMouse support\nGameShare supported\nGameChat supported\nCameraPlay supported (face overlay)\nContent: Puyo Tetris Doubles 2v2 mode (shared board)",
+  "improvements": "Res: 4K docked\nLoad: faster\nMouse support\nGameShare supported\nCameraPlay supported (face overlay)\nContent: Puyo Tetris Doubles 2v2 mode (shared board)",
   "improvements_list": [
    "Res: 4K docked",
    "Load: faster",
    "Mouse support",
    "GameShare supported",
-   "GameChat supported",
    "CameraPlay supported (face overlay)",
    "Content: Puyo Tetris Doubles 2v2 mode (shared board)"
   ],
@@ -293,13 +291,12 @@
   "cost": "$9.99",
   "cost_value": 9.99,
   "notes": "",
-  "improvements": "Res: up to 4K docked / 1080p handheld (Switch 1: 720p)\nFPS: Quality 30, Performance 60 (docked)\nVisuals: improved graphical fidelity/performance\nMouse support\nGameChat supported\nContent: all map sizes, up to 8 players in Modern Age multiplayer",
+  "improvements": "Res: up to 4K docked / 1080p handheld (Switch 1: 720p)\nFPS: Quality 30, Performance 60 (docked)\nVisuals: improved graphical fidelity/performance\nMouse support\nContent: all map sizes, up to 8 players in Modern Age multiplayer",
   "improvements_list": [
    "Res: up to 4K docked / 1080p handheld (Switch 1: 720p)",
    "FPS: Quality 30, Performance 60 (docked)",
    "Visuals: improved graphical fidelity/performance",
    "Mouse support",
-   "GameChat supported",
    "Content: all map sizes, up to 8 players in Modern Age multiplayer"
   ],
   "switch1_version": "Sid Meier's Civilization® VII",
@@ -742,7 +739,7 @@
   "upgradeable": "Discount",
   "cost": "$0.00",
   "cost_value": 0,
-  "notes": "This only works for the Digital Deluxe Edition. Purchase of the Standard Edition of the game will not result in a free download of the Switch 2 version.",
+  "notes": "$0 for digital Switch owners (Standard & Deluxe reported); physical cart excluded. Unadvertised offer.",
   "improvements": "Res: 1080p output docked (Switch 1: ~900p docked / ~720p handheld)\nFPS: 60 docked (Switch 1: ~30, inconsistent)\nHDR Support\nLoad: faster",
   "improvements_list": [
    "Res: 1080p output docked (Switch 1: ~900p docked / ~720p handheld)",
@@ -791,12 +788,11 @@
   "cost": "$19.99",
   "cost_value": 19.99,
   "notes": "",
-  "improvements": "Res: up to 1440p TV / 1080p handheld (Switch 1: 1080p docked / 720p handheld)\nMouse support\nGameShare supported (Mega Wiggler board only, up to 4 players)\nGameChat supported\nCameraPlay supported\nMic supported (system mic)\nContent: Jamboree TV with 20 new minigames, Tag-Team/Frenzy rules, Bowser Live, Carnival Coaster, HD Rumble 2",
+  "improvements": "Res: up to 1440p TV / 1080p handheld (Switch 1: 1080p docked / 720p handheld)\nMouse support\nGameShare supported (Mega Wiggler board only, up to 4 players)\nCameraPlay supported\nMic supported (system mic)\nContent: Jamboree TV with 20 new minigames, Tag-Team/Frenzy rules, Bowser Live, Carnival Coaster, HD Rumble 2",
   "improvements_list": [
    "Res: up to 1440p TV / 1080p handheld (Switch 1: 1080p docked / 720p handheld)",
    "Mouse support",
    "GameShare supported (Mega Wiggler board only, up to 4 players)",
-   "GameChat supported",
    "CameraPlay supported",
    "Mic supported (system mic)",
    "Content: Jamboree TV with 20 new minigames, Tag-Team/Frenzy rules, Bowser Live, Carnival Coaster, HD Rumble 2"
@@ -1157,12 +1153,11 @@
   "cost": "$0.00",
   "cost_value": 0,
   "notes": "",
-  "improvements": "Visuals: improved graphics and performance\nMouse support\nGameShare supported online (via GameChat)\nGameChat supported",
+  "improvements": "Visuals: improved graphics and performance\nMouse support\nGameShare supported online (via GameChat)",
   "improvements_list": [
    "Visuals: improved graphics and performance",
    "Mouse support",
-   "GameShare supported online (via GameChat)",
-   "GameChat supported"
+   "GameShare supported online (via GameChat)"
   ],
   "switch1_version": "Lynked: Banner of the Spark",
   "switch1_url": "https://www.nintendo.com/us/store/products/lynked-banner-of-the-spark-switch/",
@@ -1343,14 +1338,13 @@
   "release_date": "September 26, 2025",
   "release_iso": "2025-09-26",
   "upgradeable": "Discount",
-  "cost": "$10.00",
-  "cost_value": 10,
-  "notes": "",
-  "improvements": "Res: 900p TV / 720p handheld\nVisuals: PS5-level lighting and HyperMotion\nGameChat supported\nControls: touchscreen menus\nContent: full feature/mode parity vs PS5/Xbox (incl. Competitive/Authentic gameplay presets)",
+  "cost": "$59.99",
+  "cost_value": 59.99,
+  "notes": "$10 off the Switch 2 version for digital Switch owners; Switch 2 buyers get Switch version free. No cross-play.",
+  "improvements": "Res: 900p TV / 720p handheld\nVisuals: PS5-level lighting and HyperMotion\nControls: touchscreen menus\nContent: full feature/mode parity vs PS5/Xbox (incl. Competitive/Authentic gameplay presets)",
   "improvements_list": [
    "Res: 900p TV / 720p handheld",
    "Visuals: PS5-level lighting and HyperMotion",
-   "GameChat supported",
    "Controls: touchscreen menus",
    "Content: full feature/mode parity vs PS5/Xbox (incl. Competitive/Authentic gameplay presets)"
   ],
@@ -1490,7 +1484,7 @@
   "upgradeable": "Discount",
   "cost": "$20.99",
   "cost_value": 20.99,
-  "notes": "",
+  "notes": "30% owner discount for digital Yooka-Laylee owners. Removal announced mid-2026; check eShop.",
   "improvements": "Res: Fidelity 2160p upscaled from 1440p docked / 1080p upscaled from ~900p handheld, Performance unpublished (Switch 1 Yooka-Laylee: 900p docked / 630p handheld)\nFPS: Performance 60 (default, post-launch patch), Fidelity 30 (Switch 1: 30)",
   "improvements_list": [
    "Res: Fidelity 2160p upscaled from 1440p docked / 1080p upscaled from ~900p handheld, Performance unpublished (Switch 1 Yooka-Laylee: 900p docked / 630p handheld)",
@@ -1921,13 +1915,12 @@
   "cost": "$9.99",
   "cost_value": 9.99,
   "notes": "",
-  "improvements": "Res: higher\nFPS: 60 (Switch 1: 30 locked)\nLoad: faster\nMouse support\nGameChat supported\nCameraPlay supported",
+  "improvements": "Res: higher\nFPS: 60 (Switch 1: 30 locked)\nLoad: faster\nMouse support\nCameraPlay supported",
   "improvements_list": [
    "Res: higher",
    "FPS: 60 (Switch 1: 30 locked)",
    "Load: faster",
    "Mouse support",
-   "GameChat supported",
    "CameraPlay supported"
   ],
   "switch1_version": "Hello Kitty Island Adventure",
@@ -2022,7 +2015,7 @@
   "upgradeable": "Upgrade Pack",
   "cost": "$0.00",
   "cost_value": 0,
-  "notes": "Free update — no Upgrade Pack SKU. The Switch version updates to the enhanced Switch 2 version on Switch 2 hardware; Switch and Switch 2 players cannot play against each other.",
+  "notes": "Free update, no Upgrade Pack SKU. No cross-play between Switch and Switch 2 versions.",
   "improvements": "Res: 1080p output, 810p 3D resolution handheld (Switch 1: 720p docked / 480p handheld)\nHDR Support\nVisuals: improved clarity of characters and backgrounds",
   "improvements_list": [
    "Res: 1080p output, 810p 3D resolution handheld (Switch 1: 720p docked / 480p handheld)",
@@ -2490,13 +2483,12 @@
   "cost": "$2.49",
   "cost_value": 2.49,
   "notes": "",
-  "improvements": "Res: 4K docked / 1080p handheld\nFPS: 60 docked / 60 handheld\nLoad: faster\nGameShare supported locally and online\nGameChat supported",
+  "improvements": "Res: 4K docked / 1080p handheld\nFPS: 60 docked / 60 handheld\nLoad: faster\nGameShare supported locally and online",
   "improvements_list": [
    "Res: 4K docked / 1080p handheld",
    "FPS: 60 docked / 60 handheld",
    "Load: faster",
-   "GameShare supported locally and online",
-   "GameChat supported"
+   "GameShare supported locally and online"
   ],
   "switch1_version": "Teenage Mutant Ninja Turtles: Splintered Fate",
   "switch1_url": "https://www.nintendo.com/us/store/products/teenage-mutant-ninja-turtles-splintered-fate-switch/",
@@ -2516,12 +2508,11 @@
   "cost": "$6.99",
   "cost_value": 6.99,
   "notes": "Additional scenarios are Japanese only.",
-  "improvements": "FPS: improved frame rate\nVisuals: improved graphics, textures and water reflections\nMouse support (Joy-Con 2 and USB mouse)\nGameChat supported\nContent: Nintendo Switch 2 Mode (more trains and vehicles), additional scenarios, auto-save",
+  "improvements": "FPS: improved frame rate\nVisuals: improved graphics, textures and water reflections\nMouse support (Joy-Con 2 and USB mouse)\nContent: Nintendo Switch 2 Mode (more trains and vehicles), additional scenarios, auto-save",
   "improvements_list": [
    "FPS: improved frame rate",
    "Visuals: improved graphics, textures and water reflections",
    "Mouse support (Joy-Con 2 and USB mouse)",
-   "GameChat supported",
    "Content: Nintendo Switch 2 Mode (more trains and vehicles), additional scenarios, auto-save"
   ],
   "switch1_version": "A-Train: All Aboard! Tourism",
@@ -2586,10 +2577,10 @@
   "publisher_url": "",
   "release_date": "December 18, 2025",
   "release_iso": "2025-12-18",
-  "upgradeable": "Upgrade Pack",
+  "upgradeable": "Discount",
   "cost": "$0.00",
   "cost_value": 0,
-  "notes": "Cross-buy — buying either digital version gives you the other at no extra charge; $39.99 for either version. No separate Switch 2 Edition. Physical Switch copy not confirmed to grant the digital Switch 2 version.",
+  "notes": "Cross-buy: either digital version includes the other ($39.99). Physical Switch copy not confirmed to grant Switch 2 version.",
   "improvements": "Res: up to 1440p docked / 1080p handheld (Switch 1: up to 900p docked / 720p handheld, dynamic)\nFPS: 60 (Switch 1: 30)\nMouse support\nControls: gyro aiming",
   "improvements_list": [
    "Res: up to 1440p docked / 1080p handheld (Switch 1: up to 900p docked / 720p handheld, dynamic)",
@@ -3606,13 +3597,12 @@
   "cost": "$4.99",
   "cost_value": 4.99,
   "notes": "",
-  "improvements": "Res: up to 4K docked (Switch 1: 1080p docked / 720p handheld)\nFPS: 60 (Switch 1: 30)\nMouse support\nGameShare supported\nGameChat supported\nContent: extra levels (Dockyard, Museum, Hike, Candyland, Test Chamber + future levels)",
+  "improvements": "Res: up to 4K docked (Switch 1: 1080p docked / 720p handheld)\nFPS: 60 (Switch 1: 30)\nMouse support\nGameShare supported\nContent: extra levels (Dockyard, Museum, Hike, Candyland, Test Chamber + future levels)",
   "improvements_list": [
    "Res: up to 4K docked (Switch 1: 1080p docked / 720p handheld)",
    "FPS: 60 (Switch 1: 30)",
    "Mouse support",
    "GameShare supported",
-   "GameChat supported",
    "Content: extra levels (Dockyard, Museum, Hike, Candyland, Test Chamber + future levels)"
   ],
   "switch1_version": "Human Fall Flat",
@@ -3773,10 +3763,10 @@
   "publisher_url": "https://en.wikipedia.org/wiki/Nintendo",
   "release_date": "April 8, 2026",
   "release_iso": "2026-04-08",
-  "upgradeable": "Upgrade Pack",
+  "upgradeable": "Free Game",
   "cost": "$0.00",
   "cost_value": 0,
-  "notes": "Free update — no separate Switch 2 Edition. NOTE: separate free-to-start game, not an update to an older Switch 1 game — launched Apr 8, 2026 with a free Switch 2 visual update the same day. Optional Starter Pack $6.99; in-game purchases.",
+  "notes": "Free-to-start; free graphics update on Switch 2. Starter Pack $6.99; in-game purchases.",
   "improvements": "Res: up to 4K docked (Switch 1: 720p)\nVisuals: optimized for Switch 2 display and high-resolution TVs",
   "improvements_list": [
    "Res: up to 4K docked (Switch 1: 720p)",
@@ -5480,10 +5470,9 @@
   "cost": "$4.99",
   "cost_value": 4.99,
   "notes": "",
-  "improvements": "GameShare: local + online (1–4 player co-op)\nGameChat supported\nSave: migration\nContent: Space Update",
+  "improvements": "GameShare: local + online (1–4 player co-op)\nSave: migration\nContent: Space Update",
   "improvements_list": [
    "GameShare: local + online (1–4 player co-op)",
-   "GameChat supported",
    "Save: migration",
    "Content: Space Update"
   ],
@@ -5551,11 +5540,10 @@
   "cost": "$0.00",
   "cost_value": 0,
   "notes": "Free update — no separate Switch 2 Edition.",
-  "improvements": "Visuals: sharper visuals\nGameShare: local + online (2-player Bingo Battle)\nGameChat supported",
+  "improvements": "Visuals: sharper visuals\nGameShare: local + online (2-player Bingo Battle)",
   "improvements_list": [
    "Visuals: sharper visuals",
-   "GameShare: local + online (2-player Bingo Battle)",
-   "GameChat supported"
+   "GameShare: local + online (2-player Bingo Battle)"
   ],
   "switch1_version": "Pikmin 3 Deluxe",
   "switch1_url": "https://www.nintendo.com/us/store/products/pikmin-3-deluxe-switch/",
@@ -5972,7 +5960,7 @@
   "upgradeable": "No Upgrade Path",
   "cost": "Full Price",
   "cost_value": null,
-  "notes": "Square Enix confirmed no upgrade pack and save data does not transfer; physical is a Game-Key Card. Not called a 'Nintendo Switch 2 Edition' — a separate Switch 2 version.",
+  "notes": "No upgrade pack; saves do not transfer. Physical is a Game-Key Card.",
   "improvements": "Res: Quality 1440p, Performance 1080p (Switch 1: dynamic 720–810p docked / ~540p handheld)\nFPS: Quality 30, Performance 60 (Switch 1: 30)",
   "improvements_list": [
    "Res: Quality 1440p, Performance 1080p (Switch 1: dynamic 720–810p docked / ~540p handheld)",
@@ -6040,7 +6028,7 @@
   "upgradeable": "No Upgrade Path",
   "cost": "Full Price",
   "cost_value": null,
-  "notes": "Switch version $59.99, Switch 2 version $69.99; no Switch to Switch 2 upgrade or discount found (unlike FC 26, whose Switch buyers got a discount toward the Switch 2 version).",
+  "notes": "Switch $59.99 / Switch 2 $69.99. No upgrade or discount (unlike FC 26).",
   "improvements": "Content: The Grounds mode incl. Clubs (Switch 2-only)",
   "improvements_list": [
    "Content: The Grounds mode incl. Clubs (Switch 2-only)"
@@ -6203,7 +6191,7 @@
   "upgradeable": "Upgrade Pack",
   "cost": "$0.00",
   "cost_value": 0,
-  "notes": "Free upgrade for existing Switch owners, digital and physical. Costume Pack DLC included with Switch 2 purchase.",
+  "notes": "Free update for Switch owners, digital and physical — no Upgrade Pack SKU; separate Switch 2 version also sold.",
   "improvements": "FPS: 60 target in docked and handheld modes (Switch 1: 30)\nVisuals: higher resolution, improved lighting\nLoad: faster load times\nMouse support (Joy-Con 2)",
   "improvements_list": [
    "FPS: 60 target in docked and handheld modes (Switch 1: 30)",
@@ -6577,10 +6565,10 @@
   "publisher_url": "https://en.wikipedia.org/wiki/Mojang_Studios",
   "release_date": "October 27, 2026",
   "release_iso": "2026-10-27",
-  "upgradeable": "Upgrade Pack",
+  "upgradeable": "Discount",
   "cost": "$0.00",
   "cost_value": 0,
-  "notes": "Free for digital Switch owners until January 31, 2027 (eShop only); physical Switch owners get no free path. Separate Switch 2 game, not an Upgrade Pack.",
+  "notes": "Separate Switch 2 version free for digital Switch owners until Jan 31, 2027 (then $29.99); physical owners get a discounted offer, not free.",
   "improvements": "Visuals: Vibrant Visuals (directional lighting, volumetric fog, dynamic shadows)\nContent: Super Mario Mash-Up Pack with Vibrant Visuals included",
   "improvements_list": [
    "Visuals: Vibrant Visuals (directional lighting, volumetric fog, dynamic shadows)",
@@ -6720,7 +6708,7 @@
   "upgradeable": "No Upgrade Path",
   "cost": "Full Price",
   "cost_value": null,
-  "notes": "No upgrade path — Nintendo Switch 2 Edition and Upgrade Pack are not available for this product. Separate purchase, $29.99 for either version; saves and DLC are not compatible between versions.",
+  "notes": "Separate purchase, $29.99 either version. Saves/DLC not compatible between versions.",
   "improvements": "FPS: 60 target\nHDR Support",
   "improvements_list": [
    "FPS: 60 target",
@@ -6849,30 +6837,6 @@
   "switch2_url": "https://www.nintendo.com/us/store/products/the-slormancer-nintendo-switch-2-edition-switch-2/"
  },
  {
-  "title": "Just Dance: Decades of Hits – Nintendo Switch 2 Edition",
-  "title_url": "https://en.wikipedia.org/wiki/Just_Dance:_Decades_of_Hits",
-  "developer": "Ubisoft",
-  "developer_url": "https://en.wikipedia.org/wiki/Ubisoft",
-  "publisher": "Ubisoft",
-  "publisher_url": "https://en.wikipedia.org/wiki/Ubisoft",
-  "release_date": "November 10, 2026",
-  "release_iso": "2026-11-10",
-  "upgradeable": "Upgrade Pack",
-  "cost": "$0.00",
-  "cost_value": 0,
-  "notes": "free upgrade for Switch owners (no separate $0 pack SKU found on US store — delivered as a free update)",
-  "improvements": "Res: 1080p, up to 4K (Adventure Mode)\nFPS: 60 (Adventure Mode)\nContent: improved navigation",
-  "improvements_list": [
-   "Res: 1080p, up to 4K (Adventure Mode)",
-   "FPS: 60 (Adventure Mode)",
-   "Content: improved navigation"
-  ],
-  "switch1_version": "Just Dance: Decades of Hits",
-  "switch1_url": "https://www.nintendo.com/us/store/products/just-dance-decades-of-hits-switch/",
-  "switch2_version": "Just Dance: Decades of Hits – Nintendo Switch 2 Edition",
-  "switch2_url": "https://www.nintendo.com/us/store/products/just-dance-decades-of-hits-nintendo-switch-2-edition-switch-2/"
- },
- {
   "title": "Rooftops & Alleys: The Parkour Game – Nintendo Switch 2 Edition",
   "title_url": "",
   "developer": "ML Media",
@@ -6906,15 +6870,15 @@
   "publisher_url": "https://en.wikipedia.org/wiki/Ubisoft",
   "release_date": "November 10, 2026",
   "release_iso": "2026-11-10",
-  "upgradeable": "Upgrade Pack",
+  "upgradeable": "Free Game",
   "cost": "$0.00",
   "cost_value": 0,
-  "notes": "Free Upgrade Pack on the US Nintendo store. Separate from Just Dance: Decades of Hits, which got its own free Switch 2 upgrade the same day.",
-  "improvements": "Res: enhanced resolution\nFPS: smoother frame rates\nContent: improved navigation performance",
+  "notes": "Free experience; free Switch 2 upgrade. Decades of Hits got the same free upgrade Nov 10, 2026.",
+  "improvements": "Res: 1080p, up to 4K (Adventure Mode)\nFPS: 60 (Adventure Mode)\nContent: improved navigation",
   "improvements_list": [
-   "Res: enhanced resolution",
-   "FPS: smoother frame rates",
-   "Content: improved navigation performance"
+   "Res: 1080p, up to 4K (Adventure Mode)",
+   "FPS: 60 (Adventure Mode)",
+   "Content: improved navigation"
   ],
   "switch1_version": "Just Dance Free Experience",
   "switch1_url": "https://www.nintendo.com/us/store/products/just-dance-free-experience-switch/",
@@ -7075,7 +7039,7 @@
   "upgradeable": "No Upgrade Path",
   "cost": "Full Price",
   "cost_value": null,
-  "notes": "No upgrade pack, cross-buy, or discount found — separate purchase, $29.99 for either version. Same content on both: new DreamHouse game plus 16 classic Barbie games. No verified Switch 2 improvements.",
+  "notes": "Separate purchase, $29.99 either version. Same content both; no verified Switch 2 improvements.",
   "improvements": "",
   "improvements_list": [],
   "switch1_version": "Barbie Rewind",
@@ -7327,7 +7291,7 @@
   "upgradeable": "No Upgrade Path",
   "cost": "Full Price",
   "cost_value": null,
-  "notes": "No upgrade path — the Switch version cannot be upgraded to the Switch 2 version. Separate purchase, $64.99 for either version. Cross-save between versions via Epic account.",
+  "notes": "Separate purchase, $64.99 either version. Cross-save via Epic account.",
   "improvements": "Visuals: higher resolution and frame rate on Nintendo Switch 2\nHDR Support\nMouse support (Joy-Con 2)",
   "improvements_list": [
    "Visuals: higher resolution and frame rate on Nintendo Switch 2",
@@ -7351,7 +7315,7 @@
   "upgradeable": "Upgrade Pack",
   "cost": "$0.00",
   "cost_value": 0,
-  "notes": "Free Legacy Edition update — no separate Switch 2 Edition. Existing owners of BioShock Remastered or BioShock: The Collection get it free; the Switch version is enhanced on Switch 2 (latest system update required). Part of BioShock: Legacy Collection.",
+  "notes": "Free update for Remastered/Collection owners; no separate Switch 2 Edition (backward compatibility).",
   "improvements": "FPS: 60 on Nintendo Switch 2 (Switch 1: 30)\nVisuals: optimized for the Nintendo Switch 2 screen and high-resolution TVs\nContent: new lore-expanding Newspaper and Journal collectibles, \"Striking Gold\" Wrench weapon skin via 2K Account linking",
   "improvements_list": [
    "FPS: 60 on Nintendo Switch 2 (Switch 1: 30)",
@@ -7375,7 +7339,7 @@
   "upgradeable": "Upgrade Pack",
   "cost": "$0.00",
   "cost_value": 0,
-  "notes": "Free Legacy Edition update — no separate Switch 2 Edition. Existing owners of BioShock 2 Remastered or BioShock: The Collection get it free; the Switch version is enhanced on Switch 2 (latest system update required). Part of BioShock: Legacy Collection.",
+  "notes": "Free update for Remastered/Collection owners; no separate Switch 2 Edition (backward compatibility).",
   "improvements": "FPS: 60 on Nintendo Switch 2 (Switch 1: 30)\nVisuals: optimized for the Nintendo Switch 2 screen and high-resolution TVs\nContent: new lore-expanding Newspaper and Journal collectibles, \"Striking Gold\" Drill weapon skin via 2K Account linking",
   "improvements_list": [
    "FPS: 60 on Nintendo Switch 2 (Switch 1: 30)",
@@ -7399,7 +7363,7 @@
   "upgradeable": "Upgrade Pack",
   "cost": "$0.00",
   "cost_value": 0,
-  "notes": "Free Legacy Edition update — no separate Switch 2 Edition. Existing owners of BioShock Infinite: The Complete Edition or BioShock: The Collection get it free; the Switch version is enhanced on Switch 2 (latest system update required). Part of BioShock: Legacy Collection.",
+  "notes": "Free update for Complete Edition/Collection owners; no separate Switch 2 Edition (backward compatibility).",
   "improvements": "FPS: 60 on Nintendo Switch 2 (Switch 1: 30)\nVisuals: optimized for the Nintendo Switch 2 screen and high-resolution TVs\nContent: new lore-expanding Newspaper and Journal collectibles, \"Striking Gold\" Sky-Hook weapon skin via 2K Account linking",
   "improvements_list": [
    "FPS: 60 on Nintendo Switch 2 (Switch 1: 30)",
@@ -7445,10 +7409,10 @@
   "publisher_url": "",
   "release_date": "December 15, 2026",
   "release_iso": "2026-12-15",
-  "upgradeable": "Upgrade Pack",
+  "upgradeable": "Discount",
   "cost": "$0.00",
   "cost_value": 0,
-  "notes": "Free upgrade for existing Switch owners, digital and physical. Digital: redeem the separate Definitive Edition version on Switch 2 at no additional cost (same Nintendo account). Physical: insert the Switch 1 cart, download the update, then turn on Performance Mode in Options — cart required to play; Trowzer's Top Tonic Pack DLC is not included via the physical route. Definitive Edition is also sold separately on Switch 2.",
+  "notes": "Free for Switch owners (100% discount). Digital: redeem separate Definitive Edition. Physical: cart + update + Performance Mode; DLC not included.",
   "improvements": "Res: higher resolutions in docked and handheld modes\nFPS: 120fps mode\nVisuals: enhanced lighting and ambient occlusion effects, higher-fidelity textures and shadows\nContent: Trowzer's Top Tonic Pack DLC included (digital/standalone; not via physical cart route), two orchestrated audio tracks",
   "improvements_list": [
    "Res: higher resolutions in docked and handheld modes",
@@ -7473,7 +7437,7 @@
   "upgradeable": "Upgrade Pack",
   "cost": "$0.00",
   "cost_value": 0,
-  "notes": "Free Upgrade Pack for Switch owners, excludes DLCs and additional heroes. Digital Switch 2 Edition released December 10, 2026 in North America (Nintendo US store); physical edition follows December 18.",
+  "notes": "Free Upgrade Pack, excludes DLC/heroes. Digital Dec 10, 2026; physical Dec 18.",
   "improvements": "Res: Full HD 1080p\nFPS: stable 60\nVisuals: improved textures",
   "improvements_list": [
    "Res: Full HD 1080p",

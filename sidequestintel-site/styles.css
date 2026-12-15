@@ -260,3 +260,8 @@ th.sortable .sort-arrow { font-size: 0.75em; margin-left: 4px; }
 .table-scroll-top { overflow-x: auto; overflow-y: hidden; height: 16px; margin-bottom: 6px; }
 .table-scroll-top > div { height: 1px; }
 td.imp { min-width: 300px; }
+
+/* Give title/developer/publisher columns room so titles wrap in 3-4 lines max */
+td:first-child, th:first-child { min-width: 230px; }
+td:nth-child(2), td:nth-child(3) { min-width: 150px; }
+td.notes { min-width: 200px; }
