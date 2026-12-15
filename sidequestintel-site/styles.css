@@ -215,3 +215,8 @@ footer.site p { margin: 6px 0; }
   body.printing > *:not(#print-sheet) { display: none !important; }
   body.printing #print-sheet { display: block !important; }
 }
+
+/* Sortable table headers */
+th.sortable { cursor: pointer; user-select: none; }
+th.sortable:hover, th.sortable:focus-visible { color: var(--accent, inherit); text-decoration: underline; }
+th.sortable .sort-arrow { font-size: 0.75em; margin-left: 4px; }
