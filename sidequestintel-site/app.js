@@ -62,7 +62,8 @@
         if (!want) continue;
         if (key === "cost") {
           if (cfg.costBucket && cfg.costBucket(row) !== want) return false;
-        } else if (String(row[key] || "") !== want) {
+        } else if (String(row[key] || "") !== want &&
+                   String(row[key] || "").split(" / ").indexOf(want) === -1) {
           return false;
         }
       }

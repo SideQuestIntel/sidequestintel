@@ -19,8 +19,8 @@
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
    "id": "animal-crossing-new-horizons-nintendo-switch-2-edition",
-   "image_url": "/covers/images/animal-crossing-new-horizons-switch2-clean-cover.png",
-   "wrap_url": "/covers/images/animal-crossing-new-horizons-switch2-full-wrap.png",
+   "image_url": "/covers/images/modified/animal-crossing-new-horizons-nintendo-switch-2-edition-modified-front.png",
+   "wrap_url": "/covers/images/modified/animal-crossing-new-horizons-nintendo-switch-2-edition-modified-wrap.png",
    "image_note": "Remade from official art — no AI fill.",
    "versions": {
     "original": {
@@ -33,10 +33,10 @@
     },
     "modified": {
      "label": "Modified Switch 2 Box",
-     "front": "/covers/images/animal-crossing-new-horizons-switch2-clean-cover.png",
+     "front": "/covers/images/modified/animal-crossing-new-horizons-nintendo-switch-2-edition-modified-front.png",
      "back": null,
      "spine": null,
-     "wrap": "/covers/images/animal-crossing-new-horizons-switch2-full-wrap.png",
+     "wrap": "/covers/images/modified/animal-crossing-new-horizons-nintendo-switch-2-edition-modified-wrap.png",
      "source": null
     }
    }
