@@ -11,7 +11,7 @@ Starter static website for **SideQuest Intel**: the home base for SideQuestsInNY
 - `/switch-2/gameshare/` — GameShare guide: **96 games**, searchable by name,
   publisher type (Nintendo / 3rd-party / Indie), Local Yes/No, Online via
   GameChat Yes/No. “What You Can Share” limits are shown for every game.
-- `/switch-2/upgrade-path/` — Switch 1 to Switch 2 upgrade path: **274 games**,
+- `/switch-2/upgrade-path/` — Switch 1 to Switch 2 upgrade path: **307 games**,
   searchable by title/developer/publisher, filterable by Upgradeable?
   (Upgrade Pack / Discount / No Upgrade Path / Free Game) and by Cost.
   Shows Improvements and Notes, with links to Wikipedia and the Nintendo
@@ -28,7 +28,7 @@ its data from a JSON file and renders the table in the browser with
 client-side search/filter (`app.js`). Shared styling in `styles.css`.
 
 - `data/gameshare.json` (96 rows)
-- `data/upgrade-path.json` (274 rows)
+- `data/upgrade-path.json` (307 rows)
 - `data/physical.json` (208 rows)
 
 ## Regenerating the data
@@ -40,7 +40,7 @@ The JSON is generated from the workbook
 python3 build-data.py
 ```
 
-That script checks the row counts (96 / 274 / 208) and fails loudly if they
+That script checks the row counts (96 / 307 / 208) and fails loudly if they
 don't match, so rows can't be silently dropped. Re-run it whenever the
 workbook changes, then commit the updated `data/*.json` files.
 

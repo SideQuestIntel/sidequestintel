@@ -14,6 +14,11 @@
   --no-text: #9b1c1c;
   --pill-bg: #e8ecf5;
   --radius: 10px;
+  /* Display font: Lilita One (Google Fonts, OFL — free for commercial use).
+     A rounded, playful look in the spirit of Paper Mario: The Thousand-Year
+     Door. "Hey Gorgeous" is personal-use only and the real TTYD interface
+     font, Pop Joy, is a commercial Fontworks font, so neither is used here. */
+  --display: "Lilita One", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -44,6 +49,14 @@ body {
   color: var(--text);
   line-height: 1.55;
 }
+/* Headings + brand only in the display font — body text, tables and
+   filters stay in system-ui so long lists stay readable. */
+h1, h2, h3, .brand {
+  font-family: var(--display);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+.hero h1 { font-size: 2.2rem; line-height: 1.15; }
 a { color: var(--accent); }
 a:visited { color: var(--accent); }
 .wrap { max-width: 1100px; margin: 0 auto; padding: 0 18px 48px; }
@@ -182,6 +195,11 @@ footer.site p { margin: 6px 0; }
 .cover-format { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; background: rgba(255,255,255,0.22); border-radius: 4px; padding: 3px 6px; align-self: flex-start; }
 .badge.gkc { background: #fdeeda; color: #7c4a03; }
 .badge.ed { background: var(--yes-bg); color: var(--yes-text); }
+.badge.fc { background: var(--pill-bg); color: var(--text); }
+/* Remade cover art (real images, not text templates). */
+.cover-img { display: block; width: 100%; aspect-ratio: 1157 / 1890; object-fit: cover; border: 1px solid var(--border); border-radius: 6px; background: var(--surface-2); }
+.cover-img.large { max-width: 320px; margin: 0 auto 16px; }
+.cover-wrap-img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 6px; background: var(--surface-2); }
 .btn { font: inherit; font-weight: 700; padding: 10px 18px; border: none; border-radius: 8px; background: var(--accent); color: var(--accent-ink); cursor: pointer; }
 .btn:hover { filter: brightness(1.08); }
 .cover-modal .modal { max-width: 480px; }
@@ -197,3 +215,8 @@ footer.site p { margin: 6px 0; }
   body.printing > *:not(#print-sheet) { display: none !important; }
   body.printing #print-sheet { display: block !important; }
 }
+
+/* Sortable table headers */
+th.sortable { cursor: pointer; user-select: none; }
+th.sortable:hover, th.sortable:focus-visible { color: var(--accent, inherit); text-decoration: underline; }
+th.sortable .sort-arrow { font-size: 0.75em; margin-left: 4px; }

@@ -38,7 +38,10 @@
     var countEl = document.getElementById(cfg.countId);
     var searchInput = document.querySelector("[data-search]");
     var selects = Array.prototype.slice.call(document.querySelectorAll("select[data-filter]"));
+    var sortHeaders = Array.prototype.slice.call(document.querySelectorAll("th[data-sort]"));
     var allRows = [];
+    var sortField = null;
+    var sortDir = 1; // 1 = ascending (A-Z / earliest first), -1 = descending
 
     function state() {
       var s = { q: "", filters: {} };
@@ -67,9 +70,27 @@
       return true;
     }
 
+    function compareRows(a, b) {
+      var field = sortField;
+      var av = a[field], bv = b[field];
+      // Dates sort by ISO value; TBA / missing dates always go last.
+      var aTba = !av || av === "TBA", bTba = !bv || bv === "TBA";
+      if (aTba && bTba) return 0;
+      if (aTba) return 1;
+      if (bTba) return -1;
+      var cmp = String(av).localeCompare(String(bv), undefined, { sensitivity: "base", numeric: true });
+      var aName = a.game || a.title, bName = b.game || b.title;
+      if (cmp === 0 && field !== "game" && field !== "title" && aName && bName) {
+        cmp = String(aName).localeCompare(String(bName), undefined, { sensitivity: "base" });
+        return cmp; // tie-break stays A-Z regardless of direction
+      }
+      return cmp * sortDir;
+    }
+
     function render() {
       var st = state();
       var shown = allRows.filter(function (row) { return matches(row, st); });
+      if (sortField) shown = shown.slice().sort(compareRows);
       tbody.innerHTML = shown.length
         ? shown.map(cfg.rowHtml).join("")
         : '<tr><td colspan="10" class="muted">No games match those filters. Try clearing the search or a filter.</td></tr>';
@@ -83,6 +104,35 @@
     }
     bind(searchInput);
     selects.forEach(function (sel) { sel.addEventListener("change", render); });
+
+    sortHeaders.forEach(function (th) {
+      th.classList.add("sortable");
+      th.setAttribute("tabindex", "0");
+      th.setAttribute("title", "Click to sort");
+      var arrow = document.createElement("span");
+      arrow.className = "sort-arrow";
+      arrow.setAttribute("aria-hidden", "true");
+      th.appendChild(arrow);
+      function activate() {
+        var field = th.getAttribute("data-sort");
+        if (sortField === field) {
+          sortDir = -sortDir;
+        } else {
+          sortField = field;
+          sortDir = 1;
+        }
+        sortHeaders.forEach(function (h) {
+          var active = h === th;
+          h.setAttribute("aria-sort", active ? (sortDir === 1 ? "ascending" : "descending") : "none");
+          h.querySelector(".sort-arrow").textContent = active ? (sortDir === 1 ? "▲" : "▼") : "";
+        });
+        render();
+      }
+      th.addEventListener("click", activate);
+      th.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); activate(); }
+      });
+    });
 
     fetch(cfg.json)
       .then(function (res) {

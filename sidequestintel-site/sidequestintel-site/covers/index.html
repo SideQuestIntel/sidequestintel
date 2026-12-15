@@ -3,9 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Printable Covers for Game-Key Card &amp; Switch 2 Editions | SideQuest Intel</title>
-<meta name="description" content="Printable text-based cover templates for Switch 2 Game-Key Card games and Switch 2 Editions — a nicer front and spine for your shelf. No official art, no downloads of key art: clean templates you can print at home.">
+<title>Printable Covers — First-Party Nintendo Games | SideQuest Intel</title>
+<meta name="description" content="Printable text-based cover templates for first-party Nintendo Switch 2 games with a physical release — a nicer front and spine for your shelf. No official art, no downloads of key art: clean templates you can print at home.">
 <link rel="stylesheet" href="/styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+
 <script src="/app.js" defer></script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3222614505329579"
      crossorigin="anonymous"></script>
@@ -21,6 +25,8 @@
       <a href="/switch-2/gameshare/">GameShare Guide</a>
       <a href="/switch-2/upgrade-path/">Upgrade Path</a>
       <a href="/switch-2/physical-releases/">Physical Releases</a>
+      <a href="/switch-2/game-key-cards/">Game-Key Cards</a>
+      <a href="/switch-2/new-releases/">New Releases</a>
       <a href="/about/">About</a>
     </nav>
   </div>
@@ -29,13 +35,13 @@
 <main class="wrap">
   <section class="hero">
     <h1>Printable Covers</h1>
-    <p class="lede">A Game-Key Card ships in a plain box with a download code inside — so on the shelf it looks like nothing. These clean, text-based covers give it a proper front and spine, so your Game-Key Card games and Switch 2 Editions look like real physical games next to the rest of your collection.</p>
+    <p class="lede">Starting with first-party Nintendo games that have a physical release — 26 games, all with a real box to put the cover in. These clean, text-based covers give each one a proper front and spine, so they look like real physical games next to the rest of your collection.</p>
   </section>
   <!-- TODO: Replace with AdSense ad unit code after approval, publisher ID ca-pub-XXXXXXXXXX -->
   <div class="ad-slot" role="complementary" aria-label="Advertisement placeholder"><span>Advertisement</span></div>
 
   <div class="rule">
-    <p><strong>Template collection — not official art.</strong> These covers are simple text templates made for this site: game title, publisher, and format, rendered in your browser. They use no official box art, key art, or AI-generated images. Full remade artwork is coming later, and community submissions are welcome — get in touch via <a href="https://www.instagram.com/sidequestsinnyc">@sidequestsinnyc on Instagram</a>.</p>
+    <p><strong>Template collection — not official art.</strong> Most covers here are simple text templates made for this site: game title, publisher, and format, rendered in your browser. They use no official box art, key art, or AI-generated images. The first remade cover is live — <strong>Animal Crossing: New Horizons – Nintendo Switch 2 Edition</strong>, with a clean front and a full back + spine + front wrap to print and slide into your case. More remade artwork is coming, and community submissions are welcome — get in touch via <a href="https://www.instagram.com/sidequestsinnyc">@sidequestsinnyc on Instagram</a>. This first set is first-party Nintendo games with a physical release only — third-party and indie covers will be added later.</p>
   </div>
 
   <h2>How to print</h2>
@@ -55,8 +61,8 @@
     <label>Format
       <select id="cv-format" aria-label="Filter by format">
         <option value="">All formats</option>
+        <option>Full cartridge</option>
         <option>Game-Key Card</option>
-        <option>Switch 2 Edition</option>
       </select>
     </label>
     <label>Sort
@@ -107,10 +113,13 @@
   ["cv-search","cv-format","cv-sort","cv-count","cover-grid","cv-empty","modal-backdrop","modal-body","modal-close","print-sheet"].forEach(function (id) { els[id] = document.getElementById(id); });
 
   function esc(s) { return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
-  function badge(c) { return c.format === "Game-Key Card" ? '<span class="badge gkc">Game-Key Card</span>' : '<span class="badge ed">Switch 2 Edition</span>'; }
+  function badge(c) { return c.format === "Game-Key Card" ? '<span class="badge gkc">Game-Key Card</span>' : '<span class="badge fc">Full cartridge</span>'; }
   function displayTitle(c) { return c.edition_name || c.title; }
 
   function coverArt(c, large) {
+    if (c.image_url) {
+      return '<img class="cover-img' + (large ? " large" : "") + '" src="' + esc(c.image_url) + '" alt="Remade cover for ' + esc(c.title) + '" loading="lazy">';
+    }
     var cls = "cover-art" + (large ? " large" : "");
     return '<div class="' + cls + '" aria-hidden="true">' +
       '<div class="cover-spine"><span>' + esc(c.title) + '</span></div>' +
@@ -127,7 +136,7 @@
       coverArt(c, false) +
       '<h3>' + esc(c.title) + '</h3>' +
       '<p class="ev-meta">' + (c.publisher ? esc(c.publisher) + ' · ' : "") + esc(c.release_date || "Date TBA") + '</p>' +
-      '<p>' + badge(c) + '</p></article>';
+      '<p>' + badge(c) + (c.image_url ? ' <span class="badge ed">Remade art</span>' : "") + '</p></article>';
   }
 
   function filtered() {
@@ -150,8 +159,9 @@
   function render() {
     var list = filtered();
     var gkc = all.filter(function (c) { return c.format === "Game-Key Card"; }).length;
-    var ed = all.length - gkc;
-    els["cv-count"].textContent = list.length + " of " + all.length + " covers · " + gkc + " Game-Key Card • " + ed + " Switch 2 Edition";
+    var fc = all.length - gkc;
+    var remade = all.filter(function (c) { return c.image_url; }).length;
+    els["cv-count"].textContent = list.length + " of " + all.length + " covers · " + fc + " Full cartridge • " + gkc + " Game-Key Card" + (remade ? " • " + remade + " with remade art" : "");
     els["cover-grid"].innerHTML = list.map(cardHtml).join("");
     els["cv-empty"].hidden = list.length > 0;
   }
@@ -159,7 +169,7 @@
   function printSheetHtml(c) {
     return '<div class="print-cover">' +
       '<div class="print-cut">Cut along this edge — fold the spine where marked</div>' +
-      coverArt(c, true) +
+      (c.wrap_url ? '<img class="cover-wrap-img" src="' + esc(c.wrap_url) + '" alt="Full wrap for ' + esc(c.title) + '">' : coverArt(c, true)) +
       '<div class="print-back">' +
         '<p><strong>' + esc(displayTitle(c)) + '</strong></p>' +
         '<p>Publisher: ' + esc(c.publisher) + '<br>Format: ' + esc(c.format) + '<br>Release date: ' + esc(c.release_date || "TBA") + '</p>' +
@@ -170,13 +180,16 @@
 
   function openModal(c) {
     var html = coverArt(c, true) +
+      (c.wrap_url ? '<p><img class="cover-wrap-img" src="' + esc(c.wrap_url) + '" alt="Full wrap for ' + esc(c.title) + ' — back, spine and front" loading="lazy"></p>' : "") +
       '<h2 id="modal-title" tabindex="-1">' + esc(c.title) + '</h2>' +
       '<p>' + (c.publisher ? '<strong>' + esc(c.publisher) + '</strong> · ' : "") + esc(c.release_date || "Date TBA") + '</p>' +
-      '<p>' + badge(c) + '</p>' +
+      '<p>' + badge(c) + (c.image_url ? ' <span class="badge ed">Remade art</span>' : "") + '</p>' +
       (c.edition_name && c.edition_name !== c.title ? '<p class="muted">Full edition name: ' + esc(c.edition_name) + '</p>' : "") +
       (c.notes ? '<p>' + esc(c.notes) + '</p>' : "") +
-      '<p class="small muted">Text template — no official box art. Print at 100%; check fit against your case insert before cutting.</p>' +
+      (c.image_note ? '<p class="small">' + esc(c.image_note) + '</p>' : "") +
+      '<p class="small muted">' + (c.image_url ? 'Remade art from official art / your own photos — no AI fill. ' : 'Text template — no official box art. ') + 'Print at 100%; check fit against your case insert before cutting.</p>' +
       '<p><button type="button" class="btn" id="print-btn">Print this cover</button></p>' +
+      (c.image_url ? '<p><a href="' + esc(c.image_url) + '" download>Download front cover (PNG)</a>' + (c.wrap_url ? ' · <a href="' + esc(c.wrap_url) + '" download>Download full wrap (PNG)</a>' : "") + '</p>' : "") +
       '<p><a href="' + esc(c.guide_url) + '">' + esc(c.guide_label) + ' ↗</a>' +
       (c.amazon_url ? ' · <a href="' + esc(c.amazon_url) + '" target="_blank" rel="noopener sponsored">Buy on Amazon</a>' : "") + '</p>';
     els["modal-body"].innerHTML = html;

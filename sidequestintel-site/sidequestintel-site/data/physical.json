@@ -1012,6 +1012,17 @@
   "amazon_url": "https://www.amazon.com/dp/B0GK5R1PD8?tag=sidequestinte-20"
  },
  {
+  "game": "The Disney Afternoon Collection",
+  "publisher": "Atari",
+  "release_date": "May 29, 2026",
+  "release_iso": "2026-05-29",
+  "format": "Full cartridge",
+  "notes": "$39.99; full game on cartridge. Includes sticker sheets, postcards, milk caps, and a reversible cover. Digital launched Feb 26, 2026.",
+  "source": "atari.com",
+  "source_url": "https://atari.com/products/disney-afternoon-collection",
+  "amazon_url": null
+ },
+ {
   "game": "Final Fantasy VII Rebirth",
   "publisher": "Square Enix",
   "release_date": "June 3, 2026",
@@ -1760,6 +1771,17 @@
   "amazon_url": null
  },
  {
+  "game": "Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack",
+  "publisher": "Atari",
+  "release_date": "October 15, 2026",
+  "release_iso": "2026-10-15",
+  "format": "Full cartridge",
+  "notes": "$49.99; both games on one full cartridge. Retro Roundup! and Toy Story 3 Complete Edition are sold separately digitally ($29.99 / $24.99).",
+  "source": "bestbuy.com",
+  "source_url": "https://www.bestbuy.com/product/toy-story-retro-roundup-toy-story-3-complete-edition-nintendo-switch-2/J3GWGV58CR/sku/6681495",
+  "amazon_url": null
+ },
+ {
   "game": "Hollow Knight - Nintendo Switch 2 Edition",
   "publisher": "Team Cherry",
   "release_date": "October 16, 2026",
@@ -1966,6 +1988,17 @@
   "notes": "Physical only as the 2 Mic Bundle ($59.99); standalone game is digital-only ($39.99)",
   "source": "nintendolife.com",
   "source_url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release",
+  "amazon_url": null
+ },
+ {
+  "game": "Godzilla: Destroy All Monsters Melee Remastered",
+  "publisher": "Atari",
+  "release_date": "November 3, 2026",
+  "release_iso": "2026-11-03",
+  "format": "Full cartridge",
+  "notes": "$39.99 physical ($29.99 digital); full game on cartridge. No Switch 1 physical edition.",
+  "source": "bestbuy.com",
+  "source_url": "https://www.bestbuy.com/product/godzilla-destroy-all-monsters-melee-remastered-nintendo-switch-2/J3GWGV58Q8/sku/6681512",
   "amazon_url": null
  },
  {
@@ -2178,6 +2211,17 @@
   "amazon_url": null
  },
  {
+  "game": "Ravenswatch – Nintendo Switch 2 Edition",
+  "publisher": "NACON",
+  "release_date": "December 18, 2026",
+  "release_iso": "2026-12-18",
+  "format": "Full cartridge",
+  "notes": "US retail $59.99; full game on cartridge (not a Game-Key Card), also includes the Switch game + Switch 2 upgrade pack; all free content updates, 9 cosmetic DLCs, and 3 additional heroes (Romeo, Juliet, Merlin). Physical edition December 18, 2026 in North America; digital Switch 2 Edition released December 10.",
+  "source": "gonintendo.com",
+  "source_url": "https://gonintendo.com/contents/68084-ravenswatch-now-available-on-switch-2",
+  "amazon_url": null
+ },
+ {
   "game": "Stardew Valley",
   "publisher": "ConcernedApe",
   "release_date": "February 5, 2027",
@@ -2208,6 +2252,17 @@
   "notes": "Physical published by Fangamer but standard edition sold at US retail (Target), $44.99; full game on cartridge (Switch version + Switch 2 upgrade pack, plays on Switch 1). Fangamer ships direct orders Feb 12, 2027; retail date Mar 12, 2027. Digital launched Aug 20, 2026.",
   "source": "gamingtrend.com",
   "source_url": "https://gamingtrend.com/news/hekki-allmo-sisters-1000xresist-is-coming-to-nintendo-switch-2/",
+  "amazon_url": null
+ },
+ {
+  "game": "Thief: The Dark Project Remastered – Nintendo Switch 2 Edition",
+  "publisher": "Atari",
+  "release_date": "March 20, 2027",
+  "release_iso": "2027-03-20",
+  "format": "Full cartridge",
+  "notes": "Physical editions ship Mar 20, 2027 (digital launched Dec 3, 2026): Standard $29.99 / Steelbook $39.99 / Deluxe Trapezoid $69.99. Cartridge also playable on the original Switch.",
+  "source": "howtovideogame.com",
+  "source_url": "https://howtovideogame.com/thief-the-dark-project-remastered-physical-editions/",
   "amazon_url": null
  },
  {
