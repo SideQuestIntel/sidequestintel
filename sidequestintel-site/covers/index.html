@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Printable Covers — First-Party Nintendo Games | SideQuest Intel</title>
-<meta name="description" content="Printable text-based cover templates for first-party Nintendo Switch 2 games with a physical release — a nicer front and spine for your shelf. No official art, no downloads of key art: clean templates you can print at home.">
+<meta name="description" content="Printable covers for first-party Nintendo Switch 2 games with a physical release — US retail box fronts for 24 of 26 games, plus remade Modified Switch 2 Box designs, ready to print at home.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://sidequestintel.com/covers/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SideQuest Intel">
 <meta property="og:title" content="Printable Covers — First-Party Nintendo Games | SideQuest Intel">
-<meta property="og:description" content="Printable text-based cover templates for first-party Nintendo Switch 2 games with a physical release — a nicer front and spine for your shelf. No official art, no downloads of key art: clean templates you can print at home.">
+<meta property="og:description" content="Printable covers for first-party Nintendo Switch 2 games with a physical release — US retail box fronts for 24 of 26 games, plus remade Modified Switch 2 Box designs, ready to print at home.">
 <meta property="og:url" content="https://sidequestintel.com/covers/">
 <meta property="og:image" content="https://sidequestintel.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Printable Covers — First-Party Nintendo Games | SideQuest Intel">
-<meta name="twitter:description" content="Printable text-based cover templates for first-party Nintendo Switch 2 games with a physical release — a nicer front and spine for your shelf. No official art, no downloads of key art: clean templates you can print at home.">
+<meta name="twitter:description" content="Printable covers for first-party Nintendo Switch 2 games with a physical release — US retail box fronts for 24 of 26 games, plus remade Modified Switch 2 Box designs, ready to print at home.">
 <meta name="twitter:image" content="https://sidequestintel.com/og-image.png">
 <link rel="stylesheet" href="/styles.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -47,13 +47,13 @@
 <main class="wrap">
   <section class="hero">
     <h1>Printable Covers</h1>
-    <p class="lede">Starting with first-party Nintendo games that have a physical release — 26 games, all with a real box to put the cover in. These clean, text-based covers give each one a proper front and spine, so they look like real physical games next to the rest of your collection.</p>
+    <p class="lede">Starting with first-party Nintendo games that have a physical release — 26 games, all with a real box to put the cover in. Tap any cover to see the US Retail Box version (25 of 26 so far, in true retail colours with no red surrounding border) or the remade Modified Switch 2 Box design, and print it for your shelf.</p>
   </section>
   <!-- TODO: Replace with AdSense ad unit code after approval, publisher ID ca-pub-XXXXXXXXXX -->
   <div class="ad-slot" role="complementary" aria-label="Advertisement placeholder"><span>Advertisement</span></div>
 
   <div class="rule">
-    <p><strong>Template collection — not official art.</strong> Most covers here are simple text templates made for this site: game title, publisher, and format, rendered in your browser. They use no official box art, key art, or AI-generated images. The first remade cover is live — <strong>Animal Crossing: New Horizons – Nintendo Switch 2 Edition</strong>, with a clean front and a full back + spine + front wrap to print and slide into your case. More remade artwork is coming, and community submissions are welcome — get in touch via <a href="https://www.instagram.com/sidequestsinnyc">@sidequestsinnyc on Instagram</a>. This first set is first-party Nintendo games with a physical release only — third-party and indie covers will be added later.</p>
+    <p><strong>Two versions per cover.</strong> <strong>US Retail Box</strong> shows the real North American box — fronts for 25 of the 26 games, with backs and spines for 10 so far. <strong>Modified Switch 2 Box</strong> is our cleaner redesign, remade from official art with no AI fill — <strong>Animal Crossing: New Horizons – Nintendo Switch 2 Edition</strong> is live with a clean front and a full back + spine + front wrap, and more are coming. The one game without a retail front yet keeps a simple text template for now. The Legend of Zelda: Ocarina of Time also has a First Print Foil version — drag its box and the holographic sheen moves like tilting the real foil cover (printing uses the standard cover; foil can't be reproduced on paper). Community submissions are welcome — get in touch via <a href="https://www.instagram.com/sidequestsinnyc">@sidequestsinnyc on Instagram</a>. This first set is first-party Nintendo games with a physical release only — third-party and indie covers will be added later.</p>
   </div>
 
   <h2>How to print</h2>
@@ -99,7 +99,7 @@
   <div class="wrap">
     <p><a href="/">← Back to SideQuest Intel</a></p>
     <p>As an Amazon Associate I earn from qualifying purchases. Amazon affiliate links appear on the Physical Releases page where Amazon.com sells the exact Switch 2 physical edition.</p>
-    <p class="small">Covers are text templates made for SideQuest Intel. They are not official Nintendo or publisher artwork, and are not affiliated with or endorsed by Nintendo or any publisher. Game data is compiled from Nintendo store listings and publisher sources.</p>
+    <p class="small">US Retail Box images show the games' actual box art, which belongs to Nintendo and the respective publishers. Modified Switch 2 Box designs and text templates are made for SideQuest Intel. This site is not affiliated with or endorsed by Nintendo or any publisher. Game data is compiled from Nintendo store listings and publisher sources.</p>
     <nav class="footer-nav" aria-label="Footer">
       <a href="/about/">About</a>
       <a href="/privacy/">Privacy Policy</a>
@@ -127,6 +127,7 @@
   function esc(s) { return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
   function badge(c) { if (c.format === "Game-Key Card") return '<span class="badge gkc">Game-Key Card</span>'; if (c.title.indexOf("Nintendo Switch 2 Edition") !== -1) return '<span class="badge ed">Switch 2 Edition</span>'; return '<span class="badge fc">Full cartridge</span>'; }
   function displayTitle(c) { return c.edition_name || c.title; }
+  function fileExt(u) { var m = String(u || "").match(/\.(png|jpe?g|webp)(?:\?|$)/i); return m ? m[1].toUpperCase().replace("JPEG", "JPG") : "image"; }
 
   function coverArt(c, large) {
     if (!large && c.versions && c.versions.original && c.versions.original.front) {
@@ -184,14 +185,15 @@
   }
 
   function printSheetHtml(c, vkey) {
+    if (vkey === 'foil') vkey = 'original'; /* foil cannot be reproduced in print */
     var v = versionData(c, vkey) || {};
     return '<div class="print-cover">' +
       '<div class="print-cut">Cut along this edge — fold the spine where marked</div>' +
-      (v.wrap ? '<img class="cover-wrap-img" src="' + esc(v.wrap) + '" alt="Full wrap for ' + esc(c.title) + '">' : coverArt(c, true)) +
+      (v.wrap ? '<img class="cover-wrap-img" src="' + esc(v.wrap) + '" alt="Full wrap for ' + esc(c.title) + '">' : v.front ? '<img class="cover-img large" src="' + esc(v.front) + '" alt="Front cover for ' + esc(c.title) + '">' : coverArt(c, true)) +
       '<div class="print-back">' +
         '<p><strong>' + esc(displayTitle(c)) + '</strong></p>' +
         '<p>Publisher: ' + esc(c.publisher) + '<br>Format: ' + esc(c.format) + '<br>Release date: ' + esc(c.release_date || "TBA") + '</p>' +
-        '<p class="small muted">Text template from SideQuest Intel — not official artwork. Print at 100%; check fit against your case insert before cutting.</p>' +
+         (vkey === 'original' && v.front ? '<p class="small muted">US Retail Box front from SideQuest Intel. Print at 100%; check fit against your case insert before cutting.</p>' : vkey === 'modified' && (v.front || v.wrap) ? '<p class="small muted">Modified Switch 2 Box from SideQuest Intel, remade from official art — no AI fill. Print at 100%; check fit against your case insert before cutting.</p>' : '<p class="small muted">Text template from SideQuest Intel — not official artwork. Print at 100%; check fit against your case insert before cutting.</p>') +
       '</div></div>';
   }
 
@@ -216,7 +218,7 @@
       : '<div class="box3d-template back"><span class="cover-title">' + esc(c.title) + '</span><span class="cover-pub">' + esc(c.publisher) + ' · ' + esc(c.release_date || "Date TBA") + '</span><span class="cover-format">' + esc(c.format) + '</span></div>';
     return '<div class="box3d-scene" id="box3d-scene" aria-label="3D box for ' + esc(c.title) + ' — drag to spin">' +
       '<div class="box3d" id="box3d">' +
-      '<div class="box3d-face box3d-front">' + front + '</div>' +
+      '<div class="box3d-face box3d-front">' + front + (vkey === "foil" ? '<div class="foil-sheen" aria-hidden="true"></div>' : "") + '</div>' +
       '<div class="box3d-face box3d-back">' + back + '</div>' +
       (v.spine ? '<div class="box3d-face box3d-spine box3d-spine-img" style="background-image:url(' + esc(v.spine) + ')"></div>' : '<div class="box3d-face box3d-spine"><span>' + esc(c.title) + '</span></div>') +
       '<div class="box3d-face box3d-edge"></div>' +
@@ -226,7 +228,7 @@
     var scene = document.getElementById("box3d-scene"), box = document.getElementById("box3d");
     if (!scene || !box) return;
     var angle = -18, dragging = false, lastX = 0, auto = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    function apply() { box.style.transform = "rotateY(" + angle + "deg)"; }
+    function apply() { box.style.transform = "rotateY(" + angle + "deg)"; box.style.setProperty("--foil-shift", ((angle % 360) / 360 * 200 - 50) + "%"); box.style.setProperty("--foil-hue", (angle * 1.5) + "deg"); }
     apply();
     var timer = setInterval(function () {
       if (!document.body.contains(box)) { clearInterval(timer); return; }
@@ -240,10 +242,11 @@
   function openModal(c, vkey) {
     vkey = vkey || defaultVersion(c);
     var v = versionData(c, vkey) || {};
-    var hasOriginal = !!versionData(c, "original"), hasModified = !!versionData(c, "modified");
+    var hasOriginal = !!versionData(c, "original"), hasModified = !!versionData(c, "modified"), hasFoil = !!versionData(c, "foil");
     var toggle = (hasOriginal || hasModified)
       ? '<div class="view-toggle version-toggle" role="group" aria-label="Box version">' +
         '<button type="button" data-version="original" aria-pressed="' + (vkey === "original") + '"' + (hasOriginal ? "" : " disabled") + '>US Retail Box</button>' +
+        (hasFoil ? '<button type="button" data-version="foil" aria-pressed="' + (vkey === "foil") + '">First Print Foil</button>' : "") +
         '<button type="button" data-version="modified" aria-pressed="' + (vkey === "modified") + '"' + (hasModified ? "" : " disabled") + '>Modified Switch 2 Box</button></div>'
       : "";
     var html = toggle + box3dHtml(c, vkey) +
@@ -252,9 +255,9 @@
       '<p>' + (c.publisher ? '<strong>' + esc(c.publisher) + '</strong> · ' : "") + esc(c.release_date || "Date TBA") + '</p>' +
       '<p>' + badge(c) + (hasModified ? ' <span class="badge ed">Remade art</span>' : "") + '</p>' +
       (c.edition_name && c.edition_name !== c.title ? '<p class="muted">Full edition name: ' + esc(c.edition_name) + '</p>' : "") +
-      '<p class="small muted">' + (vkey === "modified" && hasModified ? 'Modified Switch 2 Box, remade from official art — no AI fill. ' : vkey === "original" && hasOriginal ? 'Original US Retail Box. ' : 'Text template — no official box art yet. ') + 'Print at 100%; check fit against your case insert before cutting.</p>' +
+      '<p class="small muted">' + (vkey === "modified" && hasModified ? 'Modified Switch 2 Box, remade from official art — no AI fill. ' : vkey === "foil" ? 'First print run textured foil cover (while supplies last) — holographic sheen simulated on screen; drag to tilt. Inside of the real foil cover is a Hyrule map. Printing uses the standard cover art; foil cannot be reproduced on paper. ' : vkey === "original" && hasOriginal ? 'Original US Retail Box. ' : 'Text template — no official box art yet. ') + 'Print at 100%; check fit against your case insert before cutting.</p>' +
       '<p><button type="button" class="btn" id="print-btn">Print this cover</button></p>' +
-      (v.front ? '<p><a href="' + esc(v.front) + '" download>Download front cover (PNG)</a>' + (v.wrap ? ' · <a href="' + esc(v.wrap) + '" download>Download full wrap (PNG)</a>' : "") + (v.back ? ' · <a href="' + esc(v.back) + '" download>Download back cover (PNG)</a>' : "") + '</p>' : "") +
+      (v.front ? '<p><a href="' + esc(v.front) + '" download>Download front cover (' + fileExt(v.front) + ')</a>' + (v.wrap ? ' · <a href="' + esc(v.wrap) + '" download>Download full wrap (' + fileExt(v.wrap) + ')</a>' : "") + (v.back ? ' · <a href="' + esc(v.back) + '" download>Download back cover (' + fileExt(v.back) + ')</a>' : "") + '</p>' : "") +
       '<p><a href="' + esc(c.guide_url) + '">' + esc(c.guide_label) + ' ↗</a>' +
       (c.amazon_url ? ' · <a href="' + esc(c.amazon_url) + '" target="_blank" rel="noopener sponsored">Buy on Amazon</a>' : "") + '</p>';
     els["modal-body"].innerHTML = html;
