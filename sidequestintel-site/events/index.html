@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NYC Gaming Events Calendar — December 2026 | SideQuest Intel</title>
-<meta name="description" content="NYC gaming and nerd events Dec 6–20, 2026 — calendar and chronological list, with dates, venues, prices and ticket links only where confirmed.">
+<title>NYC Gaming Events Calendar — December 2026 & January 2027 | SideQuest Intel</title>
+<meta name="description" content="NYC gaming and nerd events Dec 6, 2026 – Jan 10, 2027 — calendar and chronological list, with dates, venues, prices and ticket links only where confirmed.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://sidequestintel.com/events/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SideQuest Intel">
-<meta property="og:title" content="NYC Gaming Events Calendar — December 2026 | SideQuest Intel">
-<meta property="og:description" content="NYC gaming and nerd events Dec 6–20, 2026 — calendar and chronological list, with dates, venues, prices and ticket links only where confirmed.">
+<meta property="og:title" content="NYC Gaming Events Calendar — December 2026 & January 2027 | SideQuest Intel">
+<meta property="og:description" content="NYC gaming and nerd events Dec 6, 2026 – Jan 10, 2027 — calendar and chronological list, with dates, venues, prices and ticket links only where confirmed.">
 <meta property="og:url" content="https://sidequestintel.com/events/">
 <meta property="og:image" content="https://sidequestintel.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="NYC Gaming Events Calendar — December 2026 | SideQuest Intel">
-<meta name="twitter:description" content="NYC gaming and nerd events Dec 6–20, 2026 — calendar and chronological list, with dates, venues, prices and ticket links only where confirmed.">
+<meta name="twitter:title" content="NYC Gaming Events Calendar — December 2026 & January 2027 | SideQuest Intel">
+<meta name="twitter:description" content="NYC gaming and nerd events Dec 6, 2026 – Jan 10, 2027 — calendar and chronological list, with dates, venues, prices and ticket links only where confirmed.">
 <meta name="twitter:image" content="https://sidequestintel.com/og-image.png">
 <link rel="stylesheet" href="/styles.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,9 +46,9 @@
 
 <main class="wrap">
   <section class="hero">
-    <h1>NYC Gaming Events — December 2026</h1>
-    <p class="lede">One-off pop-ups, tournaments, card shows, anime meet-ups and markets across NYC and the area, Dec 6–20, 2026. Past events drop off automatically — this page always shows what is still upcoming.</p>
-    <p class="muted small">Last updated Dec 6, 2026. Prices, hours and ticket links are shown only where the organizer confirmed them — where a price or time was unconfirmed or in conflict, the field is left blank. Check the organizer before you travel.</p>
+    <h1>NYC Gaming Events — December 2026 &amp; January 2027</h1>
+    <p class="lede">One-off pop-ups, tournaments, card shows, anime meet-ups and markets across NYC and the area, Dec 6, 2026 – Jan 10, 2027. Past events drop off automatically — this page always shows what is still upcoming.</p>
+    <p class="muted small">Last updated Dec 15, 2026. Prices, hours and ticket links are shown only where the organizer confirmed them — where a price or time was unconfirmed or in conflict, the field is left blank. Check the organizer before you travel.</p>
   </section>
   <!-- TODO: Replace with AdSense ad unit code after approval, publisher ID ca-pub-XXXXXXXXXX -->
   <div class="ad-slot" role="complementary" aria-label="Advertisement placeholder"><span>Advertisement</span></div>
@@ -79,6 +79,7 @@
   <p class="result-count" id="ev-count">Loading…</p>
 
   <section id="calendar-view" aria-label="Calendar view">
+    <div class="cal-nav"><button type="button" id="cal-prev" aria-label="Previous month">‹</button> <strong id="cal-month-label"></strong> <button type="button" id="cal-next" aria-label="Next month">›</button></div>
     <div class="cal-head" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
     <div class="cal-grid" id="cal-grid" role="list"></div>
     <h2 id="day-heading">Pick a day</h2>
@@ -98,7 +99,7 @@
   <div class="wrap">
     <p><a href="/">← Back to SideQuest Intel</a></p>
     <p>As an Amazon Associate I earn from qualifying purchases. Amazon affiliate links appear on the Physical Releases page where Amazon.com sells the exact Switch 2 physical edition.</p>
-    <p class="small">Event details are compiled from organizer sites, ticket pages and organizer social posts, researched Dec 6, 2026. Times, prices and venues can change — check the organizer before you travel.</p>
+    <p class="small">Event details are compiled from organizer sites, ticket pages and organizer social posts, researched Dec 6 and Dec 15, 2026. Times, prices and venues can change — check the organizer before you travel.</p>
     <nav class="footer-nav" aria-label="Footer">
       <a href="/about/">About</a>
       <a href="/privacy/">Privacy Policy</a>
@@ -117,10 +118,11 @@
 <script>
 (function () {
   "use strict";
-  var YEAR = 2026, MONTH = 11; // December 2026 (0-based month)
+  var YEAR = 2026, MONTH = 11; // December 2026 (0-based month); navigable Dec 2026–Jan 2027
+  (function(){ var n=new Date(); if (n.getFullYear()===2027 && n.getMonth()===0) { YEAR=2027; MONTH=0; } })();
   var all = [], selectedDay = null, view = "calendar";
   var els = {};
-  ["ev-search","ev-borough","ev-category","ev-free","ev-spotlight","ev-count","cal-grid","day-heading","day-sub","day-events","list-events","calendar-view","list-view","view-cal","view-list","modal-backdrop","modal-body","modal-close"].forEach(function (id) { els[id] = document.getElementById(id); });
+  ["ev-search","ev-borough","ev-category","ev-free","ev-spotlight","ev-count","cal-grid","day-heading","day-sub","day-events","list-events","calendar-view","list-view","view-cal","view-list","cal-prev","cal-next","cal-month-label","modal-backdrop","modal-body","modal-close"].forEach(function (id) { els[id] = document.getElementById(id); });
 
   function esc(s) { return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
   function todayStr() { var d = new Date(); return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0"); }
@@ -180,7 +182,7 @@
     var today = todayStr(), html = "";
     for (var i = 0; i < startDow; i++) html += '<div class="cal-cell blank" aria-hidden="true"></div>';
     for (var day = 1; day <= days; day++) {
-      var iso = YEAR + "-12-" + String(day).padStart(2,"0");
+      var iso = YEAR + "-" + String(MONTH+1).padStart(2,"0") + "-" + String(day).padStart(2,"0");
       var evs = (byDay[iso] || []).slice().sort(function (a,b) { return (a.start_time||"99") < (b.start_time||"99") ? -1 : 1; });
       var cls = "cal-cell" + (iso === today ? " today" : "") + (iso < today ? " past" : "") + (selectedDay === iso ? " selected" : "");
       html += '<button type="button" class="' + cls + '" data-day="' + iso + '" role="listitem" aria-label="' + fmtDate(iso) + ', ' + evs.length + ' event' + (evs.length === 1 ? "" : "s") + '">' +
@@ -189,6 +191,9 @@
         (evs.length > 3 ? '<span class="cal-more">+' + (evs.length - 3) + ' more</span>' : "") + '</button>';
     }
     els["cal-grid"].innerHTML = html;
+    els["cal-month-label"].textContent = new Date(YEAR, MONTH, 1).toLocaleDateString("en-US", { month: "long", year: "numeric" });
+    els["cal-prev"].disabled = (YEAR === 2026 && MONTH === 11);
+    els["cal-next"].disabled = (YEAR === 2027 && MONTH === 0);
     // Day detail
     if (selectedDay) {
       var dayEvs = (byDay[selectedDay] || []).slice().sort(function (a,b) { return (a.start_time||"99") < (b.start_time||"99") ? -1 : 1; });
@@ -250,6 +255,8 @@
   });
   els["modal-close"].addEventListener("click", closeModal);
   els["view-cal"].addEventListener("click", function () { setView("calendar"); });
+  els["cal-prev"].addEventListener("click", function () { MONTH--; if (MONTH < 0) { MONTH = 11; YEAR--; } selectedDay = null; render(); });
+  els["cal-next"].addEventListener("click", function () { MONTH++; if (MONTH > 11) { MONTH = 0; YEAR++; } selectedDay = null; render(); });
   els["view-list"].addEventListener("click", function () { setView("list"); });
   ["ev-search","ev-borough","ev-category","ev-free","ev-spotlight"].forEach(function (id) {
     els[id].addEventListener("input", render);

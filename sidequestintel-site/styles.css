@@ -220,3 +220,6 @@ footer.site p { margin: 6px 0; }
 th.sortable { cursor: pointer; user-select: none; }
 th.sortable:hover, th.sortable:focus-visible { color: var(--accent, inherit); text-decoration: underline; }
 th.sortable .sort-arrow { font-size: 0.75em; margin-left: 4px; }
+.cal-nav { display: flex; align-items: center; gap: 12px; margin: 12px 0; }
+.cal-nav button { font-size: 1.2rem; line-height: 1; padding: 4px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); cursor: pointer; }
+.cal-nav button:disabled { opacity: .35; cursor: default; }

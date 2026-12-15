@@ -185,7 +185,6 @@
       '<div class="print-back">' +
         '<p><strong>' + esc(displayTitle(c)) + '</strong></p>' +
         '<p>Publisher: ' + esc(c.publisher) + '<br>Format: ' + esc(c.format) + '<br>Release date: ' + esc(c.release_date || "TBA") + '</p>' +
-        (c.notes ? '<p>' + esc(c.notes) + '</p>' : "") +
         '<p class="small muted">Text template from SideQuest Intel — not official artwork. Print at 100%; check fit against your case insert before cutting.</p>' +
       '</div></div>';
   }
@@ -197,9 +196,7 @@
       '<p>' + (c.publisher ? '<strong>' + esc(c.publisher) + '</strong> · ' : "") + esc(c.release_date || "Date TBA") + '</p>' +
       '<p>' + badge(c) + (c.image_url ? ' <span class="badge ed">Remade art</span>' : "") + '</p>' +
       (c.edition_name && c.edition_name !== c.title ? '<p class="muted">Full edition name: ' + esc(c.edition_name) + '</p>' : "") +
-      (c.notes ? '<p>' + esc(c.notes) + '</p>' : "") +
-      (c.image_note ? '<p class="small">' + esc(c.image_note) + '</p>' : "") +
-      '<p class="small muted">' + (c.image_url ? 'Remade art from official art / your own photos — no AI fill. ' : 'Text template — no official box art. ') + 'Print at 100%; check fit against your case insert before cutting.</p>' +
+      '<p class="small muted">' + (c.image_url ? 'Remade from official art — no AI fill. ' : 'Text template — no official box art. ') + 'Print at 100%; check fit against your case insert before cutting.</p>' +
       '<p><button type="button" class="btn" id="print-btn">Print this cover</button></p>' +
       (c.image_url ? '<p><a href="' + esc(c.image_url) + '" download>Download front cover (PNG)</a>' + (c.wrap_url ? ' · <a href="' + esc(c.wrap_url) + '" download>Download full wrap (PNG)</a>' : "") + '</p>' : "") +
       '<p><a href="' + esc(c.guide_url) + '">' + esc(c.guide_label) + ' ↗</a>' +
