@@ -223,3 +223,24 @@ th.sortable .sort-arrow { font-size: 0.75em; margin-left: 4px; }
 .cal-nav { display: flex; align-items: center; gap: 12px; margin: 12px 0; }
 .cal-nav button { font-size: 1.2rem; line-height: 1; padding: 4px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); cursor: pointer; }
 .cal-nav button:disabled { opacity: .35; cursor: default; }
+
+/* Spinning 3D cover box (modal) */
+.box3d-scene { perspective: 1100px; height: 460px; display: flex; align-items: center; justify-content: center; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.box3d-scene:active { cursor: grabbing; }
+.box3d { position: relative; width: 260px; height: 425px; transform-style: preserve-3d; }
+.box3d-face { position: absolute; inset: 0; backface-visibility: hidden; border-radius: 4px; overflow: hidden; background: var(--surface-2); box-shadow: inset 0 0 0 1px rgba(0,0,0,.18); }
+.box3d-front { transform: translateZ(15px); }
+.box3d-front img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+.box3d-back { transform: rotateY(180deg) translateZ(15px); }
+.box3d-back-img { width: 100%; height: 100%; background-size: auto 100%; background-position: left center; background-repeat: no-repeat; }
+.box3d-spine { width: 30px; left: -15px; transform: rotateY(-90deg); background: #b91c1c; color: #fff; display: flex; align-items: center; justify-content: center; }
+.box3d-spine span { writing-mode: vertical-rl; font-size: .72rem; font-weight: 700; letter-spacing: .04em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-height: 96%; }
+.box3d-edge { width: 30px; left: auto; right: -15px; transform: rotateY(90deg); background: #7f1212; }
+.box3d-template { height: 100%; display: flex; flex-direction: column; gap: 10px; padding: 18px 14px; background: linear-gradient(160deg, #d42a2a, #8f1414); color: #fff; }
+.box3d-template.back { background: linear-gradient(200deg, #8f1414, #d42a2a); }
+.box3d-hint { text-align: center; margin-top: 2px; }
+@media (max-width: 640px) { .box3d-scene { height: 400px; } .box3d { width: 225px; height: 368px; } }
+.version-toggle { justify-content: center; margin-bottom: 8px; }
+.version-toggle button:disabled { opacity: .4; cursor: default; }
+.box3d-back-full { background-size: cover; background-position: center; }
+.box3d-spine-img { background-size: cover; background-position: center; }

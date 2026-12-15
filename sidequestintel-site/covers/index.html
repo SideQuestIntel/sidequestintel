@@ -70,11 +70,11 @@
     <label>Search
       <input type="search" id="cv-search" placeholder="Search title or publisher…" aria-label="Search covers">
     </label>
-    <label>Format
-      <select id="cv-format" aria-label="Filter by format">
-        <option value="">All formats</option>
-        <option>Full cartridge</option>
-        <option>Game-Key Card</option>
+    <label>Type
+      <select id="cv-format" aria-label="Filter by type">
+        <option value="">All covers</option>
+        <option value="edition">Switch 2 Edition</option>
+        <option value="gkc">Game-Key Card</option>
       </select>
     </label>
     <label>Sort
@@ -125,7 +125,7 @@
   ["cv-search","cv-format","cv-sort","cv-count","cover-grid","cv-empty","modal-backdrop","modal-body","modal-close","print-sheet"].forEach(function (id) { els[id] = document.getElementById(id); });
 
   function esc(s) { return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
-  function badge(c) { return c.format === "Game-Key Card" ? '<span class="badge gkc">Game-Key Card</span>' : '<span class="badge fc">Full cartridge</span>'; }
+  function badge(c) { if (c.format === "Game-Key Card") return '<span class="badge gkc">Game-Key Card</span>'; if (c.title.indexOf("Nintendo Switch 2 Edition") !== -1) return '<span class="badge ed">Switch 2 Edition</span>'; return '<span class="badge fc">Full cartridge</span>'; }
   function displayTitle(c) { return c.edition_name || c.title; }
 
   function coverArt(c, large) {
@@ -155,7 +155,8 @@
     var q = els["cv-search"].value.trim().toLowerCase();
     var fmt = els["cv-format"].value;
     var list = all.filter(function (c) {
-      if (fmt && c.format !== fmt) return false;
+      if (fmt === "gkc" && c.format !== "Game-Key Card") return false;
+      if (fmt === "edition" && c.title.indexOf("Nintendo Switch 2 Edition") === -1) return false;
       if (q && (c.title + " " + c.publisher).toLowerCase().indexOf(q) === -1) return false;
       return true;
     });
@@ -173,15 +174,17 @@
     var gkc = all.filter(function (c) { return c.format === "Game-Key Card"; }).length;
     var fc = all.length - gkc;
     var remade = all.filter(function (c) { return c.image_url; }).length;
-    els["cv-count"].textContent = list.length + " of " + all.length + " covers · " + fc + " Full cartridge • " + gkc + " Game-Key Card" + (remade ? " • " + remade + " with remade art" : "");
+    var ed = all.filter(function (c) { return c.title.indexOf("Nintendo Switch 2 Edition") !== -1; }).length;
+    els["cv-count"].textContent = list.length + " of " + all.length + " covers · " + ed + " Switch 2 Edition • " + gkc + " Game-Key Card" + (remade ? " • " + remade + " with remade art" : "");
     els["cover-grid"].innerHTML = list.map(cardHtml).join("");
     els["cv-empty"].hidden = list.length > 0;
   }
 
-  function printSheetHtml(c) {
+  function printSheetHtml(c, vkey) {
+    var v = versionData(c, vkey) || {};
     return '<div class="print-cover">' +
       '<div class="print-cut">Cut along this edge — fold the spine where marked</div>' +
-      (c.wrap_url ? '<img class="cover-wrap-img" src="' + esc(c.wrap_url) + '" alt="Full wrap for ' + esc(c.title) + '">' : coverArt(c, true)) +
+      (v.wrap ? '<img class="cover-wrap-img" src="' + esc(v.wrap) + '" alt="Full wrap for ' + esc(c.title) + '">' : coverArt(c, true)) +
       '<div class="print-back">' +
         '<p><strong>' + esc(displayTitle(c)) + '</strong></p>' +
         '<p>Publisher: ' + esc(c.publisher) + '<br>Format: ' + esc(c.format) + '<br>Release date: ' + esc(c.release_date || "TBA") + '</p>' +
@@ -189,23 +192,77 @@
       '</div></div>';
   }
 
-  function openModal(c) {
-    var html = coverArt(c, true) +
-      (c.wrap_url ? '<p><img class="cover-wrap-img" src="' + esc(c.wrap_url) + '" alt="Full wrap for ' + esc(c.title) + ' — back, spine and front" loading="lazy"></p>' : "") +
+
+
+  function versionData(c, key) {
+    var v = c.versions && c.versions[key];
+    if (v && (v.front || v.wrap || v.back)) return v;
+    if (key === "modified" && c.image_url) return { label: "Modified Switch 2 Box", front: c.image_url, wrap: c.wrap_url };
+    return null;
+  }
+  function defaultVersion(c) { return versionData(c, "modified") ? "modified" : (versionData(c, "original") ? "original" : "modified"); }
+  function box3dHtml(c, vkey) {
+    var v = versionData(c, vkey) || {};
+    var front = v.front
+      ? '<img src="' + esc(v.front) + '" alt="Remade cover for ' + esc(c.title) + '">'
+      : '<div class="box3d-template"><span class="cover-brand">SideQuest Intel</span><span class="cover-title">' + esc(c.title) + '</span><span class="cover-pub">' + esc(c.publisher) + '</span></div>';
+    var back = v.back
+      ? '<div class="box3d-back-img box3d-back-full" style="background-image:url(' + esc(v.back) + ')" role="img" aria-label="Back cover for ' + esc(c.title) + '"></div>'
+      : v.wrap
+      ? '<div class="box3d-back-img" style="background-image:url(' + esc(v.wrap) + ')" role="img" aria-label="Back cover for ' + esc(c.title) + '"></div>'
+      : '<div class="box3d-template back"><span class="cover-title">' + esc(c.title) + '</span><span class="cover-pub">' + esc(c.publisher) + ' · ' + esc(c.release_date || "Date TBA") + '</span><span class="cover-format">' + esc(c.format) + '</span></div>';
+    return '<div class="box3d-scene" id="box3d-scene" aria-label="3D box for ' + esc(c.title) + ' — drag to spin">' +
+      '<div class="box3d" id="box3d">' +
+      '<div class="box3d-face box3d-front">' + front + '</div>' +
+      '<div class="box3d-face box3d-back">' + back + '</div>' +
+      (v.spine ? '<div class="box3d-face box3d-spine box3d-spine-img" style="background-image:url(' + esc(v.spine) + ')"></div>' : '<div class="box3d-face box3d-spine"><span>' + esc(c.title) + '</span></div>') +
+      '<div class="box3d-face box3d-edge"></div>' +
+      '</div></div><p class="small muted box3d-hint">Drag the box to spin it</p>';
+  }
+  function initBox3d() {
+    var scene = document.getElementById("box3d-scene"), box = document.getElementById("box3d");
+    if (!scene || !box) return;
+    var angle = -18, dragging = false, lastX = 0, auto = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function apply() { box.style.transform = "rotateY(" + angle + "deg)"; }
+    apply();
+    var timer = setInterval(function () {
+      if (!document.body.contains(box)) { clearInterval(timer); return; }
+      if (auto && !dragging) { angle += 0.6; apply(); }
+    }, 30);
+    scene.addEventListener("pointerdown", function (e) { dragging = true; auto = false; lastX = e.clientX; scene.setPointerCapture(e.pointerId); });
+    scene.addEventListener("pointermove", function (e) { if (!dragging) return; angle += (e.clientX - lastX) * 0.7; lastX = e.clientX; apply(); });
+    scene.addEventListener("pointerup", function () { dragging = false; });
+    scene.addEventListener("pointercancel", function () { dragging = false; });
+  }
+  function openModal(c, vkey) {
+    vkey = vkey || defaultVersion(c);
+    var v = versionData(c, vkey) || {};
+    var hasOriginal = !!versionData(c, "original"), hasModified = !!versionData(c, "modified");
+    var toggle = (hasOriginal || hasModified)
+      ? '<div class="view-toggle version-toggle" role="group" aria-label="Box version">' +
+        '<button type="button" data-version="original" aria-pressed="' + (vkey === "original") + '"' + (hasOriginal ? "" : " disabled") + '>US Retail Box</button>' +
+        '<button type="button" data-version="modified" aria-pressed="' + (vkey === "modified") + '"' + (hasModified ? "" : " disabled") + '>Modified Switch 2 Box</button></div>'
+      : "";
+    var html = toggle + box3dHtml(c, vkey) +
+      (v.wrap ? '<p><img class="cover-wrap-img" src="' + esc(v.wrap) + '" alt="Full wrap for ' + esc(c.title) + ' — back, spine and front" loading="lazy"></p>' : "") +
       '<h2 id="modal-title" tabindex="-1">' + esc(c.title) + '</h2>' +
       '<p>' + (c.publisher ? '<strong>' + esc(c.publisher) + '</strong> · ' : "") + esc(c.release_date || "Date TBA") + '</p>' +
-      '<p>' + badge(c) + (c.image_url ? ' <span class="badge ed">Remade art</span>' : "") + '</p>' +
+      '<p>' + badge(c) + (hasModified ? ' <span class="badge ed">Remade art</span>' : "") + '</p>' +
       (c.edition_name && c.edition_name !== c.title ? '<p class="muted">Full edition name: ' + esc(c.edition_name) + '</p>' : "") +
-      '<p class="small muted">' + (c.image_url ? 'Remade from official art — no AI fill. ' : 'Text template — no official box art. ') + 'Print at 100%; check fit against your case insert before cutting.</p>' +
+      '<p class="small muted">' + (vkey === "modified" && hasModified ? 'Modified Switch 2 Box, remade from official art — no AI fill. ' : vkey === "original" && hasOriginal ? 'Original US Retail Box. ' : 'Text template — no official box art yet. ') + 'Print at 100%; check fit against your case insert before cutting.</p>' +
       '<p><button type="button" class="btn" id="print-btn">Print this cover</button></p>' +
-      (c.image_url ? '<p><a href="' + esc(c.image_url) + '" download>Download front cover (PNG)</a>' + (c.wrap_url ? ' · <a href="' + esc(c.wrap_url) + '" download>Download full wrap (PNG)</a>' : "") + '</p>' : "") +
+      (v.front ? '<p><a href="' + esc(v.front) + '" download>Download front cover (PNG)</a>' + (v.wrap ? ' · <a href="' + esc(v.wrap) + '" download>Download full wrap (PNG)</a>' : "") + (v.back ? ' · <a href="' + esc(v.back) + '" download>Download back cover (PNG)</a>' : "") + '</p>' : "") +
       '<p><a href="' + esc(c.guide_url) + '">' + esc(c.guide_label) + ' ↗</a>' +
       (c.amazon_url ? ' · <a href="' + esc(c.amazon_url) + '" target="_blank" rel="noopener sponsored">Buy on Amazon</a>' : "") + '</p>';
     els["modal-body"].innerHTML = html;
+    initBox3d();
     els["modal-backdrop"].hidden = false;
     document.getElementById("modal-title").focus();
+    els["modal-body"].querySelectorAll("[data-version]").forEach(function (btn) {
+      btn.addEventListener("click", function () { if (!btn.disabled) openModal(c, btn.getAttribute("data-version")); });
+    });
     document.getElementById("print-btn").addEventListener("click", function () {
-      els["print-sheet"].innerHTML = printSheetHtml(c);
+      els["print-sheet"].innerHTML = printSheetHtml(c, vkey);
       document.body.classList.add("printing");
       window.print();
     });

@@ -1,6 +1,6 @@
 {
- "last_updated": "2026-12-10",
- "note": "First-party Nintendo games with a USA physical release, to start. Text-based cover templates rendered in CSS/HTML, not official box art. Every cover is a row in data/physical.json whose publisher contains 'Nintendo'. No titles, dates or formats were invented.",
+ "last_updated": "2026-12-15",
+ "note": "Each cover can carry two versions: versions.original (US Retail Box) and versions.modified (Modified Switch 2 Box), each with front/back/spine/wrap image paths. image_url/wrap_url mirror the modified version for compatibility.",
  "counts": {
   "total": 26,
   "full_cartridge": 25,
@@ -21,7 +21,25 @@
    "id": "animal-crossing-new-horizons-nintendo-switch-2-edition",
    "image_url": "/covers/images/animal-crossing-new-horizons-switch2-clean-cover.png",
    "wrap_url": "/covers/images/animal-crossing-new-horizons-switch2-full-wrap.png",
-   "image_note": "Remade from official art — no AI fill."
+   "image_note": "Remade from official art — no AI fill.",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": "/covers/images/original/animal-crossing-new-horizons-nintendo-switch-2-edition-original-front.jpg",
+     "back": "/covers/images/original/animal-crossing-new-horizons-nintendo-switch-2-edition-original-back.jpg",
+     "spine": "/covers/images/original/animal-crossing-new-horizons-nintendo-switch-2-edition-original-spine.jpg",
+     "wrap": null,
+     "source": "Temporary fill-in scan via Cibby, used with permission Dec 15, 2026; replace with own scan later."
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": "/covers/images/animal-crossing-new-horizons-switch2-clean-cover.png",
+     "back": null,
+     "spine": null,
+     "wrap": "/covers/images/animal-crossing-new-horizons-switch2-full-wrap.png",
+     "source": null
+    }
+   }
   },
   {
    "title": "Donkey Kong Bananza",
@@ -34,7 +52,25 @@
    "amazon_url": "https://www.amazon.com/dp/B0F66KLYVH?tag=sidequestinte-20",
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "donkey-kong-bananza"
+   "id": "donkey-kong-bananza",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": "/covers/images/original/donkey-kong-bananza-original-front.jpg",
+     "back": "/covers/images/original/donkey-kong-bananza-original-back.jpg",
+     "spine": "/covers/images/original/donkey-kong-bananza-original-spine.jpg",
+     "wrap": "/covers/images/original/donkey-kong-bananza-original-wrap.jpg",
+     "source": "Temporary fill-in scan via Cibby, used with permission Dec 15, 2026; replace with own scan later."
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Fire Emblem: Fortune's Weave",
@@ -47,7 +83,25 @@
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "fire-emblem-fortune-s-weave"
+   "id": "fire-emblem-fortune-s-weave",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Fitness Boxing 3: Your Personal Trainer – Nintendo Switch 2 Edition",
@@ -60,7 +114,25 @@
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "fitness-boxing-3-your-personal-trainer-nintendo-switch-2-edition"
+   "id": "fitness-boxing-3-your-personal-trainer-nintendo-switch-2-edition",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Hyrule Warriors: Age of Imprisonment",
@@ -73,7 +145,25 @@
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "hyrule-warriors-age-of-imprisonment"
+   "id": "hyrule-warriors-age-of-imprisonment",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": "/covers/images/original/hyrule-warriors-age-of-imprisonment-original-front.jpg",
+     "back": "/covers/images/original/hyrule-warriors-age-of-imprisonment-original-back.jpg",
+     "spine": "/covers/images/original/hyrule-warriors-age-of-imprisonment-original-spine.jpg",
+     "wrap": null,
+     "source": "Temporary fill-in scan via Cibby, used with permission Dec 15, 2026; replace with own scan later."
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Kirby Air Riders",
@@ -86,7 +176,25 @@
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "kirby-air-riders"
+   "id": "kirby-air-riders",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Kirby and the Forgotten Land – Nintendo Switch 2 Edition + Star-Crossed World",
@@ -99,7 +207,25 @@
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world"
+   "id": "kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": "/covers/images/original/kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world-original-front.jpg",
+     "back": "/covers/images/original/kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world-original-back.jpg",
+     "spine": "/covers/images/original/kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world-original-spine.jpg",
+     "wrap": null,
+     "source": "Temporary fill-in scan via Cibby, used with permission Dec 15, 2026; replace with own scan later."
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Mario Kart World",
@@ -112,7 +238,25 @@
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "mario-kart-world"
+   "id": "mario-kart-world",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Mario Tennis Fever",
@@ -125,7 +269,25 @@
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "mario-tennis-fever"
+   "id": "mario-tennis-fever",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Metroid Prime 4: Beyond – Nintendo Switch 2 Edition",
@@ -138,7 +300,25 @@
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "metroid-prime-4-beyond-nintendo-switch-2-edition"
+   "id": "metroid-prime-4-beyond-nintendo-switch-2-edition",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": "/covers/images/original/metroid-prime-4-beyond-nintendo-switch-2-edition-original-front.jpg",
+     "back": "/covers/images/original/metroid-prime-4-beyond-nintendo-switch-2-edition-original-back.jpg",
+     "spine": "/covers/images/original/metroid-prime-4-beyond-nintendo-switch-2-edition-original-spine.jpg",
+     "wrap": null,
+     "source": "Temporary fill-in scan via Cibby, used with permission Dec 15, 2026; replace with own scan later."
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Nintendo Switch Sports Resort",
@@ -151,7 +331,25 @@
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "nintendo-switch-sports-resort"
+   "id": "nintendo-switch-sports-resort",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Pikmin 4 – Nintendo Switch 2 Edition + Dandori Academy",
@@ -164,7 +362,25 @@
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "pikmin-4-nintendo-switch-2-edition-dandori-academy"
+   "id": "pikmin-4-nintendo-switch-2-edition-dandori-academy",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Pokémon Legends: Z-A – Nintendo Switch 2 Edition",
@@ -177,7 +393,25 @@
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "pokemon-legends-z-a-nintendo-switch-2-edition"
+   "id": "pokemon-legends-z-a-nintendo-switch-2-edition",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": "/covers/images/original/pokemon-legends-z-a-nintendo-switch-2-edition-original-front.jpg",
+     "back": "/covers/images/original/pokemon-legends-z-a-nintendo-switch-2-edition-original-back.jpg",
+     "spine": "/covers/images/original/pokemon-legends-z-a-nintendo-switch-2-edition-original-spine.jpg",
+     "wrap": null,
+     "source": "Temporary fill-in scan via Cibby, used with permission Dec 15, 2026; replace with own scan later."
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Pokémon Pokopia",
@@ -190,7 +424,25 @@
    "amazon_url": "https://www.amazon.com/dp/B0G1VH7HZ1?tag=sidequestinte-20",
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "pokemon-pokopia"
+   "id": "pokemon-pokopia",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Splatoon Raiders",
@@ -203,7 +455,25 @@
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "splatoon-raiders"
+   "id": "splatoon-raiders",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Star Fox",
@@ -216,7 +486,25 @@
    "amazon_url": "https://www.amazon.com/dp/B0GZSLD685?tag=sidequestinte-20",
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "star-fox"
+   "id": "star-fox",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Super Mario Bros. Wonder – Nintendo Switch 2 Edition + Meetup in Bellabel Park",
@@ -229,7 +517,25 @@
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "super-mario-bros-wonder-nintendo-switch-2-edition-meetup-in-bellabel-park"
+   "id": "super-mario-bros-wonder-nintendo-switch-2-edition-meetup-in-bellabel-park",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Super Mario Party Jamboree – Nintendo Switch 2 Edition + Jamboree TV",
@@ -242,7 +548,25 @@
    "amazon_url": "https://www.amazon.com/dp/B0F66JNF9W?tag=sidequestinte-20",
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv"
+   "id": "super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": "/covers/images/original/super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv-original-front.jpg",
+     "back": "/covers/images/original/super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv-original-back.jpg",
+     "spine": "/covers/images/original/super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv-original-spine.jpg",
+     "wrap": null,
+     "source": "Temporary fill-in scan via Cibby, used with permission Dec 15, 2026; replace with own scan later."
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "The Legend of Zelda: Breath of the Wild – Nintendo Switch 2 Edition",
@@ -255,7 +579,25 @@
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition"
+   "id": "the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": "/covers/images/original/the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition-original-front.jpg",
+     "back": "/covers/images/original/the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition-original-back.jpg",
+     "spine": "/covers/images/original/the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition-original-spine.jpg",
+     "wrap": null,
+     "source": "Temporary fill-in scan via Cibby, used with permission Dec 15, 2026; replace with own scan later."
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "The Legend of Zelda: Ocarina of Time (2026 remake)",
@@ -268,7 +610,25 @@
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "the-legend-of-zelda-ocarina-of-time-2026-remake"
+   "id": "the-legend-of-zelda-ocarina-of-time-2026-remake",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition",
@@ -281,7 +641,25 @@
    "amazon_url": "https://www.amazon.com/dp/B0F66DXJNM?tag=sidequestinte-20",
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition"
+   "id": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": "/covers/images/original/the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition-original-front.jpg",
+     "back": "/covers/images/original/the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition-original-back.jpg",
+     "spine": "/covers/images/original/the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition-original-spine.jpg",
+     "wrap": null,
+     "source": "Temporary fill-in scan via Cibby, used with permission Dec 15, 2026; replace with own scan later."
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Xenoblade Chronicles 2 – Nintendo Switch 2 Edition",
@@ -294,7 +672,25 @@
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "xenoblade-chronicles-2-nintendo-switch-2-edition"
+   "id": "xenoblade-chronicles-2-nintendo-switch-2-edition",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition",
@@ -307,7 +703,25 @@
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "xenoblade-chronicles-3-nintendo-switch-2-edition"
+   "id": "xenoblade-chronicles-3-nintendo-switch-2-edition",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Xenoblade Chronicles X: Definitive Edition – Nintendo Switch 2 Edition",
@@ -320,7 +734,25 @@
    "amazon_url": "https://www.amazon.com/dp/B0GP9QJQK3?tag=sidequestinte-20",
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition"
+   "id": "xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": "/covers/images/original/xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition-original-front.jpg",
+     "back": "/covers/images/original/xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition-original-back.jpg",
+     "spine": "/covers/images/original/xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition-original-spine.jpg",
+     "wrap": null,
+     "source": "Temporary fill-in scan via Cibby, used with permission Dec 15, 2026; replace with own scan later."
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition",
@@ -333,7 +765,25 @@
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition"
+   "id": "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   },
   {
    "title": "Yoshi and the Mysterious Book",
@@ -346,7 +796,25 @@
    "amazon_url": "https://www.amazon.com/dp/B0GTWSJ5BW?tag=sidequestinte-20",
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
-   "id": "yoshi-and-the-mysterious-book"
+   "id": "yoshi-and-the-mysterious-book",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
   }
  ]
 }
