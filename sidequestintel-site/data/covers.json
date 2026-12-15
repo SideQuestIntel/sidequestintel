@@ -606,7 +606,7 @@
    "edition_name": "",
    "release_date": "November 5, 2026",
    "release_iso": "2026-11-05",
-   "notes": "First print run has textured foil cover art. Young Link / Young Zelda amiibo planned for 2027.",
+   "notes": "US release had two covers: first print run textured foil (while supplies last), then standard. Inside of foil cover is a Hyrule map.",
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
@@ -614,11 +614,11 @@
    "versions": {
     "original": {
      "label": "US Retail Box",
-     "front": null,
+     "front": "/covers/images/original/the-legend-of-zelda-ocarina-of-time-2026-remake-original-front.jpg",
      "back": null,
      "spine": null,
      "wrap": null,
-     "source": null
+     "source": "Official Nintendo of America standard box art, tight-cropped inside case frame, resized to uniform 1165x1893."
     },
     "modified": {
      "label": "Modified Switch 2 Box",
@@ -627,6 +627,14 @@
      "spine": null,
      "wrap": null,
      "source": null
+    },
+    "foil": {
+     "label": "First Print Foil",
+     "front": "/covers/images/original/the-legend-of-zelda-ocarina-of-time-2026-remake-foil-front.jpg",
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": "Official Nintendo of America textured foil box art; holographic sheen simulated on screen. Foil effect cannot be reproduced in print — print uses the standard cover."
     }
    }
   },
