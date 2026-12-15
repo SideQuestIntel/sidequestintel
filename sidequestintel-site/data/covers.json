@@ -1,10 +1,10 @@
 {
  "last_updated": "2026-12-15",
- "note": "Each cover can carry two versions: versions.original (US Retail Box) and versions.modified (Modified Switch 2 Box), each with front/back/spine/wrap image paths. image_url/wrap_url mirror the modified version for compatibility.",
+ "note": "First-party Nintendo games with a USA physical release, to start. Text-based cover templates rendered in CSS/HTML, not official box art. Every cover is a row in data/physical.json whose publisher contains 'Nintendo'. No titles, dates or formats were invented.",
  "counts": {
-  "total": 26,
-  "full_cartridge": 25,
-  "game_key_card": 1
+  "total": 28,
+  "full_cartridge": 26,
+  "game_key_card": 2
  },
  "covers": [
   {
@@ -14,7 +14,7 @@
    "edition_name": "Animal Crossing: New Horizons – Nintendo Switch 2 Edition",
    "release_date": "January 15, 2026",
    "release_iso": "2026-01-15",
-   "notes": "Full game and upgrade pack on one card.",
+   "notes": "Pre-launch reporting (GamesRadar) said the box held the Switch 1 cart plus a download voucher for the upgrade; Nintendo/Nintendo Life confirm first-party Switch 2 Edition physical carts carry the full game and upgrade pack on one card.",
    "amazon_url": "https://www.amazon.com/dp/B0FYHRBRG3?tag=sidequestinte-20",
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
@@ -110,7 +110,7 @@
    "edition_name": "Fitness Boxing 3: Your Personal Trainer – Nintendo Switch 2 Edition",
    "release_date": "July 16, 2026",
    "release_iso": "2026-07-16",
-   "notes": "No US physical release — US is digital-only; physical copies are Japanese/Asian imports. Front shown is a mockup of what a US box would look like.",
+   "notes": "Physical edition is a full cartridge, but US retail availability is thin (Target US lists only the digital edition; physical seen via import retailers). One source (shelf-lives) claims download-only.",
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
@@ -236,6 +236,37 @@
    }
   },
   {
+   "title": "Kirby and the World Beyond",
+   "publisher": "Nintendo",
+   "format": "Game-Key Card",
+   "edition_name": "",
+   "release_date": "March 4, 2027",
+   "release_iso": "2027-03-04",
+   "notes": "Upcoming release. Physical edition $79.99 on a Game-Key Card (10 GB download required). Pre-release box art may change.",
+   "amazon_url": null,
+   "guide_url": "/switch-2/physical-releases/",
+   "guide_label": "See it in Physical Releases",
+   "id": "kirby-and-the-world-beyond",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": "/covers/images/original/kirby-and-the-world-beyond-original-front.jpg",
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": "Official Nintendo US box render, tight-cropped inside case frame (no red border), left-edge case shadow corrected. Pre-release art — may change before launch."
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
+  },
+  {
    "title": "Mario Kart World",
    "publisher": "Nintendo",
    "format": "Full cartridge",
@@ -317,6 +348,37 @@
      "spine": "/covers/images/original/metroid-prime-4-beyond-nintendo-switch-2-edition-original-spine.jpg",
      "wrap": null,
      "source": "Official Nintendo US box render, tight-cropped inside case frame (no red border), left-edge case shadow corrected."
+    },
+    "modified": {
+     "label": "Modified Switch 2 Box",
+     "front": null,
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": null
+    }
+   }
+  },
+  {
+   "title": "Metroid Ravenous",
+   "publisher": "Nintendo",
+   "format": "Full cartridge",
+   "edition_name": "",
+   "release_date": "January 28, 2027",
+   "release_iso": "2027-01-28",
+   "notes": "Upcoming release. Physical edition $69.99, full game on cartridge. Pre-release box art may change.",
+   "amazon_url": null,
+   "guide_url": "/switch-2/physical-releases/",
+   "guide_label": "See it in Physical Releases",
+   "id": "metroid-ravenous",
+   "versions": {
+    "original": {
+     "label": "US Retail Box",
+     "front": "/covers/images/original/metroid-ravenous-original-front.jpg",
+     "back": null,
+     "spine": null,
+     "wrap": null,
+     "source": "Official Nintendo US box render, tight-cropped inside case frame (no red border), left-edge case shadow corrected. Pre-release art — may change before launch."
     },
     "modified": {
      "label": "Modified Switch 2 Box",
@@ -608,13 +670,13 @@
    }
   },
   {
-   "title": "The Legend of Zelda: Ocarina of Time",
+   "title": "The Legend of Zelda: Ocarina of Time (2026 remake)",
    "publisher": "Nintendo",
    "format": "Full cartridge",
    "edition_name": "",
    "release_date": "November 5, 2026",
    "release_iso": "2026-11-05",
-   "notes": "US release had two covers: first print run textured foil (while supplies last), then standard. Inside of foil cover is a Hyrule map.",
+   "notes": "First print run has textured foil cover art. Young Link / Young Zelda amiibo planned for 2027.",
    "amazon_url": null,
    "guide_url": "/switch-2/physical-releases/",
    "guide_label": "See it in Physical Releases",
