@@ -129,6 +129,9 @@
   function displayTitle(c) { return c.edition_name || c.title; }
 
   function coverArt(c, large) {
+    if (!large && c.versions && c.versions.original && c.versions.original.front) {
+      return '<img class="cover-img" src="/covers/images/thumbs/' + esc(c.id) + '.jpg" alt="US retail box front for ' + esc(c.title) + '" loading="lazy" width="360" height="585">';
+    }
     if (c.image_url) {
       return '<img class="cover-img' + (large ? " large" : "") + '" src="' + esc(c.image_url) + '" alt="Remade cover for ' + esc(c.title) + '" loading="lazy">';
     }
