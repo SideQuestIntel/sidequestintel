@@ -1,0 +1,770 @@
+[
+ {
+  "game": "4PGP",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Quick Race + Championship — up to 4 players via GameShare, local or online (Time Attack solo only)",
+  "notes": ""
+ },
+ {
+  "game": "Absolum - Nintendo Switch 2 Edition",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "No",
+  "share": "Full roguelite beat-'em-up co-op — 2 players via GameShare LOCAL ONLY (online co-op needs own copy)",
+  "notes": ""
+ },
+ {
+  "game": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land - Nintendo Switch 2 Edition",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "No",
+  "share": "Explore & battle — 2 players, swap main/support roles, via GameShare LOCAL ONLY",
+  "notes": ""
+ },
+ {
+  "game": "Bang Bang Bandits",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Challenge Mode co-op + Battle Mode — 2-4 players via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Beyond the Dark: Nightwatch",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Only via Friend's Pass",
+  "share": "Full asymmetric 2-player co-op — Explorer + Overseer, via GameShare LOCAL ONLY (online is Friend's Pass, not GameShare)",
+  "notes": ""
+ },
+ {
+  "game": "Big Brain Academy: Brain vs. Brain",
+  "publisher_type": "Nintendo",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Party Mode — up to 4 players via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Blazblue Entropy Effect X - Nintendo Switch 2 Edition",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "No",
+  "share": "Roguelite action co-op — 2 players via GameShare LOCAL ONLY",
+  "notes": "Publisher: Astrolabe Games (developer 91Act)."
+ },
+ {
+  "game": "Brotato",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "No",
+  "share": "Wave survival co-op — up to 4 players via GameShare LOCAL ONLY",
+  "notes": ""
+ },
+ {
+  "game": "Captain Toad: Treasure Tracker",
+  "publisher_type": "Nintendo",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "All courses — 2 players via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Card & Casino",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "All 5 casino games — Texas Hold'em, Blackjack, Poker, Baccarat, Roulette — 2-4 players via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Cast n Chill",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "2-player co-op fishing (Boat Buddies) — up to 2 players via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Chillin' by the Fire",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Normal, Survival + Playground campfire co-op — up to 4 players via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Chippy & Noppo",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "2-player co-op puzzle — 1P Chippy, 1P Noppo, via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Chit Chat Party",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "All 3 co-op games — Watermelon Bash, Delivery Dash, Ghost Hunt — up to 4 players via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Clubhouse Games: 51 Worldwide Classics",
+  "publisher_type": "Nintendo",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "34 games — up to 4 players via GameShare, local or online",
+  "notes": "Also has a free Clubhouse Games Guest Pass app — local-only, for nearby players without the full game. GameShare itself is local + online."
+ },
+ {
+  "game": "Culdcept BEGINS Nintendo Switch 2 Edition",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Board + card battles — up to 4 players, co-op or versus, via GameShare, local or online",
+  "notes": "Publisher: Clear River Games (developer Neos Corporation)."
+ },
+ {
+  "game": "Cult of the Lamb",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "No",
+  "share": "Full campaign co-op — Lamb + Goat, 2 players via GameShare, LOCAL ONLY",
+  "notes": ""
+ },
+ {
+  "game": "DOKAPON! Sword of Fury",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Full board-game x RPG — up to 4 players via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Donkey Kong Bananza",
+  "publisher_type": "Nintendo",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "2-player co-op — 1P Donkey Kong, 2P Pauline (vocal blasts, mouse aim) via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Donkey Kong Country Returns HD",
+  "publisher_type": "Nintendo",
+  "local": "Yes",
+  "online": "No",
+  "share": "Story co-op — 2 players, 1P Donkey Kong, 2P Diddy Kong or Dixie Kong, via GameShare LOCAL ONLY",
+  "notes": ""
+ },
+ {
+  "game": "EA Sports FC 26",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Kick-Off Mirror Mode — up to 4 players, all sharing host's screen. Host + up to 3 local, or 1 guest online via GameChat. No EA account needed for guests",
+  "notes": ""
+ },
+ {
+  "game": "EA Sports FC 27",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Kick-Off match via GameShare — guest joins without owning the game, local or online. Same setup as FC 26",
+  "notes": ""
+ },
+ {
+  "game": "eFootball Kick-Off!",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "No",
+  "share": "Quick Match football — 2-4 players via GameShare LOCAL ONLY (World Tour / International Cup NOT via GameShare)",
+  "notes": ""
+ },
+ {
+  "game": "Exit Lab: 15 Rooms",
+  "publisher_type": "Indie",
+  "local": "No",
+  "online": "Yes",
+  "share": "15 escape rooms co-op — 2 players via GameShare, ONLINE ONLY",
+  "notes": ""
+ },
+ {
+  "game": "Fast Fusion",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Versus races — 2 players via GameShare, local or online (split-screen up to 4)",
+  "notes": ""
+ },
+ {
+  "game": "Fitness Boxing 3: Your Personal Trainer - Nintendo Switch 2 Edition",
+  "publisher_type": "Nintendo",
+  "local": "Yes",
+  "online": "No",
+  "share": "GameShare Match workouts — up to 4 players via GameShare LOCAL ONLY",
+  "notes": ""
+ },
+ {
+  "game": "Fruit Mountain Party",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Versus puzzle battles — up to 4 players via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Goat Simulator 3",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Sandbox co-op — explore island as a duo, mini-games, 2 players via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Hasbro Games Junior Collection",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "No",
+  "share": "All 3 board games — Monopoly Jr., Clue Jr., The Game of Life Jr. — up to 4 players, via GameShare LOCAL ONLY",
+  "notes": ""
+ },
+ {
+  "game": "Heave Ho 2",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Co-op or versus party — 2-4 players, 8 worlds, via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Hela: of Mice & Magic",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Full 3D open-world adventure co-op — up to 4 players online, 2 local split-screen, via GameShare local or online",
+  "notes": ""
+ },
+ {
+  "game": "Hololive Treasure Mountain MegaPack",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "2-player stacking puzzle — play together on own screens via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Human Fall Flat - Nintendo Switch 2 Edition",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Physics puzzle co-op — 2 players via GameShare, local or online (not 8-player)",
+  "notes": ""
+ },
+ {
+  "game": "Hyrule Warriors: Age of Imprisonment",
+  "publisher_type": "Nintendo",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "2-player co-op story — split-screen or GameShare, local or online; Sync Strikes together",
+  "notes": "Publisher type: published by Nintendo (Koei Tecmo dev) — counted as 1st-party."
+ },
+ {
+  "game": "It Takes Two",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Only via Friend's Pass",
+  "share": "Full 2-player co-op story — Cody & May, via GameShare LOCAL ONLY. Online co-op is via Friend's Pass, not GameShare",
+  "notes": "Publisher type: EA Originals — indie dev, EA publishing, counted as 3rd-party."
+ },
+ {
+  "game": "Joe & Mac Retro Collection",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "3 SNES games, 2-player co-op — via GameShare, local or online",
+  "notes": "Local GameShare confirmed via Nintendo's GameShare Local tag, Dec 5, 2026."
+ },
+ {
+  "game": "Kirby Air Riders",
+  "publisher_type": "Nintendo",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Air Ride, Top Ride & City Trial — multiplayer via GameShare, local or online (Road Trip story is single-player only)",
+  "notes": ""
+ },
+ {
+  "game": "LEGO Batman: Legacy of the Dark Knight",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Full 2-player local co-op story via GameShare, local or online (added Nov 2026 update). Batman + ally throughout",
+  "notes": ""
+ },
+ {
+  "game": "LEGO Voyagers",
+  "publisher_type": "Indie",
+  "local": "No",
+  "online": "Only via Friend's Pass",
+  "share": "Full 2-player co-op adventure — Only via Friend's Pass online (no GameShare; no solo mode)",
+  "notes": "Local co-op is same-screen on one system, not GameShare."
+ },
+ {
+  "game": "Little Nightmares III",
+  "publisher_type": "3rd-party",
+  "local": "No",
+  "online": "Only via Friend's Pass",
+  "share": "Full campaign 2-player online co-op — Low & Alone, Only via Friend's Pass (no local co-op)",
+  "notes": ""
+ },
+ {
+  "game": "Lynked: Banner of the Spark",
+  "publisher_type": "Indie",
+  "local": "No",
+  "online": "Yes",
+  "share": "Hack-and-slash missions — up to 3 players, guests join as Buddy, ONLINE ONLY",
+  "notes": "Publisher type: Dreamhaven publishing indie studio FuzzyBot — counted as Indie."
+ },
+ {
+  "game": "Mario Tennis Fever",
+  "publisher_type": "Nintendo",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Up to 4-player matches via GameShare, local or online — Free Play / Tournament / Trial Towers",
+  "notes": ""
+ },
+ {
+  "game": "Marvel Cosmic Invasion",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "No",
+  "share": "Full story beat-em-up — up to 4 players, drop-in/drop-out, Cosmic Swap tag-team, via GameShare LOCAL ONLY",
+  "notes": ""
+ },
+ {
+  "game": "Mortal Kombat: Legacy Kollection",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Versus fighting — 1v1 local, arcade classics in the collection, via GameShare LOCAL ONLY. Online battles use rollback netcode with own copy",
+  "notes": ""
+ },
+ {
+  "game": "Mouse Work",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Full 10+ hour campaign, 50+ levels — up to 4 players via GameShare, local or online",
+  "notes": "All GameShare players need a Switch 2 — Switch 1 cannot receive this one. Joy-Con 2 mouse controls only."
+ },
+ {
+  "game": "MY HERO ACADEMIA: All's Justice",
+  "publisher_type": "3rd-party",
+  "local": "No",
+  "online": "Yes",
+  "share": "3v3 arena battles — 2 players, limited roster (24 characters), via GameShare ONLINE ONLY",
+  "notes": ""
+ },
+ {
+  "game": "NAMCO LEGENDARY Mountains",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Versus puzzle — Score Attack + Voxel Race via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "NBA 2K26",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "No",
+  "share": "Play Now — 2 systems, versus/co-op, via GameShare LOCAL ONLY",
+  "notes": "Check before publishing: some older lists said online = Yes. NintendoEverything Dec 1 list says Local only."
+ },
+ {
+  "game": "NBA 2K27",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Play Now + motion mini-games (Pickup Party, Three Spree, Dunk-Off, Arcade Alley) via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Nicktoons & the Dice of Destiny",
+  "publisher_type": "3rd-party",
+  "local": "No",
+  "online": "Yes",
+  "share": "Full story RPG co-op — 1-4 players, Diablo-style, drop-in/drop-out, via GameShare ONLINE ONLY",
+  "notes": ""
+ },
+ {
+  "game": "Ninja Baseball League-Man: Bases Loaded",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Full beat-'em-up co-op — up to 4 players via GameShare, local or online (no native online mode — GameShare is the remote route)",
+  "notes": "Releases Dec 9, 2026."
+ },
+ {
+  "game": "Obakeidoro 2: Chase & Seek",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Asymmetric Humans vs Monsters chase & seek — GameShare local up to 4, online only 2 (full game up to 8)",
+  "notes": ""
+ },
+ {
+  "game": "Orbitals",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Full asymmetric 2-player co-op adventure via GameShare, local or online — no single-player",
+  "notes": ""
+ },
+ {
+  "game": "Overcooked! 2 - Nintendo Switch 2 Edition",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Full co-op / versus cooking — up to 4 chefs via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Paw Patrol: Dino World",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "No",
+  "share": "2-player local co-op — explore Dino Island, rescue missions + minigames together, via GameShare LOCAL ONLY",
+  "notes": ""
+ },
+ {
+  "game": "Pikmin 3 Deluxe",
+  "publisher_type": "Nintendo",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Bingo Battle only — 2 players via GameShare, local or online (story co-op not via GameShare)",
+  "notes": ""
+ },
+ {
+  "game": "Pikmin 4 - Nintendo Switch 2 Edition",
+  "publisher_type": "Nintendo",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Dandori Battle only via GameShare — 2 players, local or online. Story co-op is same-system helper only (Pebble Pitcher), not GameShare",
+  "notes": ""
+ },
+ {
+  "game": "Plants vs. Zombies: Replanted",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Local co-op to defend the backyard together, + local PvP (1P plants, 1P zombies), via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Pokemon Pokopia",
+  "publisher_type": "Nintendo",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Palette Town sandbox ONLY via GameShare — 1 guest, local or online. Guest can build / gather / use Ditto abilities, can't craft or progress story. Main islands not shared",
+  "notes": "Publisher type: Nintendo + The Pokemon Company — counted as 1st-party."
+ },
+ {
+  "game": "Puyo Puyo Tetris 2S",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Versus, Party, Big Bang, Fusion, Swap + new 2v2 Doubles (shared board) — up to 4 players via GameShare, local or online. 6 modes via GameChat",
+  "notes": ""
+ },
+ {
+  "game": "Rayman Legends Retold",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Kung Foot (2v2 PvP) via GameShare — main campaign is couch co-op only",
+  "notes": "Nintendo store lists GameShare Online, Local. Released Dec 3, 2026. Publisher Ubisoft. Includes Rayman Origins: Enhanced Edition. Ubisoft interview: GameShare was chosen for Kung Foot, 2v2 PvP."
+ },
+ {
+  "game": "Rayman Origins: Enhanced Edition",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Full 4-player couch co-op adventure via GameShare, local or online — no native online lobby, GameShare streams the couch session",
+  "notes": "Nintendo store lists GameShare Online, Local. Released Dec 3, 2026. Publisher Ubisoft. Included with Rayman Legends Retold — not sold separately on Switch 2."
+ },
+ {
+  "game": "Reanimal",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Full co-op horror story — brother & sister, shared directed camera, 2 players via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Riichi Mahjong",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Mahjong matches for 2, 3 or 4 players via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Rotwood",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Full co-op dungeon / boss fights — up to 4 players via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Rudolph the Red-Nosed Reindeer",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "No",
+  "share": "Festive co-op adventure via GameShare, LOCAL ONLY",
+  "notes": ""
+ },
+ {
+  "game": "Rushing Beat X: Return of Brawl Brothers",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "2-player co-op beat-em-up — 9 stages, via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Sai-Kyo-Oh Clash Battle Kings",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Versus creature battles — 2-4 players via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Scott Pilgrim EX",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Full co-op beat-'em-up story — up to 4 players, drop-in/drop-out, via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Sea of Stars",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Full 3-player co-op RPG adventure via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Shrek 2 Remastered",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "No",
+  "share": "Full story co-op — up to 4 players, couch / online / mixed, swap heroes anytime, via GameShare LOCAL ONLY (online co-op needs own copy)",
+  "notes": ""
+ },
+ {
+  "game": "Sonic Pico Park",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Selected World Mode stages ONLY via GameShare — up to 4 players (vs 2-8 normally). Which stages is NOT published by Nintendo/SEGA — check in-game GameShare menu. Full game is 2-8 co-op, World Mode 15 worlds x 4 = 60 stages, plus Battle & Endless",
+  "notes": "Listed as 'users in a GameShare session' in source — treated as GameChat online."
+ },
+ {
+  "game": "Spiritfarer",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "2-player co-op — Stella + Daffodil, via GameShare, local or online",
+  "notes": "Switch 2 Edition is ESRB-listed but unannounced, no release date yet. Local GameShare confirmed via Nintendo's GameShare Local tag, Dec 5, 2026."
+ },
+ {
+  "game": "Split Fiction",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Only via Friend's Pass",
+  "share": "Full 2-player co-op story — Mio & Zoe, via GameShare LOCAL ONLY. Online co-op is via Friend's Pass, not GameShare",
+  "notes": "Publisher type: EA Originals — indie dev, EA publishing, counted as 3rd-party."
+ },
+ {
+  "game": "Spooky Spirit Shooting Gallery for Nintendo Switch 2",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Carnival + Party Mode — up to 3 players, co-op ghost-busting or mini-games, via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Star Fox",
+  "publisher_type": "Nintendo",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Battle Mode 4v4 + co-op — 1P flies Arwing, 2P gunner (Joy-Con 2 mouse), via GameShare, local or online; up to 4 systems locally",
+  "notes": ""
+ },
+ {
+  "game": "Stardew Valley - Nintendo Switch 2 Edition",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Full farm co-op — up to 4 players via GameShare, local or online (8 online with own copies)",
+  "notes": ""
+ },
+ {
+  "game": "Storm Lancers",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Full roguelike co-op — 2 players via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Suika Game Planet",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "No",
+  "share": "Co-op fruit-merging — up to 4 players via GameShare, LOCAL ONLY",
+  "notes": ""
+ },
+ {
+  "game": "Super Bomberman Collection",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Battle Mode — share the collection with up to 3 other players, via GameShare, local or online",
+  "notes": "Listed as 'users in a GameShare session' in source — treated as GameChat online."
+ },
+ {
+  "game": "Super Mario 3D World + Bowser's Fury",
+  "publisher_type": "Nintendo",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Super Mario 3D World — up to 4 players. Bowser's Fury — 2 players, 1P Mario, 2P Bowser Jr. Both via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Super Mario Bros. Wonder - Nintendo Switch 2 Edition",
+  "publisher_type": "Nintendo",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Main courses co-op up to 4 + Bellabel Park Local Multiplayer Plaza (17 attractions) via GameShare, local or online. Game Room Plaza (up to 12) needs own system/copy — NOT GameShare",
+  "notes": ""
+ },
+ {
+  "game": "Super Mario Odyssey",
+  "publisher_type": "Nintendo",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "2-player co-op — 1P Mario, 2P Cappy, via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Super Mario Party Jamboree - Nintendo Switch 2 Edition + Jamboree TV",
+  "publisher_type": "Nintendo",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "GameShare LIMITED — Mario Party mode, Mega Wiggler's Tree Party board only, Party Rules + 30 selected minigames, up to 4 players. Jamboree TV modes (Bowser Live, Carnival Coaster) NOT via GameShare",
+  "notes": "Check before publishing: some older lists said online = No. Nintendo US online tag + NintendoEverything Dec 1 list say Yes."
+ },
+ {
+  "game": "Survival Kids",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "3-player local co-op via GameShare, 1 copy, 30fps, LOCAL ONLY. Not split-screen, not online co-op via GameShare. Online co-op (up to 4) needs own copy",
+  "notes": "Publisher type: Konami — counted as 3rd-party."
+ },
+ {
+  "game": "Teenage Mutant Ninja Turtles: Splintered Fate",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Roguelike co-op story — up to 4 Turtles, via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Teenage Mutant Ninja Turtles Arcade: Wrath of the Mutants - Ninja Edition",
+  "publisher_type": "3rd-party",
+  "local": "No",
+  "online": "Yes",
+  "share": "4-player local co-op beat-em-up — 6 stages, 13 bosses, via GameShare ONLINE ONLY",
+  "notes": ""
+ },
+ {
+  "game": "THE ASCENT Ultimate Edition",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "No",
+  "share": "Full campaign co-op — up to 4 players via GameShare LOCAL ONLY (online co-op needs own copy)",
+  "notes": ""
+ },
+ {
+  "game": "The Prince of Tennis Doki Doki Survival - Eternal Passion Tie Break Game",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "NOT gameplay co-op — GameShare = Watch Minidrama Together, 2-4 players, react with stickers. Main story is single-player otome",
+  "notes": ""
+ },
+ {
+  "game": "The Prince of Tennis Sweet School Festival - 40 and More",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "NOT gameplay co-op — GameShare = Watch Minidrama Together, 2-4 players, react with stickers. Main story is single-player otome",
+  "notes": ""
+ },
+ {
+  "game": "Tokyo Scramble",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Shared-control survival story — up to 4 players split one character's controls via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Unrailed 2: Back on Track",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Co-op track-building — up to 4 players via GameShare, local or online (8-player Vs Mode not confirmed via GameShare)",
+  "notes": ""
+ },
+ {
+  "game": "Viractal: Will You Trust Your Party",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Full board-game RPG co-op — up to 3 players via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "Wobbly Life",
+  "publisher_type": "Indie",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Open-world sandbox co-op — up to 4 players, jobs / missions / mini-games, via GameShare, local or online",
+  "notes": ""
+ },
+ {
+  "game": "WWE 2K25",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "All multiplayer modes + full character library via GameShare, local or online — guest can even try solo",
+  "notes": ""
+ },
+ {
+  "game": "WWE 2K26",
+  "publisher_type": "3rd-party",
+  "local": "Yes",
+  "online": "Yes",
+  "share": "Multiplayer matches — 400+ Superstars, new match types (I Quit, Inferno, Dumpster), via GameShare, local or online",
+  "notes": ""
+ }
+]
