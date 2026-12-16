@@ -506,13 +506,14 @@
     },
     "modified": {
      "label": "Modified Switch 2 Box",
-     "front": null,
+     "front": "/covers/images/modified/pokemon-pokopia-modified-front.jpg",
      "back": null,
      "spine": null,
      "wrap": null,
-     "source": null
+     "source": "Clean edit supplied by Side (Gemini-made, Game-Key Card strip removed), uniform 1165x1893, standard banner transplanted, no plastic border."
     }
-   }
+   },
+   "image_url": "/covers/images/modified/pokemon-pokopia-modified-front.jpg"
   },
   {
    "title": "Splatoon Raiders",
