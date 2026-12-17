@@ -7589,6 +7589,29 @@
   "switch2_url": "https://www.nintendo.com/us/store/products/once-upon-a-katamari-switch-2/"
  },
  {
+  "title": "The Binding of Isaac: Repentance+",
+  "title_url": "",
+  "developer": "Edmund McMillen, Nicalis",
+  "developer_url": "",
+  "publisher": "Nicalis",
+  "publisher_url": "",
+  "release_date": "November 19, 2026",
+  "release_iso": "2026-11-19",
+  "upgradeable": "Discount",
+  "cost": "$9.99",
+  "cost_value": 9.99,
+  "notes": "$9.99 for Repentance owners on Switch; check the eShop price on your account — discount rollout varied by version at launch.",
+  "improvements": "Cross-save: Steam Cloud\nContent: 4-player online co-op, item descriptions",
+  "improvements_list": [
+   "Cross-save: Steam Cloud",
+   "Content: 4-player online co-op, item descriptions"
+  ],
+  "switch1_version": "The Binding of Isaac: Repentance",
+  "switch1_url": "",
+  "switch2_version": "The Binding of Isaac: Repentance+",
+  "switch2_url": "https://www.nintendo.com/us/store/products/the-binding-of-isaac-repentance-plus-switch-2/"
+ },
+ {
   "title": "Arcade Archives 2: Ridge Racer 2",
   "title_url": "",
   "developer": "BANDAI NAMCO Entertainment",
