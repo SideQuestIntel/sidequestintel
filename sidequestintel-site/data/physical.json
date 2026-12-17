@@ -726,6 +726,17 @@
   "amazon_url": "https://www.amazon.com/dp/B0FSFRY856?tag=sidequestinte-20"
  },
  {
+  "game": "ChromaGun 2: Dye Hard",
+  "publisher": "PM Studios",
+  "release_date": "February 12, 2026",
+  "release_iso": "2026-02-12",
+  "format": "Full cartridge",
+  "notes": "Complete game on cartridge; $49.99.",
+  "source": "nintendo-insider.com",
+  "source_url": "https://www.nintendo-insider.com/chromagun-2-dye-hard-out-on-nintendo-switch-2-next-month/",
+  "amazon_url": null
+ },
+ {
   "game": "Reanimal",
   "publisher": "THQ Nordic",
   "release_date": "February 13, 2026",
@@ -734,17 +745,6 @@
   "notes": "US physical at Best Buy ($39.99) | Delayed from Dec 9, 2025; launched retail + digital Feb 13, 2026. Requires ~25GB download.",
   "source": "1me.com",
   "source_url": "https://1me.com/games/switch-2/physical",
-  "amazon_url": null
- },
- {
-  "game": "FZ: Formation Z",
-  "publisher": "Clear River Games",
-  "release_date": "February 17, 2026",
-  "release_iso": "2026-02-17",
-  "format": "Full cartridge",
-  "notes": "Limited Run Games distributed (not numbered), limited print run; region-free cartridge; preorders Feb 17-Mar 22, 2026; US ship date uncertain (Clear River said physical from Jun 9, 2026; PriceCharting lists May 22, 2026)",
-  "source": "limitedrungames.com",
-  "source_url": "https://limitedrungames.com/products/formation-z-standard-edition-switch-2-ps5",
   "amazon_url": null
  },
  {
@@ -836,17 +836,6 @@
   "amazon_url": "https://www.amazon.com/dp/B0GKR53JKK?tag=sidequestinte-20"
  },
  {
-  "game": "MARVEL Cosmic Invasion",
-  "publisher": "Dotemu",
-  "release_date": "March 13, 2026",
-  "release_iso": "2026-03-13",
-  "format": "Full cartridge",
-  "notes": "Standard $49.99 / Deluxe $69.99 (SteelBook, poster, 15 art cards, stickers). Digital launched Dec 1, 2025.",
-  "source": "gematsu.com",
-  "source_url": "https://www.gematsu.com/2025/11/marvel-cosmic-invasion-physical-editions-announced",
-  "amazon_url": null
- },
- {
   "game": "Starship Troopers: Ultimate Bug War!",
   "publisher": "Dotemu",
   "release_date": "March 16, 2026",
@@ -891,6 +880,17 @@
   "amazon_url": "https://www.amazon.com/dp/B0GKHGKKRR?tag=sidequestinte-20"
  },
  {
+  "game": "MIO: Memories in Orbit",
+  "publisher": "Focus Entertainment",
+  "release_date": "April 10, 2026",
+  "release_iso": "2026-04-10",
+  "format": "Full cartridge",
+  "notes": "Standard retail edition; full game on cartridge; $30.",
+  "source": "nintendoeverything.com",
+  "source_url": "https://nintendoeverything.com/mio-memories-in-orbit-will-have-a-physical-release-on-nintendo-switch-2-and-switch-pre-orders-open/",
+  "amazon_url": null
+ },
+ {
   "game": "Xenoblade Chronicles X: Definitive Edition – Nintendo Switch 2 Edition",
   "publisher": "Nintendo",
   "release_date": "April 16, 2026",
@@ -900,6 +900,17 @@
   "source": "gamespot.com",
   "source_url": "https://www.gamespot.com/articles/xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition-buying-guide/1100-6538331/",
   "amazon_url": "https://www.amazon.com/dp/B0GP9QJQK3?tag=sidequestinte-20"
+ },
+ {
+  "game": "MARVEL Cosmic Invasion",
+  "publisher": "Dotemu",
+  "release_date": "April 17, 2026",
+  "release_iso": "2026-04-17",
+  "format": "Full cartridge",
+  "notes": "Standard $49.99 / Deluxe $69.99 (SteelBook, poster, 15 art cards, stickers). Digital launched Dec 1, 2025.",
+  "source": "gematsu.com",
+  "source_url": "https://www.gematsu.com/2025/11/marvel-cosmic-invasion-physical-editions-announced",
+  "amazon_url": null
  },
  {
   "game": "Pragmata",
@@ -921,6 +932,17 @@
   "notes": "Super Rare Games SW2#01, limited print run (5,000 standard + 2,000 special); preorders opened Apr 23, 2026, shipping est. July 2026; cartridge also plays on Switch 1",
   "source": "superraregames.com",
   "source_url": "https://superraregames.com/products/srgs2-01-minishoot-adventures-switch-2",
+  "amazon_url": null
+ },
+ {
+  "game": "RUSHING BEAT X: Return of Brawl Brothers",
+  "publisher": "Clear River Games",
+  "release_date": "April 23, 2026",
+  "release_iso": "2026-04-23",
+  "format": "Full cartridge",
+  "notes": "North American physical release; game card, not a Game-Key Card.",
+  "source": "gematsu.com",
+  "source_url": "https://www.gematsu.com/2025/11/rushing-beat-x-return-of-brawl-brothers-launches-march-19-2026",
   "amazon_url": null
  },
  {
@@ -946,14 +968,25 @@
   "amazon_url": "https://www.amazon.com/dp/B0GLKY88MF?tag=sidequestinte-20"
  },
  {
+  "game": "SHUTEN ORDER – Nintendo Switch 2 Edition",
+  "publisher": "Spike Chunsoft / PM Studios",
+  "release_date": "April 30, 2026",
+  "release_iso": "2026-04-30",
+  "format": "Full cartridge",
+  "notes": "North American physical release; Switch game + upgrade pack on a single game card; $59.99.",
+  "source": "spike-chunsoft.com",
+  "source_url": "https://www.spike-chunsoft.com/news/shuten-order-physical-editions-switch-switch-2-north-america-april-30-2026/",
+  "amazon_url": null
+ },
+ {
   "game": "Red Dead Redemption: Nintendo Switch 2 Edition",
   "publisher": "Rockstar Games",
   "release_date": "May 7, 2026",
   "release_iso": "2026-05-07",
-  "format": "To verify",
-  "notes": "Unconfirmed for the US: a reported leak pointed to a May 7, 2026 code-in-a-box Switch 2 physical edition in Europe (34.99 EUR, incl. Undead Nightmare), but Rockstar has not confirmed it and no US retailer listing has been found. The confirmed US physical route is the Switch 1 cartridge + free Switch 2 Edition Upgrade Pack (digital Switch 2 Edition launched Dec 2, 2025)",
-  "source": "rockstarintel.com",
-  "source_url": "https://rockstarintel.com/red-dead-redemption-leak-reveals-switch-2-physical-copies-and-price/",
+  "format": "Code in a box",
+  "notes": "Boxed Switch 2 edition is a download code only (no cartridge), confirmed in Europe/Australia; no USA boxed edition confirmed. US route: Switch 1 cartridge + free Switch 2 Edition Upgrade Pack.",
+  "source": "rdr2.org",
+  "source_url": "https://www.rdr2.org/news/someone-sold-a-physical-red-dead-redemption-switch-2-copy-two-weeks-early/",
   "amazon_url": null
  },
  {
@@ -976,6 +1009,17 @@
   "notes": "Game-Key Card - listed on Nintendo Life's Game-Key Card list.",
   "source": "nintendolife.com",
   "source_url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release",
+  "amazon_url": null
+ },
+ {
+  "game": "Outbound",
+  "publisher": "Silver Lining Interactive",
+  "release_date": "May 14, 2026",
+  "release_iso": "2026-05-14",
+  "format": "Full cartridge",
+  "notes": "Physical release; full game on cartridge.",
+  "source": "nintendo-insider.com",
+  "source_url": "https://www.nintendo-insider.com/outbound-game-delayed-into-may-for-final-tuning-and-polish/",
   "amazon_url": null
  },
  {
@@ -1012,6 +1056,17 @@
   "amazon_url": "https://www.amazon.com/dp/B0GK5R1PD8?tag=sidequestinte-20"
  },
  {
+  "game": "Bluey's Quest for the Gold Pen",
+  "publisher": "PM Studios",
+  "release_date": "May 28, 2026",
+  "release_iso": "2026-05-28",
+  "format": "Full cartridge",
+  "notes": "Full game on cartridge.",
+  "source": "pm-studios.com",
+  "source_url": "https://www.pm-studios.com/faq",
+  "amazon_url": null
+ },
+ {
   "game": "The Disney Afternoon Collection",
   "publisher": "Atari",
   "release_date": "May 29, 2026",
@@ -1031,6 +1086,17 @@
   "notes": "~102.5GB download; Day One Edition includes exclusive MTG Zack Fair promo card and reversible cover",
   "source": "bestbuy.com",
   "source_url": "https://www.bestbuy.com/product/final-fantasy-vii-rebirth-day-one-edition-includes-exclusive-magic-the-gathering-final-fantasy-promo-card-nintendo-switch-2/JXL9RG8PRK/sku/13246684",
+  "amazon_url": null
+ },
+ {
+  "game": "FZ: Formation Z",
+  "publisher": "Clear River Games",
+  "release_date": "June 9, 2026",
+  "release_iso": "2026-06-09",
+  "format": "Full cartridge",
+  "notes": "Limited Run Games distributed (not numbered), limited print run; region-free cartridge.",
+  "source": "limitedrungames.com",
+  "source_url": "https://limitedrungames.com/products/formation-z-standard-edition-switch-2-ps5",
   "amazon_url": null
  },
  {
@@ -1144,6 +1210,17 @@
   "amazon_url": null
  },
  {
+  "game": "MOUSE: P.I. For Hire",
+  "publisher": "PlaySide Studios",
+  "release_date": "July 10, 2026",
+  "release_iso": "2026-07-10",
+  "format": "Full cartridge",
+  "notes": "Game on cartridge.",
+  "source": "mousethegame.com",
+  "source_url": "https://www.mousethegame.com/faq",
+  "amazon_url": null
+ },
+ {
   "game": "Fitness Boxing 3: Your Personal Trainer – Nintendo Switch 2 Edition",
   "publisher": "Nintendo",
   "release_date": "July 16, 2026",
@@ -1210,6 +1287,17 @@
   "amazon_url": null
  },
  {
+  "game": "Truxton Extreme",
+  "publisher": "Clear River Games",
+  "release_date": "July 30, 2026",
+  "release_iso": "2026-07-30",
+  "format": "Full cartridge",
+  "notes": "Standard game card; $49.99.",
+  "source": "nintendolife.com",
+  "source_url": "https://www.nintendolife.com/games/nintendo-switch-2/truxton-extreme",
+  "amazon_url": null
+ },
+ {
   "game": "The Elder Scrolls IV: Oblivion Remastered",
   "publisher": "Bethesda",
   "release_date": "August 11, 2026",
@@ -1218,6 +1306,17 @@
   "notes": "Deluxe Edition physical cartridge with full base game + Shivering Isles, Knights of the Nine and all DLC on cart; Standard Edition is digital-only. Note: Bethesda originally announced it (Feb 2026) as code-in-box like Skyrim/Fallout 4, then switched to a real cartridge",
   "source": "en.wikipedia.org",
   "source_url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_IV:_Oblivion_Remastered",
+  "amazon_url": null
+ },
+ {
+  "game": "R-Type Dimensions III",
+  "publisher": "ININ Games",
+  "release_date": "August 11, 2026",
+  "release_iso": "2026-08-11",
+  "format": "Full cartridge",
+  "notes": "US/EU full cartridge; no download required.",
+  "source": "iningames.com",
+  "source_url": "https://iningames.com/blogs/news/r-type-dimensions-iii-pilot-briefing",
   "amazon_url": null
  },
  {
@@ -1320,6 +1419,17 @@
   "amazon_url": null
  },
  {
+  "game": "Orbitals",
+  "publisher": "Kepler Interactive",
+  "release_date": "September 3, 2026",
+  "release_iso": "2026-09-03",
+  "format": "Full cartridge",
+  "notes": "Full game on card; $49.99.",
+  "source": "nintendo.com",
+  "source_url": "https://www.nintendo.com/us/store/products/orbitals-128083/",
+  "amazon_url": null
+ },
+ {
   "game": "My Hero Academia: All's Justice",
   "publisher": "Bandai Namco",
   "release_date": "September 4, 2026",
@@ -1361,6 +1471,17 @@
   "notes": "Game-Key Card - listed on Nintendo Life's Game-Key Card list.",
   "source": "nintendolife.com",
   "source_url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release",
+  "amazon_url": null
+ },
+ {
+  "game": "Coffee Talk Tokyo",
+  "publisher": "Chorus Worldwide / PM Studios",
+  "release_date": "September 4, 2026",
+  "release_iso": "2026-09-04",
+  "format": "Full cartridge",
+  "notes": "Traditional game card; $49.99.",
+  "source": "gonintendo.com",
+  "source_url": "https://www.gonintendo.com/contents/60721-coffee-talk-tokyo-getting-physical-switch-and-switch-2-release",
   "amazon_url": null
  },
  {
@@ -1529,14 +1650,14 @@
   "amazon_url": null
  },
  {
-  "game": "Dave the Diver: Complete Edition",
-  "publisher": "Mintrocket",
-  "release_date": "September 30, 2026",
-  "release_iso": "2026-09-30",
+  "game": "Solarpunk",
+  "publisher": "Rokaplay",
+  "release_date": "September 29, 2026",
+  "release_iso": "2026-09-29",
   "format": "Full cartridge",
-  "notes": "Complete Edition $49.99; full game + In the Jungle, Dredge, Godzilla and Ichiban's Holiday DLC on cartridge; digital soundtrack/artbook. Physical published by Silver Lining Interactive. NA date Sep 30, 2026; EU Oct 8, 2026. Digital Switch 2 Edition launched Nov 6, 2025.",
-  "source": "g2a.com",
-  "source_url": "https://www.g2a.com/news/slider/nintendo-switch-2-games-releasing-in-october-2026/",
+  "notes": "US physical release; full game on cartridge.",
+  "source": "target.com",
+  "source_url": "https://www.target.com/p/solarpunk-nintendo-switch-2/-/A-1012154675",
   "amazon_url": null
  },
  {
@@ -1625,6 +1746,17 @@
   "notes": "US physical at Best Buy/Walmart ($39.99)",
   "source": "bestbuy.com",
   "source_url": "https://www.bestbuy.com/product/disney-epic-mickey-rebrushed-nintendo-switch-2/J3L7FXTRK9",
+  "amazon_url": null
+ },
+ {
+  "game": "Dave the Diver: Complete Edition",
+  "publisher": "Mintrocket",
+  "release_date": "October 8, 2026",
+  "release_iso": "2026-10-08",
+  "format": "Full cartridge",
+  "notes": "Complete Edition $49.99; full game + In the Jungle, Dredge, Godzilla and Ichiban's Holiday DLC on cartridge; digital soundtrack/artbook. Physical published by Silver Lining Interactive.",
+  "source": "g2a.com",
+  "source_url": "https://www.g2a.com/news/slider/nintendo-switch-2-games-releasing-in-october-2026/",
   "amazon_url": null
  },
  {
@@ -1782,14 +1914,25 @@
   "amazon_url": null
  },
  {
-  "game": "Hollow Knight - Nintendo Switch 2 Edition",
-  "publisher": "Team Cherry",
-  "release_date": "October 16, 2026",
-  "release_iso": "2026-10-16",
+  "game": "Ratatan",
+  "publisher": "Game Source Entertainment",
+  "release_date": "October 15, 2026",
+  "release_iso": "2026-10-15",
   "format": "Full cartridge",
-  "notes": "Fangamer physical release; includes Switch game + Switch 2 Edition upgrade pack (combo cart, also plays on Switch 1); announced ship Oct 16, 2026, US availability reported into late Nov 2026",
-  "source": "fangamer.com",
-  "source_url": "https://www.fangamer.com/products/hollow-knight-game-nintendo-switch-2",
+  "notes": "All game data on card.",
+  "source": "target.com",
+  "source_url": "https://www.target.com/p/ratatan-nintendo-switch-2/-/A-1011165391",
+  "amazon_url": null
+ },
+ {
+  "game": "Warhammer 40,000: Rogue Trader – Voidfarer Edition",
+  "publisher": "Silver Lining Interactive",
+  "release_date": "October 15, 2026",
+  "release_iso": "2026-10-15",
+  "format": "Full cartridge",
+  "notes": "Full game on cartridge.",
+  "source": "nintendoeverything.com",
+  "source_url": "https://nintendoeverything.com/warhammer-40000-rogue-trader-secures-nintendo-switch-2-physical-release/",
   "amazon_url": null
  },
  {
@@ -1837,6 +1980,17 @@
   "amazon_url": null
  },
  {
+  "game": "inKONBINI: One Store. Many Stories – Premium Edition",
+  "publisher": "Serenity Forge",
+  "release_date": "October 22, 2026",
+  "release_iso": "2026-10-22",
+  "format": "Full cartridge",
+  "notes": "North American physical release; full game on cartridge.",
+  "source": "bestbuy.com",
+  "source_url": "https://www.bestbuy.com/product/inkonbini-one-store-many-stories-nintendo-switch-2/J3GW38S3V5/sku/6673785",
+  "amazon_url": null
+ },
+ {
   "game": "Tomb Raider: Definitive Edition",
   "publisher": "Square Enix",
   "release_date": "October 23, 2026",
@@ -1881,6 +2035,17 @@
   "amazon_url": null
  },
  {
+  "game": "Alien: Rogue Incursion - Part One: Evolved Edition",
+  "publisher": "Survios",
+  "release_date": "October 23, 2026",
+  "release_iso": "2026-10-23",
+  "format": "Full cartridge",
+  "notes": "Limited Run Games Switch 2 #4, limited print run; 'Physical cartridge - Full game present on the cartridge'; preorders May 8-Jun 7, 2026; standard copies in hand Nov 2026, SteelBook ships Jan-Mar 2027",
+  "source": "tradergames.fr",
+  "source_url": "https://www.tradergames.fr/en/next-gen/367412-alien-rogue-incursion-evolved-edition-part-one-switch-2-usa-new-game-in-englishfrancaisdeesitpt-limited-run-04-0840486508283.html",
+  "amazon_url": null
+ },
+ {
   "game": "Village in the Shade",
   "publisher": "NIS America",
   "release_date": "October 27, 2026",
@@ -1914,6 +2079,17 @@
   "amazon_url": null
  },
  {
+  "game": "Teenage Mutant Ninja Turtles: Splintered Fate – Legendary Edition",
+  "publisher": "Nighthawk Interactive",
+  "release_date": "October 27, 2026",
+  "release_iso": "2026-10-27",
+  "format": "Full cartridge",
+  "notes": "North American physical release; all DLC on cartridge.",
+  "source": "gonintendo.com",
+  "source_url": "https://www.gonintendo.com/contents/63230-tmnt-splintered-fate-switch-2-legendary-physical-edition-revealed-new-dlc-teased",
+  "amazon_url": null
+ },
+ {
   "game": "Demon Slayer: Kimetsu no Yaiba – The Hinokami Chronicles 2 – Nintendo Switch 2 Edition",
   "publisher": "Sega",
   "release_date": "October 29, 2026",
@@ -1936,6 +2112,17 @@
   "amazon_url": null
  },
  {
+  "game": "STEINS;GATE RE:BOOT",
+  "publisher": "Spike Chunsoft, Inc.",
+  "release_date": "October 29, 2026",
+  "release_iso": "2026-10-29",
+  "format": "Full cartridge",
+  "notes": "North American physical release; full game on cartridge.",
+  "source": "spike-chunsoft.com",
+  "source_url": "https://www.spike-chunsoft.com/news/steins-gate-reboot-available-now-nintendo-switch-2-switch-playstation-5-xbox-series-xs/",
+  "amazon_url": null
+ },
+ {
   "game": "SUPER BOMBERMAN COLLECTION – Nintendo Switch 2 Edition",
   "publisher": "Konami",
   "release_date": "October 30, 2026",
@@ -1955,17 +2142,6 @@
   "notes": "Limited Run Games Switch 2 #7, limited print run; includes Switch game + Switch 2 Edition upgrade pack (combo cart, also plays on Switch 1); preorders Oct 30-Dec 6, 2026; ship date not announced (est. 2027)",
   "source": "limitedrungames.com",
   "source_url": "https://limitedrungames.com/collections/all/products/switch-2-limited-run-7-hitman-absolution-standard-edition",
-  "amazon_url": null
- },
- {
-  "game": "Alien: Rogue Incursion - Part One: Evolved Edition",
-  "publisher": "Survios",
-  "release_date": "November 1, 2026",
-  "release_iso": "2026-11-01",
-  "format": "Full cartridge",
-  "notes": "Limited Run Games Switch 2 #4, limited print run; 'Physical cartridge - Full game present on the cartridge'; preorders May 8-Jun 7, 2026; standard copies in hand Nov 2026, SteelBook ships Jan-Mar 2027",
-  "source": "tradergames.fr",
-  "source_url": "https://www.tradergames.fr/en/next-gen/367412-alien-rogue-incursion-evolved-edition-part-one-switch-2-usa-new-game-in-englishfrancaisdeesitpt-limited-run-04-0840486508283.html",
   "amazon_url": null
  },
  {
@@ -2024,6 +2200,17 @@
   "amazon_url": null
  },
  {
+  "game": "Stellar Blade Complete Edition",
+  "publisher": "SHIFT UP / PM Studios",
+  "release_date": "November 5, 2026",
+  "release_iso": "2026-11-05",
+  "format": "Full cartridge",
+  "notes": "Americas physical release; full game on cartridge.",
+  "source": "prezly.com",
+  "source_url": "https://indigo-pearl.prezly.com/stellar-blade-complete-edition-confirms-november-5-release-date-on-nintendo-switch-2-unveils-new-trailer-and-bayonetta-collaboration",
+  "amazon_url": null
+ },
+ {
   "game": "Two Point Hospital: Full Health Collection",
   "publisher": "Sega",
   "release_date": "November 6, 2026",
@@ -2057,6 +2244,17 @@
   "amazon_url": null
  },
  {
+  "game": "Hollow Knight - Nintendo Switch 2 Edition",
+  "publisher": "Team Cherry",
+  "release_date": "November 10, 2026",
+  "release_iso": "2026-11-10",
+  "format": "Full cartridge",
+  "notes": "Fangamer physical release; includes Switch game + Switch 2 Edition upgrade pack (combo cart, also plays on Switch 1).",
+  "source": "fangamer.com",
+  "source_url": "https://www.fangamer.com/products/hollow-knight-game-nintendo-switch-2",
+  "amazon_url": null
+ },
+ {
   "game": "Hollow Knight: Silksong - Nintendo Switch 2 Edition",
   "publisher": "Team Cherry",
   "release_date": "November 10, 2026",
@@ -2065,6 +2263,17 @@
   "notes": "Physical distributed by Fangamer but sold at US retail (Target, $44.99); cartridge holds Switch version + Switch 2 upgrade pack, also plays on Switch 1; includes 32-page manual and Pharloom map. Sea of Sorrow DLC not on cart (free download). Digital launched Sep 4, 2025. | Fangamer physical release; Switch game + Switch 2 upgrade pack (combo cart); Sea of Sorrow DLC not on the cart (free download); announced ship Oct 16, 2026, Fangamer US listings later showed Nov 10, 2026 shipping",
   "source": "target.com",
   "source_url": "https://www.target.com/p/hollow-knight-silk-song-nintendo-switch-2-edition/-/A-1011796033",
+  "amazon_url": null
+ },
+ {
+  "game": "Layers of Fear: The Final Masterpiece Edition",
+  "publisher": "PM Studios",
+  "release_date": "November 10, 2026",
+  "release_iso": "2026-11-10",
+  "format": "Full cartridge",
+  "notes": "North American physical release; full game on cartridge.",
+  "source": "physicalreleases.com",
+  "source_url": "https://www.physicalreleases.com/2026/04/layers-of-fear-final-masterpiece-edition.html",
   "amazon_url": null
  },
  {
@@ -2090,6 +2299,17 @@
   "amazon_url": null
  },
  {
+  "game": "Observer: System Redux",
+  "publisher": "PM Studios",
+  "release_date": "November 13, 2026",
+  "release_iso": "2026-11-13",
+  "format": "Full cartridge",
+  "notes": "North American physical release; full game on cartridge.",
+  "source": "target.com",
+  "source_url": "https://www.target.com/p/-/A-1012616002",
+  "amazon_url": null
+ },
+ {
   "game": "FULL METAL SCHOOLGIRL",
   "publisher": "D3 Publisher",
   "release_date": "November 17, 2026",
@@ -2098,6 +2318,17 @@
   "notes": "Limited Run Games distributed (not numbered), limited print run; full game + all DLC on Switch 2 cart, not a Game-Key Card; preorders Nov 17, 2026-Jan 17, 2027; distributor listings show shipping Jan 2028",
   "source": "limitedrungames.com",
   "source_url": "https://limitedrungames.com/collections/all/products/full-metal-schoolgirl-standard-edition-switch-2-ps5",
+  "amazon_url": null
+ },
+ {
+  "game": "The Binding of Isaac: Repentance+",
+  "publisher": "Nicalis",
+  "release_date": "November 19, 2026",
+  "release_iso": "2026-11-19",
+  "format": "Full cartridge",
+  "notes": "Standard game card; $69.99.",
+  "source": "gamespress.com",
+  "source_url": "https://www.gamespress.com/ITS-DANGEROUS-TO-GO-ALONE-THE-BINDING-OF-ISAAC-REPENTANCE-HITS-NINTEND",
   "amazon_url": null
  },
  {
@@ -2120,6 +2351,17 @@
   "notes": "Super Rare Games SW2#04, limited print run (4,000 copies); shipping est. February 2027; cartridge also plays on Switch 1",
   "source": "superraregames.com",
   "source_url": "https://superraregames.com/products/sw2-04-little-rocket-lab",
+  "amazon_url": null
+ },
+ {
+  "game": "Moonlighter 2: The Endless Vault",
+  "publisher": "Silver Lining Interactive",
+  "release_date": "November 27, 2026",
+  "release_iso": "2026-11-27",
+  "format": "Full cartridge",
+  "notes": "Physical release; full game on cartridge.",
+  "source": "gamespress.com",
+  "source_url": "https://www.gamespress.com/en-GB/STOCK-YOUR-SHELVES-MOONLIGHTER-2-PHYSICAL-COLLECTORS-EDITIONS-OUT-NOW",
   "amazon_url": null
  },
  {
@@ -2222,6 +2464,50 @@
   "amazon_url": null
  },
  {
+  "game": "Terranigma – Nintendo Switch 2 Edition",
+  "publisher": "Clear River Games",
+  "release_date": "January 14, 2027",
+  "release_iso": "2027-01-14",
+  "format": "Full cartridge",
+  "notes": "Combo cartridge; also plays on Switch 1.",
+  "source": "bestbuy.com",
+  "source_url": "https://www.bestbuy.com/product/terranigma-nintendo-switch-2/J3GWSZHX5J",
+  "amazon_url": null
+ },
+ {
+  "game": "Fate/EXTRA Record",
+  "publisher": "XSEED / Marvelous USA",
+  "release_date": "January 28, 2027",
+  "release_iso": "2027-01-28",
+  "format": "Full cartridge",
+  "notes": "North American full cartridge; EU/Japan editions are Game-Key Cards.",
+  "source": "oneprstudio.com",
+  "source_url": "https://www.oneprstudio.com/fate-extra-record-demo-serves-up-high-stakes-jrpg-battles-and-intrigue-on-playstation-and-nintendo-switch-consoles-on-dec-18/",
+  "amazon_url": null
+ },
+ {
+  "game": "Metroid Ravenous",
+  "publisher": "Nintendo",
+  "release_date": "January 28, 2027",
+  "release_iso": "2027-01-28",
+  "format": "Full cartridge",
+  "notes": "Full game on cartridge; $69.99.",
+  "source": "nintendo.com",
+  "source_url": "https://www.nintendo.com/us/store/products/metroid-ravenous-switch-2/?slug=metroid-ravenous-switch-2",
+  "amazon_url": null
+ },
+ {
+  "game": "Muramasa: Revenant Blades",
+  "publisher": "Marvelous USA / XSEED",
+  "release_date": "February 4, 2027",
+  "release_iso": "2027-02-04",
+  "format": "Full cartridge",
+  "notes": "Americas full cartridge; EU/Japan editions are Game-Key Cards.",
+  "source": "marvelous-usa.com",
+  "source_url": "https://marvelous-usa.com/2026/09/03/muramasa-revenant-blades-cuts-a-path-towards-a-feb-4-2027-launch-on-playstation5-pc-nintendo-switch-2-and-nintendo-switch/",
+  "amazon_url": null
+ },
+ {
   "game": "Stardew Valley",
   "publisher": "ConcernedApe",
   "release_date": "February 5, 2027",
@@ -2233,6 +2519,28 @@
   "amazon_url": null
  },
  {
+  "game": "Hoa 2",
+  "publisher": "PM Studios",
+  "release_date": "February 11, 2027",
+  "release_iso": "2027-02-11",
+  "format": "Full cartridge",
+  "notes": "Full game on cartridge; not a Game-Key Card.",
+  "source": "target.com",
+  "source_url": "https://www.target.com/p/hoa-2-nintendo-switch-2/-/A-1012539840",
+  "amazon_url": null
+ },
+ {
+  "game": "Rain World Anthology",
+  "publisher": "Akupara / Serenity Forge",
+  "release_date": "February 18, 2027",
+  "release_iso": "2027-02-18",
+  "format": "Full cartridge",
+  "notes": "Base game + Downpour + The Watcher on cartridge.",
+  "source": "serenityforge.com",
+  "source_url": "https://store.serenityforge.com/products/rain-world-anthology-collectors-edition",
+  "amazon_url": null
+ },
+ {
   "game": "Human Fall Flat",
   "publisher": "Curve Games",
   "release_date": "February 19, 2027",
@@ -2241,6 +2549,61 @@
   "notes": "Delayed from Oct 23, 2026; $39.99; full game on cartridge with physical-exclusive outfits (Rain hat, Raincoat, Sheep mask). Digital Switch 2 Edition launched Mar 19, 2026.",
   "source": "bestbuy.com",
   "source_url": "https://www.bestbuy.com/product/human-fall-flat-nintendo-switch-2/J3GWGV58Y6",
+  "amazon_url": null
+ },
+ {
+  "game": "Police Simulator: Patrol Officers – Gold Edition",
+  "publisher": "astragon",
+  "release_date": "February 19, 2027",
+  "release_iso": "2027-02-19",
+  "format": "Full cartridge",
+  "notes": "US physical release; full game on cartridge.",
+  "source": "target.com",
+  "source_url": "https://www.target.com/p/police-simulator-patrol-officers-gold-edition-nintendo-switch-2/-/A-1014049405",
+  "amazon_url": null
+ },
+ {
+  "game": "Bubble Bobble 4 Friends + Stardrop Mountain",
+  "publisher": "Clear River Games / TAITO",
+  "release_date": "February 25, 2027",
+  "release_iso": "2027-02-25",
+  "format": "Full cartridge",
+  "notes": "Game on card.",
+  "source": "clearrivergames.com",
+  "source_url": "https://shop.clearrivergames.com/products/bubble-bobble-4-friends-the-baron-is-back-nintendo-switch-2-edition-stardrop-mountain-nintendo-switch-2",
+  "amazon_url": null
+ },
+ {
+  "game": "Go-Go Town! – Nintendo Switch 2 Edition",
+  "publisher": "Silver Lining Interactive",
+  "release_date": "February 26, 2027",
+  "release_iso": "2027-02-26",
+  "format": "Full cartridge",
+  "notes": "Physical release; Switch 1 version included on cartridge.",
+  "source": "gonintendo.com",
+  "source_url": "https://www.gonintendo.com/contents/66286-go-go-town-getting-physical-switch-2-release-feb-26th-2026",
+  "amazon_url": null
+ },
+ {
+  "game": "Eternal Anima",
+  "publisher": "Marvelous USA",
+  "release_date": "March 4, 2027",
+  "release_iso": "2027-03-04",
+  "format": "Full cartridge",
+  "notes": "North American full cartridge; EU/Japan editions are Game-Key Cards.",
+  "source": "marvelous-usa.com",
+  "source_url": "https://marvelous-usa.com/2026/09/09/legacy-driven-time-travel-rpg-eternal-anima-unveiled-during-nintendo-direct-set-to-launch-globally-march-4-2027/",
+  "amazon_url": null
+ },
+ {
+  "game": "Shin chan Double Pack",
+  "publisher": "Clear River Games",
+  "release_date": "March 4, 2027",
+  "release_iso": "2027-03-04",
+  "format": "Full cartridge",
+  "notes": "Both Shin chan games on a single card.",
+  "source": "gematsu.com",
+  "source_url": "https://www.gematsu.com/2026/10/shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-coming-to-switch-2-on-march-4-2027",
   "amazon_url": null
  },
  {
@@ -2263,6 +2626,28 @@
   "notes": "Physical editions ship Mar 20, 2027 (digital launched Dec 3, 2026): Standard $29.99 / Steelbook $39.99 / Deluxe Trapezoid $69.99. Cartridge also playable on the original Switch.",
   "source": "howtovideogame.com",
   "source_url": "https://howtovideogame.com/thief-the-dark-project-remastered-physical-editions/",
+  "amazon_url": null
+ },
+ {
+  "game": "Middle Earth: The Shadow Bundle",
+  "publisher": "Plaion / Aspyr",
+  "release_date": "March 25, 2027",
+  "release_iso": "2027-03-25",
+  "format": "Game-Key Card",
+  "notes": "Shadow of Mordor + Shadow of War on one Game-Key Card; $69.99.",
+  "source": "gamestop.com",
+  "source_url": "https://www.gamestop.com/video-games/nintendo-switch-2/products/middle-earth-the-shadow-bundle---nintendo-switch-2-game-key-card/20038705.html",
+  "amazon_url": null
+ },
+ {
+  "game": "Sea of Stars: Sunset Edition",
+  "publisher": "iam8bit",
+  "release_date": "April 2, 2027",
+  "release_iso": "2027-04-02",
+  "format": "Full cartridge",
+  "notes": "Base game + DLC on cartridge.",
+  "source": "nintendolife.com",
+  "source_url": "https://www.nintendolife.com/news/2026/11/sea-of-stars-is-getting-a-sunset-edition-switch-2-physical-and-a-gorgeous-final-merch-drop",
   "amazon_url": null
  },
  {
@@ -2319,27 +2704,5 @@
   "source": "gamestop.com",
   "source_url": "https://www.gamestop.com/video-games/nintendo-switch-2/products/remothered-red-nuns-legacy-deluxe-edition---nintendo-switch-2/445466.html",
   "amazon_url": "https://www.amazon.com/dp/B0GXCDJP2T?tag=sidequestinte-20"
- },
- {
-  "game": "Middle-earth: Shadow of Mordor Game of the Year Edition",
-  "publisher": "Warner Bros. Games",
-  "release_date": "",
-  "release_iso": "",
-  "format": "To verify",
-  "notes": "Digital Switch 2 released Sep 30, 2026; physical 'to follow from Limited Run Games' reported, but no LRG product page, preorder date, or format found as of Dec 5, 2026",
-  "source": "nintendoeverything.com",
-  "source_url": "https://nintendoeverything.com/middle-earth-shadow-of-mordor-and-shadow-of-war-nintendo-switch-2-launch-trailers/",
-  "amazon_url": null
- },
- {
-  "game": "Middle-earth: Shadow of War Definitive Edition",
-  "publisher": "Warner Bros. Games",
-  "release_date": "",
-  "release_iso": "",
-  "format": "To verify",
-  "notes": "Digital Switch 2 released Sep 30, 2026; physical 'to follow from Limited Run Games' reported, but no LRG product page, preorder date, or format found as of Dec 5, 2026",
-  "source": "nintendoeverything.com",
-  "source_url": "https://nintendoeverything.com/middle-earth-shadow-of-mordor-and-shadow-of-war-nintendo-switch-2-launch-trailers/",
-  "amazon_url": null
  }
 ]

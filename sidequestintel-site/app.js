@@ -5,6 +5,7 @@
      searchFields: row fields searched by the search box
      rowHtml: function(row) -> <tr>...</tr> HTML string
      match: optional extra filter function(row, state) -> boolean
+     defaultSort: optional { field, dir } initial sort (dir 1 asc, -1 desc)
    Filter controls use data-filter="field" (selects) and
    data-search (the search box). No external libraries. */
 (function () {
@@ -40,8 +41,10 @@
     var selects = Array.prototype.slice.call(document.querySelectorAll("select[data-filter]"));
     var sortHeaders = Array.prototype.slice.call(document.querySelectorAll("th[data-sort]"));
     var allRows = [];
-    var sortField = null;
-    var sortDir = 1; // 1 = ascending (A-Z / earliest first), -1 = descending
+    // Optional cfg.defaultSort = { field, dir } sets the initial order
+    // (and header indicator); clicking that header first toggles it.
+    var sortField = cfg.defaultSort ? cfg.defaultSort.field : null;
+    var sortDir = cfg.defaultSort && cfg.defaultSort.dir === -1 ? -1 : 1; // 1 = ascending (A-Z / earliest first), -1 = descending
 
     function state() {
       var s = { q: "", filters: {} };
@@ -111,6 +114,14 @@
     bind(searchInput);
     selects.forEach(function (sel) { sel.addEventListener("change", render); });
 
+    function paintSortHeaders() {
+      sortHeaders.forEach(function (h) {
+        var active = h.getAttribute("data-sort") === sortField;
+        h.setAttribute("aria-sort", active ? (sortDir === 1 ? "ascending" : "descending") : "none");
+        h.querySelector(".sort-arrow").textContent = active ? (sortDir === 1 ? "▲" : "▼") : "";
+      });
+    }
+
     sortHeaders.forEach(function (th) {
       th.classList.add("sortable");
       th.setAttribute("tabindex", "0");
@@ -127,11 +138,7 @@
           sortField = field;
           sortDir = 1;
         }
-        sortHeaders.forEach(function (h) {
-          var active = h === th;
-          h.setAttribute("aria-sort", active ? (sortDir === 1 ? "ascending" : "descending") : "none");
-          h.querySelector(".sort-arrow").textContent = active ? (sortDir === 1 ? "▲" : "▼") : "";
-        });
+        paintSortHeaders();
         render();
       }
       th.addEventListener("click", activate);
@@ -139,6 +146,7 @@
         if (e.key === "Enter" || e.key === " ") { e.preventDefault(); activate(); }
       });
     });
+    paintSortHeaders(); // show the default sort indicator before data loads
 
     fetch(cfg.json)
       .then(function (res) {

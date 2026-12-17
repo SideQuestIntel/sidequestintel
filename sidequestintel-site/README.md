@@ -16,12 +16,12 @@ Static website for **SideQuest Intel**: NYC gaming and nerd events
   **321 games**, searchable and sortable, filterable by upgrade type and
   cost, with Nintendo US store links where available.
 - `/switch-2/physical-releases/` — Switch 2 physical releases (USA):
-  **213 games** (full cartridge / Game-Key Card / code in a box),
+  **246 games** (full cartridge / Game-Key Card / code in a box),
   searchable, sortable and filterable by format.
 - `/switch-2/gameshare/` — GameShare support: **96 games**, with local and
   online support and what you can share for every game.
 - `/switch-2/game-key-cards/` — Game-Key Card explainer and FAQ.
-- `/switch-2/new-releases/` — Recent Switch 2 releases and updates.
+- `/switch-2/new-releases/` — Site Updates — recent Switch 2 releases and guide changes.
 - `/about/`, `/privacy/`, `/contact/`
 
 ## How it works
