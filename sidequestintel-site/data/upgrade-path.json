@@ -2038,7 +2038,7 @@
   "upgradeable": "Update",
   "cost": "$0.00",
   "cost_value": 0,
-  "notes": "Unique case: dedicated Switch 2 version sold separately, and Switch 1 owners get a free update to the enhanced version. No cross-play between versions.",
+  "notes": "Separate version + free update: dedicated Switch 2 version sold separately; Switch 1 owners get a free update to the enhanced version. No cross-play between versions.",
   "improvements": "Res: 1080p output, 810p 3D resolution handheld (Switch 1: 720p docked / 480p handheld)\nHDR Support\nVisuals: improved clarity of characters and backgrounds",
   "improvements_list": [
    "Res: 1080p output, 810p 3D resolution handheld (Switch 1: 720p docked / 480p handheld)",
@@ -6214,7 +6214,7 @@
   "upgradeable": "Update",
   "cost": "$0.00",
   "cost_value": 0,
-  "notes": "Unique case: dedicated Switch 2 edition sold separately ($39.99), and Switch 1 owners (digital and physical) get a free upgrade patch to it. Saves carry over.",
+  "notes": "Separate version + free update: dedicated Switch 2 edition sold separately ($39.99); Switch 1 owners (digital and physical) get a free upgrade patch to it. Saves carry over.",
   "improvements": "FPS: 60 target in docked and handheld modes (Switch 1: 30)\nVisuals: higher resolution, improved lighting\nLoad: faster load times\nMouse support (Joy-Con 2)",
   "improvements_list": [
    "FPS: 60 target in docked and handheld modes (Switch 1: 30)",
@@ -7471,5 +7471,145 @@
   "switch1_url": "https://www.nintendo.com/us/store/products/ravenswatch-switch/",
   "switch2_version": "Ravenswatch - Nintendo Switch 2 Edition",
   "switch2_url": "https://www.nintendo.com/us/store/products/ravenswatch-nintendo-switch-2-edition-switch-2/"
+ },
+ {
+  "title": "Arcade Archives 2: Space Chaser",
+  "title_url": "",
+  "developer": "TAITO",
+  "developer_url": "https://en.wikipedia.org/wiki/Taito",
+  "publisher": "HAMSTER",
+  "publisher_url": "https://en.wikipedia.org/wiki/Hamster_Corporation",
+  "release_date": "December 10, 2026",
+  "release_iso": "2026-12-10",
+  "upgradeable": "Discount",
+  "cost": "$2.99",
+  "cost_value": 2.99,
+  "notes": "",
+  "improvements": "VRR supported in Handheld\nAll Arcade Archives 2 titles add a Time Attack mode",
+  "improvements_list": [
+   "VRR supported in Handheld",
+   "All Arcade Archives 2 titles add a Time Attack mode"
+  ],
+  "switch1_version": "Arcade Archives SPACE CHASER",
+  "switch1_url": "https://www.nintendo.com/us/store/products/arcade-archives-space-chaser-switch/",
+  "switch2_version": "Arcade Archives 2 SPACE CHASER",
+  "switch2_url": "https://www.nintendo.com/us/store/products/arcade-archives-2-space-chaser-switch-2/"
+ },
+ {
+  "title": "Arcade Archives 2: Front Line",
+  "title_url": "",
+  "developer": "TAITO",
+  "developer_url": "https://en.wikipedia.org/wiki/Taito",
+  "publisher": "HAMSTER",
+  "publisher_url": "https://en.wikipedia.org/wiki/Hamster_Corporation",
+  "release_date": "December 10, 2026",
+  "release_iso": "2026-12-10",
+  "upgradeable": "Discount",
+  "cost": "$2.99",
+  "cost_value": 2.99,
+  "notes": "",
+  "improvements": "VRR support coming in a later patch (handheld)\nAll Arcade Archives 2 titles add a Time Attack mode",
+  "improvements_list": [
+   "VRR support coming in a later patch (handheld)",
+   "All Arcade Archives 2 titles add a Time Attack mode"
+  ],
+  "switch1_version": "Arcade Archives FRONT LINE",
+  "switch1_url": "https://www.nintendo.com/us/store/products/arcade-archives-front-line-switch/",
+  "switch2_version": "Arcade Archives 2 FRONT LINE",
+  "switch2_url": "https://www.nintendo.com/us/store/products/arcade-archives-2-front-line-switch-2/"
+ },
+ {
+  "title": "Arcade Archives 2: Radical Radial",
+  "title_url": "",
+  "developer": "Nichibutsu",
+  "developer_url": "https://en.wikipedia.org/wiki/Nichibutsu",
+  "publisher": "HAMSTER",
+  "publisher_url": "https://en.wikipedia.org/wiki/Hamster_Corporation",
+  "release_date": "December 17, 2026",
+  "release_iso": "2026-12-17",
+  "upgradeable": "Discount",
+  "cost": "$2.99",
+  "cost_value": 2.99,
+  "notes": "",
+  "improvements": "VRR support coming in a later patch (handheld)\nAll Arcade Archives 2 titles add a Time Attack mode",
+  "improvements_list": [
+   "VRR support coming in a later patch (handheld)",
+   "All Arcade Archives 2 titles add a Time Attack mode"
+  ],
+  "switch1_version": "Arcade Archives RADICAL RADIAL",
+  "switch1_url": "https://www.nintendo.com/us/store/products/arcade-archives-radical-radial-switch/",
+  "switch2_version": "Arcade Archives 2 RADICAL RADIAL",
+  "switch2_url": ""
+ },
+ {
+  "title": "RollerCoaster Tycoon 3 Complete Edition",
+  "title_url": "",
+  "developer": "Frontier Developments",
+  "developer_url": "https://en.wikipedia.org/wiki/Frontier_Developments",
+  "publisher": "Atari",
+  "publisher_url": "https://en.wikipedia.org/wiki/Atari",
+  "release_date": "December 16, 2026",
+  "release_iso": "2026-12-16",
+  "upgradeable": "Discount",
+  "cost": "$5.00",
+  "cost_value": 5,
+  "notes": "Not a Switch 2 Edition; save data transfers from Switch.",
+  "improvements": "Res: 4K visuals\nMouse support (Joy-Con 2)",
+  "improvements_list": [
+   "Res: 4K visuals",
+   "Mouse support (Joy-Con 2)"
+  ],
+  "switch1_version": "RollerCoaster Tycoon 3 Complete Edition",
+  "switch1_url": "https://www.nintendo.com/us/store/products/rollercoaster-tycoon-3-complete-edition-switch/",
+  "switch2_version": "RollerCoaster Tycoon 3 Complete Edition",
+  "switch2_url": "https://www.nintendo.com/us/store/products/rollercoaster-tycoon-3-complete-edition-switch-2/"
+ },
+ {
+  "title": "Once Upon a Katamari",
+  "title_url": "https://en.wikipedia.org/wiki/Once_Upon_a_Katamari",
+  "developer": "RENGAME",
+  "developer_url": "",
+  "publisher": "Bandai Namco Entertainment",
+  "publisher_url": "https://en.wikipedia.org/wiki/Bandai_Namco_Entertainment",
+  "release_date": "October 8, 2026",
+  "release_iso": "2026-10-08",
+  "upgradeable": "Update",
+  "cost": "$0.00",
+  "cost_value": 0,
+  "notes": "Separate version + free update: Switch version on Switch 2 gets mouse controls and a smoother frame rate free; improved graphics are in the separate $39.99 Switch 2 version. Save transfers from Switch if no Switch 2 save exists.",
+  "improvements": "FPS: smoother frame rate\nVisuals: improved graphics (Switch 2 version)\nMouse support (Joy-Con 2)",
+  "improvements_list": [
+   "FPS: smoother frame rate",
+   "Visuals: improved graphics (Switch 2 version)",
+   "Mouse support (Joy-Con 2)"
+  ],
+  "switch1_version": "Once Upon A KATAMARI",
+  "switch1_url": "https://www.nintendo.com/us/store/products/once-upon-a-katamari-switch/",
+  "switch2_version": "Once Upon A KATAMARI",
+  "switch2_url": "https://www.nintendo.com/us/store/products/once-upon-a-katamari-switch-2/"
+ },
+ {
+  "title": "Arcade Archives 2: Ridge Racer 2",
+  "title_url": "",
+  "developer": "BANDAI NAMCO Entertainment",
+  "developer_url": "https://en.wikipedia.org/wiki/Bandai_Namco_Entertainment",
+  "publisher": "HAMSTER",
+  "publisher_url": "https://en.wikipedia.org/wiki/Hamster_Corporation",
+  "release_date": "December 18, 2026",
+  "release_iso": "2026-12-18",
+  "upgradeable": "Discount",
+  "cost": "$2.99",
+  "cost_value": 2.99,
+  "notes": "",
+  "improvements": "VRR supported in Handheld\nControls: 1-4 player split-screen (TV/Tabletop)\nAll Arcade Archives 2 titles add a Time Attack mode",
+  "improvements_list": [
+   "VRR supported in Handheld",
+   "Controls: 1-4 player split-screen (TV/Tabletop)",
+   "All Arcade Archives 2 titles add a Time Attack mode"
+  ],
+  "switch1_version": "Arcade Archives RIDGE RACER 2",
+  "switch1_url": "",
+  "switch2_version": "Arcade Archives 2 RIDGE RACER 2",
+  "switch2_url": ""
  }
 ]
