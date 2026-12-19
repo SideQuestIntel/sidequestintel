@@ -13,7 +13,7 @@ Static website for **SideQuest Intel**: NYC gaming and nerd events
   physical release (28 covers), each with a US Retail Box version and a
   remade Modified Switch 2 Box version.
 - `/switch-2/upgrade-path/` — Switch 1 to Switch 2 upgrade paths:
-  **324 games**, searchable and sortable, filterable by upgrade type and
+  **325 games**, searchable and sortable, filterable by upgrade type and
   cost, with Nintendo US store links where available.
 - `/switch-2/physical-releases/` — Switch 2 physical releases (USA):
   **246 games** (full cartridge / Game-Key Card / code in a box),

@@ -3562,6 +3562,29 @@
   "switch2_url": "https://www.nintendo.com/us/store/products/cozy-grove-nintendo-switch-2-edition-switch-2/"
  },
  {
+  "title": "Tomb Raider I-III Remastered Starring Lara Croft",
+  "title_url": "",
+  "developer": "Saber Interactive",
+  "developer_url": "",
+  "publisher": "Aspyr",
+  "publisher_url": "",
+  "release_date": "March 12, 2026",
+  "release_iso": "2026-03-12",
+  "upgradeable": "Discount",
+  "cost": "$0.00",
+  "cost_value": 0,
+  "notes": "Free Switch 2 version for Switch owners from March 18, 2026.",
+  "improvements": "Res: 1440p docked / 1080p handheld\nFPS: 60 docked / 120 handheld",
+  "improvements_list": [
+   "Res: 1440p docked / 1080p handheld",
+   "FPS: 60 docked / 120 handheld"
+  ],
+  "switch1_version": "Tomb Raider I-III Remastered Starring Lara Croft",
+  "switch1_url": "https://www.nintendo.com/us/store/products/tomb-raider-i-iii-remastered-starring-lara-croft-switch/",
+  "switch2_version": "Tomb Raider I-III Remastered Starring Lara Croft",
+  "switch2_url": "https://www.nintendo.com/us/store/products/tomb-raider-i-iii-remastered-starring-lara-croft-switch-2/"
+ },
+ {
   "title": "BANG! BANG! BANDITS – Nintendo Switch 2 Edition",
   "title_url": "",
   "developer": "Nippon Columbia",
