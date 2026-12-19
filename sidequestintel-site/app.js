@@ -45,6 +45,37 @@
     // (and header indicator); clicking that header first toggles it.
     var sortField = cfg.defaultSort ? cfg.defaultSort.field : null;
     var sortDir = cfg.defaultSort && cfg.defaultSort.dir === -1 ? -1 : 1; // 1 = ascending (A-Z / earliest first), -1 = descending
+    var defaultSortField = sortField, defaultSortDir = sortDir;
+
+    // Shareable links: filters/search/sort live in the URL query string.
+    // e.g. ?upgradeable=Discount&cost=under5&q=zelda&sort=cost_value&dir=desc
+    (function applyUrlParams() {
+      var params;
+      try { params = new URLSearchParams(window.location.search); } catch (e) { return; }
+      if (searchInput && params.get("q")) searchInput.value = params.get("q");
+      selects.forEach(function (sel) {
+        var v = params.get(sel.getAttribute("data-filter"));
+        if (v && Array.prototype.some.call(sel.options, function (o) { return o.value === v; })) sel.value = v;
+      });
+      var sort = params.get("sort");
+      if (sort && sortHeaders.some(function (h) { return h.getAttribute("data-sort") === sort; })) {
+        sortField = sort;
+        sortDir = params.get("dir") === "desc" ? -1 : 1;
+      }
+    })();
+
+    function syncUrl() {
+      if (!window.history || !history.replaceState) return;
+      var params = new URLSearchParams();
+      if (searchInput && searchInput.value.trim()) params.set("q", searchInput.value.trim());
+      selects.forEach(function (sel) { if (sel.value) params.set(sel.getAttribute("data-filter"), sel.value); });
+      if (sortField && (sortField !== defaultSortField || sortDir !== defaultSortDir)) {
+        params.set("sort", sortField);
+        if (sortDir === -1) params.set("dir", "desc");
+      }
+      var qs = params.toString();
+      history.replaceState(null, "", window.location.pathname + (qs ? "?" + qs : "") + window.location.hash);
+    }
 
     function state() {
       var s = { q: "", filters: {} };
@@ -106,6 +137,7 @@
       if (countEl) {
         countEl.textContent = shown.length + " of " + allRows.length + " games";
       }
+      syncUrl();
     }
 
     function bind(el) {
