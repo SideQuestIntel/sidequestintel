@@ -573,7 +573,7 @@
   "local": "Yes",
   "online": "Yes",
   "share": "Selected World Mode stages ONLY via GameShare — up to 4 players (vs 2-8 normally). Which stages is NOT published by Nintendo/SEGA — check in-game GameShare menu. Full game is 2-8 co-op, World Mode 15 worlds x 4 = 60 stages, plus Battle & Endless",
-  "notes": "Listed as 'users in a GameShare session' in source — treated as GameChat online."
+  "notes": ""
  },
  {
   "game": "Spiritfarer",
@@ -637,7 +637,7 @@
   "local": "Yes",
   "online": "Yes",
   "share": "Battle Mode — share the collection with up to 3 other players, via GameShare, local or online",
-  "notes": "Listed as 'users in a GameShare session' in source — treated as GameChat online."
+  "notes": ""
  },
  {
   "game": "Super Mario 3D World + Bowser's Fury",

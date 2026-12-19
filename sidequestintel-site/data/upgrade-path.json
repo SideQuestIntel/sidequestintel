@@ -6240,11 +6240,11 @@
   "cost": "$0.00",
   "cost_value": 0,
   "notes": "",
-  "improvements": "Res: higher\nFPS: 120\nVRR supported in Handheld",
+  "improvements": "Res: higher\nFPS: 120\nVRR supported in Handheld and docked (120Hz)",
   "improvements_list": [
    "Res: higher",
    "FPS: 120",
-   "VRR supported in Handheld"
+   "VRR supported in Handheld and docked (120Hz)"
   ],
   "switch1_version": "Astral Ascent",
   "switch1_url": "https://www.nintendo.com/us/store/products/astral-ascent-switch/",
@@ -7600,16 +7600,62 @@
   "upgradeable": "Discount",
   "cost": "$9.99",
   "cost_value": 9.99,
-  "notes": "$9.99 for Repentance owners on Switch; check the eShop price on your account — discount rollout varied by version at launch.",
+  "notes": "$9.99 for owners of the Repentance DLC on Switch; check the eShop price on your account — discount rollout varied by version at launch.",
   "improvements": "Cross-save: Steam Cloud\nContent: 4-player online co-op, item descriptions",
   "improvements_list": [
    "Cross-save: Steam Cloud",
    "Content: 4-player online co-op, item descriptions"
   ],
-  "switch1_version": "The Binding of Isaac: Repentance",
-  "switch1_url": "",
+  "switch1_version": "The Binding of Isaac: Afterbirth+",
+  "switch1_url": "https://www.nintendo.com/us/store/products/the-binding-of-isaac-afterbirth-plus-switch/",
   "switch2_version": "The Binding of Isaac: Repentance+",
   "switch2_url": "https://www.nintendo.com/us/store/products/the-binding-of-isaac-repentance-plus-switch-2/"
+ },
+ {
+  "title": "Alphadia F – Nintendo Switch 2 Edition",
+  "title_url": "",
+  "developer": "Exe Create",
+  "developer_url": "https://exe-create.co.jp/",
+  "publisher": "KEMCO",
+  "publisher_url": "https://en.wikipedia.org/wiki/Kemco",
+  "release_date": "December 10, 2026",
+  "release_iso": "2026-12-10",
+  "upgradeable": "Upgrade Pack",
+  "cost": "$0.99",
+  "cost_value": 0.99,
+  "notes": "",
+  "improvements": "Res: higher\nVisuals: improved text visibility\nMouse support",
+  "improvements_list": [
+   "Res: higher",
+   "Visuals: improved text visibility",
+   "Mouse support"
+  ],
+  "switch1_version": "Alphadia F",
+  "switch1_url": "https://www.nintendo.com/us/store/products/alphadia-f-switch/",
+  "switch2_version": "Alphadia F – Nintendo Switch 2 Edition",
+  "switch2_url": "https://www.nintendo.com/us/store/products/alphadia-f-nintendo-switch-2-edition-switch-2/"
+ },
+ {
+  "title": "Lake – Nintendo Switch 2 Edition",
+  "title_url": "",
+  "developer": "Gamious",
+  "developer_url": "",
+  "publisher": "Whitethorn Games",
+  "publisher_url": "",
+  "release_date": "December 14, 2026",
+  "release_iso": "2026-12-14",
+  "upgradeable": "Upgrade Pack",
+  "cost": "$4.99",
+  "cost_value": 4.99,
+  "notes": "Upgrade Pack includes the Season's Greetings DLC.",
+  "improvements": "Content: Season's Greetings DLC included",
+  "improvements_list": [
+   "Content: Season's Greetings DLC included"
+  ],
+  "switch1_version": "Lake",
+  "switch1_url": "https://www.nintendo.com/us/store/products/lake-switch/",
+  "switch2_version": "Lake – Nintendo Switch 2 Edition",
+  "switch2_url": "https://www.nintendo.com/us/store/products/lake-nintendo-switch-2-edition-switch-2/"
  },
  {
   "title": "Arcade Archives 2: Ridge Racer 2",
@@ -7618,8 +7664,8 @@
   "developer_url": "https://en.wikipedia.org/wiki/Bandai_Namco_Entertainment",
   "publisher": "HAMSTER",
   "publisher_url": "https://en.wikipedia.org/wiki/Hamster_Corporation",
-  "release_date": "December 18, 2026",
-  "release_iso": "2026-12-18",
+  "release_date": "December 17, 2026",
+  "release_iso": "2026-12-17",
   "upgradeable": "Discount",
   "cost": "$2.99",
   "cost_value": 2.99,
@@ -7631,8 +7677,8 @@
    "All Arcade Archives 2 titles add a Time Attack mode"
   ],
   "switch1_version": "Arcade Archives RIDGE RACER 2",
-  "switch1_url": "",
+  "switch1_url": "https://www.nintendo.com/us/store/products/arcade-archives-ridge-racer-2-switch/",
   "switch2_version": "Arcade Archives 2 RIDGE RACER 2",
-  "switch2_url": ""
+  "switch2_url": "https://www.nintendo.com/us/store/products/arcade-archives-2-ridge-racer-2-switch-2/"
  }
 ]
