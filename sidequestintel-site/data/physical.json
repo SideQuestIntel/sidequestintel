@@ -2607,6 +2607,17 @@
   "amazon_url": null
  },
  {
+  "game": "Kirby and the World Beyond",
+  "publisher": "Nintendo",
+  "release_date": "March 4, 2027",
+  "release_iso": "2027-03-04",
+  "format": "Game-Key Card",
+  "notes": "Physical is a Game-Key Card; $79.99 (digital $69.99). About 9.7 GB download.",
+  "source": "nintendo.com",
+  "source_url": "https://www.nintendo.com/us/whatsnew/nintendo-direct-reveals-metroid-ravenous-kirby-and-the-world-beyond-and-more-games-for-nintendo-switch-2-and-nintendo-switch/",
+  "amazon_url": null
+ },
+ {
   "game": "1000xResist",
   "publisher": "Fellow Traveller",
   "release_date": "March 12, 2027",
@@ -2615,6 +2626,17 @@
   "notes": "Physical published by Fangamer but standard edition sold at US retail (Target), $44.99; full game on cartridge (Switch version + Switch 2 upgrade pack, plays on Switch 1). Fangamer ships direct orders Feb 12, 2027; retail date Mar 12, 2027. Digital launched Aug 20, 2026.",
   "source": "gamingtrend.com",
   "source_url": "https://gamingtrend.com/news/hekki-allmo-sisters-1000xresist-is-coming-to-nintendo-switch-2/",
+  "amazon_url": null
+ },
+ {
+  "game": "The Duskbloods",
+  "publisher": "FromSoftware / Nintendo",
+  "release_date": "March 18, 2027",
+  "release_iso": "2027-03-18",
+  "format": "Game-Key Card",
+  "notes": "Switch 2 exclusive; physical is a Game-Key Card, $69.99. About 40 GB download.",
+  "source": "gonintendo.com",
+  "source_url": "https://gonintendo.com/contents/68145-nintendo-reveals-japan-only-the-duskbloods-limited-edition-switch-2-physical-game",
   "amazon_url": null
  },
  {
@@ -2648,6 +2670,28 @@
   "notes": "Base game + DLC on cartridge.",
   "source": "nintendolife.com",
   "source_url": "https://www.nintendolife.com/news/2026/11/sea-of-stars-is-getting-a-sunset-edition-switch-2-physical-and-a-gorgeous-final-merch-drop",
+  "amazon_url": null
+ },
+ {
+  "game": "Spyro: A Realm Beyond",
+  "publisher": "Activision",
+  "release_date": "April 2, 2027",
+  "release_iso": "2027-04-02",
+  "format": "Game-Key Card",
+  "notes": "Physical is a Game-Key Card; $59.99. About 19.5 GB download.",
+  "source": "gonintendo.com",
+  "source_url": "https://gonintendo.com/contents/68136-spyro-a-realm-beyond-launches-april-2nd-2027-switch-2-physical-release-revealed-on",
+  "amazon_url": null
+ },
+ {
+  "game": "Mega Man: Dual Override",
+  "publisher": "Capcom",
+  "release_date": "April 23, 2027",
+  "release_iso": "2027-04-23",
+  "format": "Game-Key Card",
+  "notes": "Switch 2 physical is a Game-Key Card; $39.99 standard / $49.99 deluxe. About 9 GB download.",
+  "source": "nintendolife.com",
+  "source_url": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
   "amazon_url": null
  },
  {
